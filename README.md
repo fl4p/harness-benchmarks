@@ -2,7 +2,11 @@
 
 ## Abstract
 
-We studied how coding agent harnesses affect solve rates and cost on software repair and terminal tasks. With DeepSeek V4.1 Flash 1214 on 36 Python issues, Bash-only Pi, FreeHand and OpenHands each passed 86 of 108 attempts. Pi cost 18.9% less per solve than FreeHand and 25.4% less than OpenHands, though FreeHand was cheaper on a separate eight-issue sample. Extra checks and automatic review produced little improvement in repair success. In a separate analysis of 25 public harnesses, lower reasoning effort cut cost per solve by 18% on DeepSWE and 26.5% on Terminal-Bench. Only DeepSWE showed an overall drop in solve rate.
+Lower reasoning effort consistently reduced cost per solve, but the effect on solve rate varied by task. In our analysis of 29,250 public leaderboard attempts with DeepSeek V4.1 Flash across 25 harnesses, low effort cost 18% less per solve on DeepSWE and 26.5% less on Terminal-Bench. Solve rate fell by 2.0 percentage points on DeepSWE and changed little on Terminal-Bench.
+
+In our local FreeHand experiments, asking the agent to check an additional case yielded 369 verified fixes versus 370 without that instruction across 249 issues and three rounds. Independent review added one fix across 73 issues at the cost of 1,378 extra model requests.
+
+In a four-harness comparison on 36 Python issues, Bash-only Pi, FreeHand and OpenHands each passed 86 of 108 attempts. Pi cost 18.9% less per solve than FreeHand and 25.4% less than OpenHands. FreeHand was cheaper per solve on a separate eight-issue sample.
 
 ## Experiment overview
 
