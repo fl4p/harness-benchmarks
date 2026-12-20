@@ -129,7 +129,7 @@ A `review` row reports the final patch after review. Its requests and cost cover
 
 ### Model and provider
 
-All local studies used DeepSeek V4.1 Flash 1214 served by Fireworks, model ID `accounts/fireworks/models/deepseek-v4p1-flash-1214`. "Standard" means this regular model route. Fireworks serves the same model through a separate Ultrafast router with a different ID. [Methods](METHODS.md#local-data) lists the token prices behind every cost estimate.
+The local studies in the summary and data files used DeepSeek V4.1 Flash 1214 served by Fireworks, model ID `accounts/fireworks/models/deepseek-v4p1-flash-1214`. "Standard" means this regular model route. Fireworks serves the same model through a separate Ultrafast router with a different ID. [Methods](METHODS.md#local-data) lists the token prices behind every cost estimate.
 
 ### Benchmarks
 

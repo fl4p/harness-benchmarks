@@ -1,6 +1,6 @@
 # Coding Agent Harness Benchmarks
 
-These experiments measure how the harness around a coding model changes solve rate and cost. A harness is the program between the model and the task: it sends the system prompt, defines the tools and runs the model's tool calls. All local experiments used one model, DeepSeek V4.1 Flash 1214 served by Fireworks.
+These experiments measure how the harness around a coding model changes solve rate and cost. A harness is the program between the model and the task: it sends the system prompt, defines the tools and runs the model's tool calls. The local experiments summarized on this page used one model, DeepSeek V4.1 Flash 1214 served by Fireworks.
 
 ## Abstract
 
@@ -151,6 +151,7 @@ Each study in this summary has a longer write-up.
 | Extra neighboring check | [Neighbor instruction](docs/harness-neighbor.md) |
 | Evidence and review | [Independent checks](docs/harness-evidence.md) |
 | Terminal tasks | [Terminal-Bench 2.1](docs/harness-tbench-bench.md) |
+| Eight-issue SWE-bench sample | [SWE-bench slice](docs/harness-swebench-bench.md) |
 | Public leaderboard | [Effort savings across harnesses](docs/harness-deepseek-effort.md), [what four harnesses send the model](docs/harness-leaderboard-source.md) |
 
 The write-ups and runners are working notes from a larger private workspace and are published as they were written. About 60 of their 1,500 relative links point to files outside this repository and do not resolve here. Most of those lead to the launcher in `skills/delegate`, which the runners import. The runners also need local container images, datasets and a provider key, so they do not run from a fresh clone. Raw transcripts and patches are not published.
