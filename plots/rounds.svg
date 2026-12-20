@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="406" viewBox="0 0 1000 406" font-family="Arial, sans-serif">
+<title>The lead changed on the same eight tasks</title>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<text x="36" y="45" text-anchor="start" font-size="30" fill="#102b41" font-weight="700">The lead changed on the same eight tasks</text>
+<text x="36" y="78" text-anchor="start" font-size="19" fill="#44596d" font-weight="400">Terminal-Bench 2.1 subset   /   Verified solves out of eight in each round</text>
+<text x="320" y="126" text-anchor="middle" font-size="19" fill="#44596d" font-weight="700">Round 1</text>
+<text x="700" y="126" text-anchor="middle" font-size="19" fill="#44596d" font-weight="700">Round 2</text>
+<line x1="320" y1="316" x2="700" y2="316" stroke="#d6e0e8" stroke-width="2"/>
+<line x1="320" y1="263" x2="700" y2="263" stroke="#d6e0e8" stroke-width="2"/>
+<line x1="320" y1="210" x2="700" y2="210" stroke="#d6e0e8" stroke-width="2"/>
+<line x1="320" y1="157" x2="700" y2="157" stroke="#d6e0e8" stroke-width="2"/>
+<line x1="320" y1="157" x2="700" y2="316" stroke="#3a5e9d" stroke-width="5"/>
+<circle cx="320" cy="157" r="8" fill="#3a5e9d"/>
+<circle cx="700" cy="316" r="8" fill="#3a5e9d"/>
+<text x="297" y="164" text-anchor="end" font-size="21" fill="#3a5e9d" font-weight="700">FreeHand   8/8</text>
+<text x="723" y="323" text-anchor="start" font-size="21" fill="#3a5e9d" font-weight="700">5/8   FreeHand</text>
+<line x1="320" y1="263" x2="700" y2="210" stroke="#007466" stroke-width="5"/>
+<circle cx="320" cy="263" r="8" fill="#007466"/>
+<circle cx="700" cy="210" r="8" fill="#007466"/>
+<text x="297" y="270" text-anchor="end" font-size="21" fill="#007466" font-weight="700">Pi · Bash only   6/8</text>
+<text x="723" y="217" text-anchor="start" font-size="21" fill="#007466" font-weight="700">7/8   Pi · Bash only</text>
+<text x="36" y="378" text-anchor="start" font-size="20" fill="#102b41" font-weight="400">Both finished at 13/16. A single round would have picked a different winner each time.</text>
+</svg>
