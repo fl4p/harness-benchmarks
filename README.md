@@ -1,10 +1,31 @@
-# How much does Bash-only Pi cost per fix?
+# Coding Agent Harness Benchmarks
 
-**2.07 US cents per verified fix** on 36 historical Python bugs, including the cost of failed attempts. Pi, FreeHand and OpenHands each passed 86 of 108 attempts. Pi spent the least in all three rounds.
+## Abstract
+
+We studied how coding agent harnesses affect solve rates and cost on software repair and terminal tasks. With DeepSeek V4.1 Flash 1214 on 36 Python issues, Bash-only Pi, FreeHand and OpenHands each passed 86 of 108 attempts. Pi cost 18.9% less per solve than FreeHand and 25.4% less than OpenHands, though FreeHand was cheaper on a separate eight-issue sample. Extra checks and automatic review produced little improvement in repair success. In a separate analysis of 25 public harnesses, lower reasoning effort cut cost per solve by 18% on DeepSWE and 26.5% on Terminal-Bench. Only DeepSWE showed an overall drop in solve rate.
+
+## Experiment overview
+
+We ran paired experiments on the same tasks to compare complete harnesses, then varied individual settings to see which effects carried across runtimes and workloads. We also analyzed two releases of the public Harness Leaderboard separately.
+
+| Experiment | What we compared | Sample |
+|---|---|---|
+| [Harness comparison](#harness-comparison) | Pi, FreeHand, DeepSeek Harness and OpenHands SDK under the same model and time budget | 36 SWE-bench Verified issues × 3 rounds × 4 harnesses |
+| [Prompts and tools](#prompts-and-tools) | Swapping system prompts between runtimes, adding file tools and shortening global instructions | 432 prompt trials plus smaller tool and instruction studies |
+| [Reasoning effort](#reasoning-effort) | Low vs high effort with Pi and FreeHand | 60 paired trials in Pi and 306 in FreeHand |
+| [Verification and review](#verification-and-review) | Extra behavioral checks, evidence for expected behavior and independent patch review | 249 issues for extra checks, then a 37-issue pilot and 36 fresh issues |
+| [Variation across tasks and rounds](#variation-across-tasks-and-rounds) | Repeating runs and changing the task sample | 14 Terminal-Bench 2.1 tasks and 8 additional SWE-bench issues |
+| [Public leaderboard analysis](#public-leaderboard-analysis) | Whether effort savings transfer across harnesses | 25 harnesses, 2 suites, 29,250 scored attempts |
+
+**Pass rate** is the fraction of attempts that passed the independent grader. **Cost per solve** divides estimated model spend on all scored attempts, including failures, by the number of passes. Several studies reuse issues, so compare configurations within each experiment.
+
+[Methods and configurations](METHODS.md) · [Results and intervals](RESULTS.md) · [Data](data/) · [Analysis script](report.py)
+
+## Harness comparison
+
+Each harness attempted the same 36 Python issues from Django, pytest, Sphinx and SymPy three times. We used Fireworks Standard at high effort with a 900-second limit per attempt. All 9,122 model requests were metered. Bash-only Pi had the lowest cost per solve in each round.
 
 ![Cost per verified fix in US cents. Pi 2.07, DeepSeek Harness 2.50, FreeHand 2.55, OpenHands 2.77.](plots/cost.svg)
-
-All four used **DeepSeek V4.1 Flash 1214** on Fireworks Standard at high effort, with 900 seconds per attempt. Each harness saw each issue three times. The numbers below come from [432 local attempts](data/local.csv) with all 9,122 model requests metered.
 
 | Harness | Verified | Pass rate (95% interval) | Model requests | Estimated spend | Cost per solve |
 |---|---:|---:|---:|---:|---:|
@@ -13,53 +34,73 @@ All four used **DeepSeek V4.1 Flash 1214** on Fireworks Standard at high effort,
 | FreeHand, compact-both | 86/108 | 79.6% (66.7–90.7%) | 2,475 | $2.192 | 2.55¢ |
 | OpenHands SDK | 86/108 | 79.6% (66.7–91.7%) | 2,402 | $2.381 | 2.77¢ |
 
-Pi cost **18.9% less per solve than FreeHand** and **25.4% less than OpenHands**. It used fewer requests, fewer uncached input tokens and fewer output tokens than any of the other three. The success counts give little reason to pick a winner on correctness. Five issues defeated every harness in every round.
+Pi used fewer model requests, fewer uncached input tokens and fewer output tokens than the other three harnesses. The difference in pass rates was small. Five issues defeated every harness in every round.
 
-These are selected, locally graded SWE-bench Verified issues. The intervals resample whole issues with their repetitions and all four harnesses together. [Methods and configuration](METHODS.md) · [All tables and paired cost intervals](RESULTS.md) · [Data](data/) · [Analysis](report.py)
+We graded selected SWE-bench Verified issues locally. The 95% bootstrap intervals reflect variation across issues. Each resampled issue keeps all three attempts and all four harnesses together. [Grading and uncertainty](METHODS.md#grades-and-uncertainty)
 
-## What “minimal Pi” means here
+## Prompts and tools
 
-Pi kept its native system prompt. The model had one tool, Bash, inside an isolated offline checkout. It could read, edit and test using shell commands. Each attempt started fresh, with no skills, extensions, project instructions, MCP servers or subagents. [The exact Pi options](METHODS.md#pi-configuration) are included for anyone setting up a second baseline alongside stock Pi.
+### System prompt crossover
 
-**We didn't run stock Pi against minimal Pi on those 36 issues.** We did run two smaller comparisons.
-
-- On six SWE-bench issues run three times, Bash-only Pi passed **9/18** and four-tool Pi passed **6/18**. Seven of the Pi attempts timed out and six lack cost records, so we left out the cost comparison.
-- On six standalone Python tasks run twice, both Pi configurations passed 12/12. Enabling read, edit and write alongside Bash raised estimated spend from $0.0441 to $0.0562 (+27%). Those tasks were too easy to measure any benefit to correctness.
-
-## How much does the prompt matter?
-
-We swapped Pi's prompt and FreeHand's compact-both prompt across both runtimes, keeping the Bash tool definition and task text fixed. On the same 36 issues, with new model calls, **Pi's prompt reduced requests in both runtimes**.
+We ran the same 36 issues again, swapping Pi's native prompt and FreeHand's compact-both prompt across both runtimes. We held the Bash tool definition and task text fixed. **Pi's prompt reduced model requests in both runtimes**, by 12.9% overall.
 
 | Runtime | Pi prompt | FreeHand prompt |
 |---|---:|---:|
 | Pi | 2,058 requests · 85/108 passed | 2,358 requests · 82/108 passed |
 | FreeHand | 2,043 requests · 86/108 passed | 2,348 requests · 84/108 passed |
 
-That's 12.9% fewer requests overall. In FreeHand, the Pi prompt cut cost per solve by 8.9%. The first comparison also varied tool definitions and runtime settings, so the prompt alone can't explain the entire gap.
+In FreeHand, switching to Pi's prompt cut cost per solve by 8.9%. The four-harness comparison also varied tool definitions and runtime settings, so we cannot attribute the original cost gap to the prompt alone.
 
-## How easily can a small benchmark flip?
+### Tool access and instruction length
+
+Our [minimal Pi configuration](METHODS.md#pi-configuration) kept the native system prompt and exposed only Bash in an isolated offline checkout. The model could read, edit and test using shell commands. Each attempt started without skills, extensions, project instructions, MCP servers or subagents. The main comparison did not include stock Pi.
+
+- **File tools.** On six SWE-bench issues run three times, Bash-only Pi passed 9/18 and Pi with Bash, read, edit and write passed 6/18. Seven Pi attempts timed out and six lack cost records. On six standalone Python tasks run twice, both configurations passed 12/12. The extra tools raised estimated spend from $0.0441 to $0.0562 (+27%).
+- **Global instructions.** We moved specialized guidance out of three instruction sets and replayed each in Pi. Both versions passed 48/48 on eight small tasks. Shorter instructions saved 31.9% overall and 16.7% for the Pi-specific guide. None of these tasks required the omitted guidance.
+
+## Reasoning effort
+
+Lower effort reduced cost per solve in both local studies. The effect on correctness differed across samples.
+
+| Harness | Low effort | High effort | Saving per solve at low effort |
+|---|---:|---:|---:|
+| Bash-only Pi | 33/60 | 33/60 | 23.1% on 59 fully priced pairs |
+| FreeHand compact-both | 264/306 | 273/306 | 32.1% |
+
+Pi solved 31 issues at both settings and two more at each setting that the other missed. The FreeHand study covered 102 issues across 11 repositories with three attempts per setting. Low effort cost less but lost nine solves, a drop of 2.9 percentage points. [Missing prices and grading correction](METHODS.md#local-data)
+
+## Verification and review
+
+We tested whether asking FreeHand to do more verification improved the final patch, using held-out tests to judge the result.
+
+| Intervention | Observed outcome |
+|---|---|
+| Check one closely related case | Across 249 issues and three rounds, the extra instruction added 954 requests. It passed 369/747 versus 370/747 for the baseline. |
+| Establish expected behavior from project evidence before writing a test | On 37 issues selected for mixed earlier outcomes, passes rose from 10 to 17. On 36 fresh issues both prompts solved exactly the same 15. |
+| Give an independent reviewer a fresh session and permission to revise the patch | Across the pilot and replication, review added one verified fix for 1,378 extra model requests. The reviewer had no access to the hidden grade. |
+
+The pilot gain did not replicate. The review experiment measured whether a second worker improved repair success. It did not measure other benefits of review, such as explaining risks to a maintainer.
+
+## Variation across tasks and rounds
+
+On eight Terminal-Bench 2.1 tasks, the winner changed between rounds. Both harnesses finished at 13/16.
 
 ![FreeHand led Pi 8 to 6 in round one, then Pi led FreeHand 7 to 5 in round two.](plots/rounds.svg)
 
-On these eight Terminal-Bench 2.1 tasks, Pi cost **0.91¢** per solve versus **1.34¢** for FreeHand. Two long FreeHand runs accounted for much of the difference. On six harder terminal tasks the gap nearly disappeared, with costs between 3.51¢ and 3.69¢ per solve across three configurations.
+Pi cost **0.91¢** per solve versus **1.34¢** for FreeHand. Two long FreeHand runs accounted for much of the difference. On six harder terminal tasks the gap nearly disappeared, with costs between 3.51¢ and 3.69¢ per solve across three configurations.
 
-**A counterexample** came from a separate eight-issue SWE-bench sample with in-container testing. Pi cost less per attempt but solved 5/16 versus FreeHand's 7/16. That made FreeHand cheaper per solve, **9.22¢ vs 11.22¢**. Task selection matters even when the model stays fixed.
+On a separate eight-issue SWE-bench sample with in-container testing, Pi cost less per attempt but solved 5/16 versus FreeHand's 7/16. That made **FreeHand cheaper per solve, 9.22¢ vs 11.22¢**. Repeating a task helps measure run-to-run variation. Testing more distinct tasks helps estimate how well a finding transfers.
 
-For a ten-task challenge, I'd keep both stock and Bash-only Pi, run the same tasks repeatedly in varying order, and publish per-task outcomes. Five repeats give a better view of run-to-run variation. They still cover only ten distinct tasks. Charge failed runs to the total and show an interval for the paired cost difference as well as pass rates.
+## Public leaderboard analysis
 
-## What else changed the economics?
+We reanalyzed DeepSeek V4.1 Flash results from 21 harnesses, then tested the cost finding on four additional harnesses using the same tasks. **Low effort cost less per solve in all 50 harness–suite comparisons.** The effect on pass rate depended on the suite.
 
-| Experiment | What happened |
-|---|---|
-| Lower reasoning effort | Minimal Pi passed 33/60 at both efforts. Low cost 23.1% less per solve on the 59 fully priced pairs. On a different FreeHand sample, low saved 32.1% but passed 264/306 versus 273/306. |
-| Shorter instructions | Replaying three sets of global instructions in Pi on eight small tasks saved 31.9% overall. Both versions passed 48/48. The Pi-specific guide alone saved 16.7%. |
-| Extra behavioral check | Across 249 issues and three rounds, asking FreeHand to check one more related case added 954 requests. It passed 369/747 versus 370/747. |
-| Evidence before writing tests | A prompt change went from 10/37 to 17/37 on a deliberately difficult pilot. On 36 fresh issues both prompts solved exactly the same 15. |
-| Independent review | A second worker allowed to edit the patch added one verified fix across those 73 issues for 1,378 extra requests. This measures the effect of automatic review on repair success. |
+| Suite | Low effort | High effort | Saving per solve at low effort |
+|---|---:|---:|---:|
+| DeepSWE | 4,826/8,100 | 4,991/8,100 | 18.0% |
+| Terminal-Bench 2.1 | 4,832/6,525 | 4,825/6,525 | 26.5% |
 
-### Across 25 public harnesses
-
-Separately, we reanalyzed **29,250 scored attempts** from two releases of the public Harness Leaderboard. Low effort cost less per solve in all 50 harness–suite comparisons. It also lost 165 passes on DeepSWE and gained seven on Terminal-Bench. Provider differences and excluded runs complicate comparisons between harnesses. [Sources, exclusions and scope](METHODS.md#public-leaderboard) · [Per-harness data](data/leaderboard.csv)
+Low effort lost 165 passes on DeepSWE and gained seven on Terminal-Bench. The harnesses shared tasks and sometimes used different providers across effort settings. The public prices and configurations also differ from our local setup. [Sources and exclusions](METHODS.md#public-leaderboard) · [Per-harness data](data/leaderboard.csv)
 
 ## Reproduce the numbers
 
