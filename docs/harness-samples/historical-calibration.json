@@ -1,0 +1,13 @@
+{
+  "jobs": 4,
+  "seconds": 128.579,
+  "sha256": {
+    "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+    "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+    "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+    "swebench_container_runtime.py": "d57997a4fd53b7bfdbc611631b733f44135eb9d2bb75495c664877185425eb8a",
+    "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a"
+  },
+  "csv_sha256": "f4c338105035fec80e8914995a3208e73918c6cff955e632ae30ae4a3f130edf",
+  "verified": 36
+}

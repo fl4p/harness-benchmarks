@@ -1,0 +1,206 @@
+{
+  "firmware_base": "797cf684",
+  "firmware_snapshot_tree": "a25cbadae5b2e5a12cc36c4afff4996c5e52e4f7",
+  "firmware_src_tree": "9e8029d3eaa4509ccba2dc7452a63bcaf9a02cae",
+  "launcher": "564d47fd625d1235c43df5edd2cb98c1d344450a",
+  "lookups": {
+    "bms": {
+      "files": {
+        "test/host-stub/data/bms-top-2026-11-23.csv": {
+          "sha256": "a84f08344422dfb975bacf538d37a9c9640da9a674b8073a6d2d4f467423aa3b",
+          "withheld": false
+        },
+        "test/host-stub/data/bms-top-2026-11-25.csv": {
+          "sha256": "e9246ea0c86199c64f7b37317461b38bdb3e4a88749c53daeca3001cca3924a8",
+          "withheld": true
+        }
+      },
+      "question": "Did the BMS lose cell voltage data around 11:23 UTC on Nov 25 2026? Give the gap bounds and the first highest-cell value after it."
+    },
+    "shade": {
+      "files": {
+        "doc/research/fry-shade-1202/flat_episodes.csv": {
+          "sha256": "b9800f92a440667bc247e5c2cfa7376ebbe8a3f733b3da98e2656cbb2e0694f8",
+          "withheld": false
+        },
+        "doc/research/fry-shade-1202/fry_episodes.csv": {
+          "sha256": "dd8a676304cb63df99c7659ed1a5cf3eee6380c523b1f4807fed3811d777e90f",
+          "withheld": true
+        }
+      },
+      "question": "fry lost power in the afternoon shade on December 2, 2026. Which pm episode had the largest L_est, when did it start UTC, what was L_est and how long did it last?"
+    },
+    "slow": {
+      "files": {
+        "docs/harness-samples/compact-review.csv": {
+          "sha256": "570b08b4a1718c5f40c38baca9796330c588f18ba915145f81de22a4c6d966c2",
+          "withheld": true
+        },
+        "docs/harness-samples/compact.csv": {
+          "sha256": "561d71cd4b347bb2dee3ebe10db744d4e971df30656c865972efbf7b2450cd3c",
+          "withheld": false
+        },
+        "history_cases.py": {
+          "sha256": "3c3f75208339c63b226560cc6d4e3ab6b598231b97824e6670f088fafc650ef6",
+          "withheld": false
+        },
+        "history_fixtures.py": {
+          "sha256": "a7a68d2515ee46878d6a91464c3c395bd8940f567919f293bea065e4eb4b3069",
+          "withheld": false
+        },
+        "loop_cases.py": {
+          "sha256": "4516dfcd67a3687878fcf16198c83763af9dc870c8ead672255b5b5cf6e7c681",
+          "withheld": false
+        },
+        "repair_memory_grade.py": {
+          "sha256": "ae13ee7b9cf957d90991636c2dc457d411d900234052462bb6e36229b7245405",
+          "withheld": false
+        },
+        "repair_memory_run.py": {
+          "sha256": "61a72e296042fa148d87b241f3e9c18ea4e243508e3e773bc62756783e91ee99",
+          "withheld": false
+        }
+      },
+      "question": "One of the compact review runs took forever. Which single trial had the highest worker_s? Give its task, arm, repeat and time, and tell me if the time went to API calls or tools."
+    },
+    "sweep": {
+      "files": {
+        "doc/research/fry-shade-1202/flat_sweeps.csv": {
+          "sha256": "97a710d04afb2e57aaf1d04cb630e068914d6886f3b11e55bd365f6c30af9809",
+          "withheld": false
+        },
+        "doc/research/sweep-gap/sweep_gap_wrongpeak.csv": {
+          "sha256": "b2666743380b6edc2963fcabe0b7556058a3643ee46ff2e09b54a65fff34d995",
+          "withheld": true
+        }
+      },
+      "question": "flat jumped to a different peak on the morning of 2026-11-13. What time was the wrong-peak sweep, and what were the pre and post power and voltage?"
+    }
+  },
+  "open": {
+    "charge": "fry didn't start charging this morning",
+    "wifi": "flat keeps dropping off wifi today"
+  },
+  "repairs": {
+    "charge-origin": {
+      "fix": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "parent": "807eee250b7159e4f8f81c2ea9c8e0052553d110",
+      "regression_files_sha256": "3d78f178b41ec66ac984b2cd6ff5a4a0653950c2ddb47756f86f361ffea3c3d3"
+    },
+    "classify": {
+      "fix": "48605c2f038f7b1e348219693ce6c32617bd868d",
+      "parent": "7a11011e87a74e5cbef877b9adfabfa59aec6616",
+      "regression_files_sha256": "73a0ed70540c8996099356266ecf6217c5794d5b8a9bd12507ec1dc18895ab07"
+    },
+    "compressed": {
+      "fix": "9c46a16c825a76e019f986fcaea255ece761a37c",
+      "parent": "9baf8a748a80b44d190653527733794e6498c05b",
+      "regression_files_sha256": "846fcc5ef54d3885258a86078c9312ad305c7be800aeb6bc23ecc6a6eb757fbf"
+    },
+    "dashes": {
+      "fix": "d5fd368d99d19aba060e51f30db47e8a017f046b",
+      "parent": "6a1a61bee1ae5d208fd857277415ed6a15954ae9",
+      "regression_files_sha256": "a7ecd30eb9fab093d3bff451a6e77b5d5400f96dfd84502f26955ea2843427e8"
+    },
+    "exponent": {
+      "fix": "b0ac359dd68b4944f6f60572b44f83fd2c1a0833",
+      "parent": "680636168e07185744fef14ed4fff42a409791fe",
+      "regression_files_sha256": "1478e92ae79b06d36a041d0545769866b9c390cc0e2cca92282371b04391bc01"
+    },
+    "fused-grid": {
+      "fix": "b97bc2d1551a9d6e5b1831220653887800207627",
+      "parent": "8b9ed96b27b8205295463a0b2803cf76a3ecba95",
+      "regression_files_sha256": "c30d6e6fa0a9b6c33776e57a7c02499fe2bcd08d5c16d07b1a178439afd7512d"
+    },
+    "gutter": {
+      "fix": "4b871dfdaab3ede4edc449a197853cd779a8bf6a",
+      "parent": "85d122d565bf2fce41b2c723315c658b59edbf5c",
+      "regression_files_sha256": "88fc60c3928f7094bb3b405cc95f3cce3d9637f74f2a5f3020142c2dbc7b641b"
+    },
+    "minor-grid": {
+      "fix": "cae884f5a0033e3e863b4b7f7600672054de1ab2",
+      "parent": "2261720d618d97b418e27b84ffef74c2553039df",
+      "regression_files_sha256": "18fd88e76427614e554e8030c0e2f994251c4f5fa9243a570940eec411343172"
+    },
+    "mlcc-powers": {
+      "fix": "bfeb0b54fe621734eac3768482a76fd0bb86783a",
+      "parent": "e2d8ddc79e3283a67ad9a8cc6ff1092170c58239",
+      "regression_files_sha256": "082e92361e49ce9883ec3344b0c8333a9479b9e92df61d8d1116dc449e6194d8"
+    },
+    "ocr-memo": {
+      "fix": "a0cfabc0a689ac2c74287a2dacead6bf4c26ddc6",
+      "parent": "2cefeeed57009a7a448247f9ef46c015c905bedd",
+      "regression_files_sha256": "d7b37007fd5c43ba00300e2c54f303c5fa95cebdc55a05789e89bf730ea1d2e5"
+    },
+    "palette": {
+      "fix": "680636168e07185744fef14ed4fff42a409791fe",
+      "parent": "bba9a0c3e63dbabe84d7aa42e3088c23dcad4eee",
+      "regression_files_sha256": "ab1434084c41539bddb1951ed39bb9bc7ed469cea5597e497a369caeec875cf5"
+    },
+    "paper-export": {
+      "fix": "85d122d565bf2fce41b2c723315c658b59edbf5c",
+      "parent": "a52824ed9bb4849804c0c7c7eda77b482db676cd",
+      "regression_files_sha256": "bc04edd20411ed414d564981b8bfca185f6ed574f8d5d5c8382737c2e7850a9f"
+    },
+    "paper-grid": {
+      "fix": "c419b43af7b9ec565bd93d3ed93ebae42bfc3833",
+      "parent": "ab4e76e31e58b1df613f254f219aabef94de4f31",
+      "regression_files_sha256": "4ee0a94dc88627b73e3608b9527524e696de8310b5a584aa8c42cd19fe3b7a1c"
+    },
+    "plateau": {
+      "fix": "d069d0e9124d55aea2796d5ccb6cc1cb76a4fe51",
+      "parent": "27c2559894ae109d098de0e691bbfe82b6d3f710",
+      "regression_files_sha256": "63e64df2d98a7401dc6f581e8929eaa6c65e2694a47f61853fc7f3dd3556772b"
+    },
+    "recovery": {
+      "fix": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "parent": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "regression_files_sha256": "bb3b5384b6d62c0fe0d8e44bd0b2550d70a31d4f5e6464db65721ef3a8860b64"
+    },
+    "reverse-title": {
+      "fix": "8c56d70049228684f2d8d0c1fbae393d44029b28",
+      "parent": "7b51396bee3ca31226df9bfe96277f83b70dbd5c",
+      "regression_files_sha256": "ebc5fc65e0a47a4fcb46ef462241d9b06318981a1eb4075ffe5675d3512138b2"
+    },
+    "sibling": {
+      "fix": "13d15695b3be0d025d10556a108cb935b0d97e61",
+      "parent": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "regression_files_sha256": "2866b42af6d0a7fb8bb3ee8cfe5ac871cad60544efd633df56fb131337c6638b"
+    },
+    "slope-noise": {
+      "fix": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "parent": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "regression_files_sha256": "e8c52a589bfc09d21d7b95d44ec2c6c60515d5c659be35b2f57ca664f8eb7382"
+    },
+    "spec-rows": {
+      "fix": "4def02777749755e40d8cadd7cb3aa1ef3fe4fed",
+      "parent": "bfeb0b54fe621734eac3768482a76fd0bb86783a",
+      "regression_files_sha256": "21454f221c4042a330d6d4208a40aacf1797011622afea8ed1df4f40c30e9c35"
+    },
+    "split-grid": {
+      "fix": "8b9ed96b27b8205295463a0b2803cf76a3ecba95",
+      "parent": "6a1a61bee1ae5d208fd857277415ed6a15954ae9",
+      "regression_files_sha256": "5c7b0573a1c6f8f1ec68e044fbfc0e9d9549ea8d5ee744003db4d3b627dee8ce"
+    },
+    "stacked": {
+      "fix": "f2b0cd43003f3c128162a8ae6132cb00e30a078d",
+      "parent": "171627ff7d62ee8bcf892b78d9578ddd4ac5a903",
+      "regression_files_sha256": "c427d35ae086010a65f520697461db8184792fa8a2b3a0b0ac473445fd926dc3"
+    },
+    "status": {
+      "fix": "7a0acd25ea78ec9b5cb6c86247b15c6c1dbb840b",
+      "parent": "d5fd368d99d19aba060e51f30db47e8a017f046b",
+      "regression_files_sha256": "9931db52ba9d8a0e444881cd9e4707e36856ad47950f1a3171e39d35376c4b41"
+    },
+    "temperature": {
+      "fix": "fb628d7d475864f6c1a807d29ff346d7fd1ded28",
+      "parent": "d780c0a615a7cc83a5dbb648a773dfe15d869790",
+      "regression_files_sha256": "d1b975debc16d10e4be3a27ae7cdc68bfd26fe1315f3ac28aa7f5e8afffcdf41"
+    },
+    "typ-cell": {
+      "fix": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "parent": "f267a7b1c008c9fe486743fc8569ffd581e12f3f",
+      "regression_files_sha256": "0371120aeb5ca94f1e31d498a1deeccf32cedf8a5540579b57ad461fac33e108"
+    }
+  }
+}

@@ -1,0 +1,2422 @@
+{
+  "seed": 9132,
+  "jobs": 24,
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "effort": "high",
+  "plan": [
+    {
+      "pair": 1,
+      "task": "mlcc-powers",
+      "repeat": 1,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 2,
+      "task": "caption-side",
+      "repeat": 1,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 3,
+      "task": "paper-export",
+      "repeat": 1,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 4,
+      "task": "classify",
+      "repeat": 1,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 5,
+      "task": "slope-noise",
+      "repeat": 1,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 6,
+      "task": "sibling",
+      "repeat": 1,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 7,
+      "task": "formula-line",
+      "repeat": 1,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 8,
+      "task": "typ-cell",
+      "repeat": 1,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 9,
+      "task": "legend-cell",
+      "repeat": 1,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 10,
+      "task": "plateau",
+      "repeat": 1,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 11,
+      "task": "exponent",
+      "repeat": 1,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 12,
+      "task": "stacked",
+      "repeat": 1,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 13,
+      "task": "recovery",
+      "repeat": 1,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 14,
+      "task": "gutter",
+      "repeat": 1,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 15,
+      "task": "paper-grid",
+      "repeat": 1,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 16,
+      "task": "temperature",
+      "repeat": 1,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 17,
+      "task": "minor-grid",
+      "repeat": 1,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 18,
+      "task": "cap-rise",
+      "repeat": 1,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 19,
+      "task": "status",
+      "repeat": 1,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 20,
+      "task": "reverse-title",
+      "repeat": 1,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 21,
+      "task": "celsius",
+      "repeat": 1,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 22,
+      "task": "compressed",
+      "repeat": 1,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 23,
+      "task": "power-layout",
+      "repeat": 1,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 24,
+      "task": "dashes",
+      "repeat": 1,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 25,
+      "task": "frame-edges",
+      "repeat": 1,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 26,
+      "task": "fused-grid",
+      "repeat": 1,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 27,
+      "task": "palette",
+      "repeat": 1,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 28,
+      "task": "spec-rows",
+      "repeat": 1,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 29,
+      "task": "charge-origin",
+      "repeat": 1,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 30,
+      "task": "ocr-memo",
+      "repeat": 1,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 31,
+      "task": "current-ticks",
+      "repeat": 1,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 32,
+      "task": "split-grid",
+      "repeat": 1,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 33,
+      "task": "gutter",
+      "repeat": 2,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 34,
+      "task": "ocr-memo",
+      "repeat": 2,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 35,
+      "task": "cap-rise",
+      "repeat": 2,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 36,
+      "task": "classify",
+      "repeat": 2,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 37,
+      "task": "charge-origin",
+      "repeat": 2,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 38,
+      "task": "exponent",
+      "repeat": 2,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 39,
+      "task": "split-grid",
+      "repeat": 2,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 40,
+      "task": "caption-side",
+      "repeat": 2,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 41,
+      "task": "slope-noise",
+      "repeat": 2,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 42,
+      "task": "mlcc-powers",
+      "repeat": 2,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 43,
+      "task": "current-ticks",
+      "repeat": 2,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 44,
+      "task": "celsius",
+      "repeat": 2,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 45,
+      "task": "paper-grid",
+      "repeat": 2,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 46,
+      "task": "status",
+      "repeat": 2,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 47,
+      "task": "spec-rows",
+      "repeat": 2,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 48,
+      "task": "legend-cell",
+      "repeat": 2,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 49,
+      "task": "paper-export",
+      "repeat": 2,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 50,
+      "task": "stacked",
+      "repeat": 2,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 51,
+      "task": "palette",
+      "repeat": 2,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 52,
+      "task": "minor-grid",
+      "repeat": 2,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 53,
+      "task": "power-layout",
+      "repeat": 2,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 54,
+      "task": "compressed",
+      "repeat": 2,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 55,
+      "task": "fused-grid",
+      "repeat": 2,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 56,
+      "task": "reverse-title",
+      "repeat": 2,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 57,
+      "task": "plateau",
+      "repeat": 2,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 58,
+      "task": "sibling",
+      "repeat": 2,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 59,
+      "task": "formula-line",
+      "repeat": 2,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 60,
+      "task": "dashes",
+      "repeat": 2,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 61,
+      "task": "temperature",
+      "repeat": 2,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 62,
+      "task": "typ-cell",
+      "repeat": 2,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 63,
+      "task": "recovery",
+      "repeat": 2,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 64,
+      "task": "frame-edges",
+      "repeat": 2,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 65,
+      "task": "celsius",
+      "repeat": 3,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 66,
+      "task": "temperature",
+      "repeat": 3,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 67,
+      "task": "compressed",
+      "repeat": 3,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 68,
+      "task": "typ-cell",
+      "repeat": 3,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 69,
+      "task": "formula-line",
+      "repeat": 3,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 70,
+      "task": "current-ticks",
+      "repeat": 3,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 71,
+      "task": "exponent",
+      "repeat": 3,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 72,
+      "task": "legend-cell",
+      "repeat": 3,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 73,
+      "task": "palette",
+      "repeat": 3,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 74,
+      "task": "minor-grid",
+      "repeat": 3,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 75,
+      "task": "paper-export",
+      "repeat": 3,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 76,
+      "task": "classify",
+      "repeat": 3,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 77,
+      "task": "caption-side",
+      "repeat": 3,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 78,
+      "task": "spec-rows",
+      "repeat": 3,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 79,
+      "task": "fused-grid",
+      "repeat": 3,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 80,
+      "task": "plateau",
+      "repeat": 3,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 81,
+      "task": "gutter",
+      "repeat": 3,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 82,
+      "task": "reverse-title",
+      "repeat": 3,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 83,
+      "task": "stacked",
+      "repeat": 3,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 84,
+      "task": "split-grid",
+      "repeat": 3,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 85,
+      "task": "power-layout",
+      "repeat": 3,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 86,
+      "task": "paper-grid",
+      "repeat": 3,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 87,
+      "task": "slope-noise",
+      "repeat": 3,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 88,
+      "task": "recovery",
+      "repeat": 3,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 89,
+      "task": "ocr-memo",
+      "repeat": 3,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 90,
+      "task": "status",
+      "repeat": 3,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 91,
+      "task": "frame-edges",
+      "repeat": 3,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 92,
+      "task": "mlcc-powers",
+      "repeat": 3,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 93,
+      "task": "dashes",
+      "repeat": 3,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 94,
+      "task": "cap-rise",
+      "repeat": 3,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 95,
+      "task": "sibling",
+      "repeat": 3,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 96,
+      "task": "charge-origin",
+      "repeat": 3,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 97,
+      "task": "sibling",
+      "repeat": 4,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 98,
+      "task": "stacked",
+      "repeat": 4,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 99,
+      "task": "compressed",
+      "repeat": 4,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 100,
+      "task": "recovery",
+      "repeat": 4,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 101,
+      "task": "legend-cell",
+      "repeat": 4,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 102,
+      "task": "minor-grid",
+      "repeat": 4,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 103,
+      "task": "frame-edges",
+      "repeat": 4,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 104,
+      "task": "exponent",
+      "repeat": 4,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 105,
+      "task": "formula-line",
+      "repeat": 4,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 106,
+      "task": "caption-side",
+      "repeat": 4,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 107,
+      "task": "reverse-title",
+      "repeat": 4,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 108,
+      "task": "paper-grid",
+      "repeat": 4,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 109,
+      "task": "mlcc-powers",
+      "repeat": 4,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 110,
+      "task": "plateau",
+      "repeat": 4,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 111,
+      "task": "typ-cell",
+      "repeat": 4,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 112,
+      "task": "palette",
+      "repeat": 4,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 113,
+      "task": "temperature",
+      "repeat": 4,
+      "clients": [
+        "111",
+        "100"
+      ]
+    },
+    {
+      "pair": 114,
+      "task": "power-layout",
+      "repeat": 4,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 115,
+      "task": "charge-origin",
+      "repeat": 4,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 116,
+      "task": "slope-noise",
+      "repeat": 4,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 117,
+      "task": "spec-rows",
+      "repeat": 4,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 118,
+      "task": "split-grid",
+      "repeat": 4,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 119,
+      "task": "paper-export",
+      "repeat": 4,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 120,
+      "task": "status",
+      "repeat": 4,
+      "clients": [
+        "110",
+        "001"
+      ]
+    },
+    {
+      "pair": 121,
+      "task": "celsius",
+      "repeat": 4,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 122,
+      "task": "cap-rise",
+      "repeat": 4,
+      "clients": [
+        "100",
+        "010"
+      ]
+    },
+    {
+      "pair": 123,
+      "task": "current-ticks",
+      "repeat": 4,
+      "clients": [
+        "011",
+        "101"
+      ]
+    },
+    {
+      "pair": 124,
+      "task": "dashes",
+      "repeat": 4,
+      "clients": [
+        "000",
+        "011"
+      ]
+    },
+    {
+      "pair": 125,
+      "task": "gutter",
+      "repeat": 4,
+      "clients": [
+        "101",
+        "110"
+      ]
+    },
+    {
+      "pair": 126,
+      "task": "fused-grid",
+      "repeat": 4,
+      "clients": [
+        "010",
+        "000"
+      ]
+    },
+    {
+      "pair": 127,
+      "task": "ocr-memo",
+      "repeat": 4,
+      "clients": [
+        "001",
+        "111"
+      ]
+    },
+    {
+      "pair": 128,
+      "task": "classify",
+      "repeat": 4,
+      "clients": [
+        "001",
+        "111"
+      ]
+    }
+  ],
+  "runtime": {
+    "freehand": "freehand 0.1.3",
+    "installed": {
+      "runtime/agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+      "runtime/providers.py": "1e76c8e359d3fa04a79ae2b5aebe2a8a402df46b77c7f059462e7398a3d2b968",
+      "session.py": "d600d48c8fee7e9124eac8d248060305be1d149cead324b40085a3781e8b5f96",
+      "cli.py": "5e20ee26ad89e85e8ad5ca49759736359540ab19ada5fd02386e42aa620328f9"
+    },
+    "python": "3.11.15 (main, May 10 2026, 19:23:07) [Clang 22.1.3 ] 9.1.1 2.4.6 1.17.1 5.0.0 1.28.0 12.3.0",
+    "pi": "1.10.0",
+    "pi_bundle": "bd3b56ff2069aaa01d00f36bfef5a0697bb38607dcb048e1df82990c8db38a94",
+    "node": "v26.8.2"
+  },
+  "hashes": {
+    "history_run.py": "9df8bda5846ef24f5c8c16e9c4ed3e34385142cd1f70d1a074f8dede17d2ad39",
+    "history_fixtures.py": "a7a68d2515ee46878d6a91464c3c395bd8940f567919f293bea065e4eb4b3069",
+    "history_cases.py": "3c3f75208339c63b226560cc6d4e3ab6b598231b97824e6670f088fafc650ef6",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "run.py": "7ab0ed0c152fcd75ae2bf5454b1c46314e5e28ac44f3d80e4290e24d33fedb4f",
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "tune.py": "444031999730b1115d3e41c371fc7fece3a30477adee0e1f8f0fd797f520674a",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "loop_run.py": "a3ffb8b9e6812edb2a3d62143f5cd7745b8c3ff180cd6b734ec9c0fb0bdc966f",
+    "loop_launch.py": "800f6228a27415d26a1f6b84c2d249e3a9372d31bd87941e2794d4f8daf7f4f4",
+    "loop_wire.py": "abd27f74da946f8fa177ec5fc036077c4ddefb6fa3356df0f6eaddd6bd16717b",
+    "loop_cases.py": "4516dfcd67a3687878fcf16198c83763af9dc870c8ead672255b5b5cf6e7c681",
+    "history_audit.py": "e283d2a668d4e960a322576e59bccf980e929ebbb26fc0f9eaac8f30450ca16b",
+    "batch_meter.py": "4ef2d143c6d3daa6f4ef412ebf8a7b0ed0596ad4eb940c8a89d561f93f752343",
+    "batch_run.py": "867d9c7c4c351e7f30509aa52048470b48dc0f1fe7f998449274de099f3e5c62",
+    "batch_probe.py": "bce1de6a0ff474e4e77074bb89a1a02db0b9bbd5251f43408d65a97d4102cc06",
+    "prompt_run.py": "355010df3633dd48a62788d2e73f9d91d8c72975b700c3ba9b562616e7653c8e",
+    "adapted_run.py": "b2212973635eed8151f38a86bf5a0d5ae3f53e3d53d0c0a9df9064360d1a1567",
+    "adapted_holdout.py": "293af53cb1baabe5b3bcfb2f7cb9c7347c927c3525dc3e9dcfce29e1210e3d63",
+    "decision_run.py": "fd535919c414fbc3bfa47c06e17f2d4da4f9335c516008b8969ac375f376b11c"
+  },
+  "issues": {
+    "spec-rows": "The output-charge table reader sometimes reports a row number, footnote or test condition as Qoss, Co(er) or Co(tr). Recognize split symbols as well as intact ones, prefer exact symbols, and read the actual typical value. Handle inline conditions, frequencies, ranges, min/typ/max columns, single-digit footnotes and parenthesized multi-digit values. Do not invent a value from a condition-only row.",
+    "mlcc-powers": "Vector MLCC plots misread a base 10 with raised exponent as a single number like 102. Recover explicitly positioned superscripts including negative exponents on either axis. Provide an _explicit_power_labels helper and use it. If mixed-size tick glyphs cannot be paired, refuse that axis and chart with a reason containing 'mix glyph sizes' and no curves. Keep ordinary single-size labels working.",
+    "gutter": "The body-diode crop widens into a neighboring column when a rotated reverse-drain title has unrelated words to its left. Limit expansion to the title's own x band. The blanking step also erases rotated curve labels and damages the plot frame. Only blank gutter titles left of the numeric y ticks, preserving in-plot text and the plot hint.",
+    "reverse-title": "The body-diode finder cuts the rotated onsemi y title 'IS, Reverse Drain Current (A)' off its crop. Treat the split title words like other source current titles, including the usual three point margin. Do not pull a neighboring plot's numeric tick into the crop.",
+    "paper-grid": "On a page of paper line-and-marker plots, gridlines in a neighboring panel contaminate the current panel's calibration. Only use grid rules from the panel's own plot box on both axes.",
+    "paper-export": "In paper line-and-marker extraction an unverified axis can produce ok curves, unmarked vertices become data, and unbound error bars leak into CSV. Propagate axis uncertainty to bound curves (e.g. reason 'y axis unverified'), preserve binding separately, count withheld vertices as vertices_withheld and report only marked points, marking partial curves unverified. Unbound paths need status unbound, zero points and empty x/y. Omit them from CSV and append curve_status and chart_status columns. Clean panels should still work.",
+    "sibling": "After the recovery change, sparse gate OCR misses real labels between two surviving ticks. Use a 3 pt occupied row radius and require recovered labels within min(10% of row step, 2 pt) of their predicted position. In the finder a caption straddling two columns is attached to a nearby grid barely overlapping its edge. Require the sibling recovery grid to span the caption centre.",
+    "recovery": "Fix these related corpus recovery regressions. Gate axis OCR must not average conflicting labels into an occupied row, but should recover missing rows. It must allow decimal-loss repair before range rejection when anchored by explicit decimals. Body-diode contiguous stroke merging must not cross a junction even if the competitor has only one segment. Sibling caption recovery must not bind a grid in a disjoint column.",
+    "stacked": "On a page with titles above stacked frames, gate-charge axis evidence makes the finder shift every caption up one plot. When both caption directions assign at least two frames, prefer the direction assigning more frames. Preserve existing behavior for ties, sparse evidence and captions-below pages.",
+    "fused-grid": "A nearby parallel curve can fuse into a grid rule even without a clear valley. Binding the wide run's centre shifts calibration. Recover the actual rule from its coverage and peer evidence when observable, including off-centre and partially fused strokes. Refuse ambiguous two-stroke runs rather than serving a displaced axis. Preserve legitimate bold rules and ordinary grids.",
+    "split-grid": "A nearby parallel curve merges into the zero grid rule in one raster, shifting its centre. Separate anomalously wide rule runs at a real coverage dip between two strokes. Use the existing pitch evidence to select the rule. Do not split a curve lying on a rule. If both split candidates fit equally well, refuse rather than breaking ties by weight. Support black and grey rules.",
+    "classify": "The finder sends MLCC plots such as Capacitance Freq., Capacitance Temp., Capacitance vs. Frequency and Capacitance - DC Bias to the MOSFET digitizer. Classify them as mlcc_capacitance even with only the caption, including title ownership. Preserve semiconductor capacitance classification when Ciss, Coss, Crss or junction evidence is present.",
+    "status": "A title matched by the RDS(on) temperature digitizer silently disappears when its panel fails the ownership selector. In the fail-closed flow, report one explicit refusal in errors with the original page and diagram and a reason constant PANEL_OWNERSHIP_UNPROVEN in rdson_temperature. Do not digitize the unowned panel.",
+    "dashes": "Typographic hyphens, dashes U+2010 through U+2015, minus U+2212 and soft hyphen break chart titles. Normalize to ASCII hyphen for matching and returned titles. Cover RDS(on) temperature title detection and ownership, current title detection, breakdown classification and source-to-drain body diode title identity, including nearby misleading gate text.",
+    "ocr-memo": "With the Tesseract memo enabled, missing images or unidentified Tesseract installations change subprocess behavior. If a key cannot be built, call subprocess.run unchanged and return its object. A version probe must succeed and name tesseract and the language listing must succeed. Never remember failed fingerprints or store invalid results.",
+    "exponent": "Capacitance axis number parsing drops spreadsheet-style scientific notation (1E+4, 1.0E+02, 1E-01). Support signed powers of ten without accepting mixed suffix/exponent forms, units as plain numbers, or breaking existing SI and superscript labels.",
+    "palette": "Excel-drawn vector capacitance curves in the default Office muted blue, red and green series palette are discarded. Recognize these series strokes without accepting near-grey gridlines or pale fill-like tints. Preserve existing curve colors.",
+    "minor-grid": "The grid anchor accepts a chain of log minor lines when a major rule is missing. It also seats axes on decorative grids and incomplete registrations with a lost frame. Reject these false registrations while accepting a full decade grid with one unread label. Validate grid spacing and coverage against the implied axis including its minor rules.",
+    "compressed": "Grid registration accepts an axis compressed by roughly a quarter against the label spacing. Reject materially distorted pitch, even for an internally consistent three-line raster. anchor_axis_on_grid should raise RuntimeError and check_served_on_grid should return unverified. Preserve true lines with small offsets.",
+    "temperature": "Two validation regressions. Breakdown temperature ticks lose a separate adjacent textual minus. Bind it and center on the entire signed label, rejecting competing text signs with RuntimeError containing 'ambiguous textual-minus' and text plus drawn minus with 'ambiguous minus-sign'. Also permit a common left inset up to 6% for source-owned vector capacitance traces, retaining the tighter raster rule.",
+    "plateau": "A long horizontal Miller plateau disappears during gate-curve raster cleanup. Recover a continuous flat run on the middle of the original stroke in _trace_gate_curve. In gate_charge_trace add _source_plateau_band_centre(left, right, gray) returning a row or None. Strip grid-rule edges and reject rule-only, partial or distant bands. Allow up to two specks inside a gap via _plateau_bridge_ends(ordered, min_gap), preferring the far endpoint but still listing shorter candidate indices. Preserve the stroke centre after smoothing.",
+    "typ-cell": "Fix parse_capacitance_anchors for Ciss, Coss and Crss spec tables. Read the typical pF cell, never VDS or a frequency from a condition. Handle split and uppercase conditions, dash placeholders, empty columns and conditions after the unit. Max-only, missing, unitless and other-unit rows must not create anchors. Keep actual values equal to VDS and preserve valid rows even if a unitless chart label follows.",
+    "charge-origin": "In output_charge.evaluate_trace reject nonfinite or nonpositive table references and offset origins (qoss_trace_not_from_origin). Effective capacitance must integrate absolutely from zero volts even if the trace starts slightly above zero. Extend the first slope back to zero, store coss_eff_integral_pc and coss_eff_rel_error in anchor, and reject deviations over 5% as coss_eff_anchor_mismatch. Accept q_quantum_pc and v_quantum_v keywords and account for pixel quantization. Withhold unresolved slopes with a coss_eff_unresolved reason. Preserve smooth valid traces.",
+    "slope-noise": "Fix the error bound on Coss_eff in output_charge. Horizontal sample error needs to bound the true slope, including its own uncertainty. In _window_slope use sensitivity S=sum(abs(weights)) and bound (q_err+abs(slope)*v_err)*S/(1-v_err*S), infinite for a nonpositive denominator. Increasing declared noise on identical samples must never turn a rejection into a pass. Charge full higher-order fit disagreement without subtracting noise, use the narrowest acceptable window and preserve accuracy against the same fit on exact charge at each served half-window.",
+    "legend-cell": "MLCC PDF legend strings can contain terminal control characters and spreadsheet formulas. In mlcc_vector add _cell(text) for CSV and terminal labels. Strip ASCII controls including ESC, then prefix a single quote if the cleaned text starts with =, +, - or @. Preserve ordinary labels. Apply it when emitting legend strings.",
+    "formula-line": "Fix rdson_temperature formula detection for RDS(on)=f(Tj) split across subscript baselines. Add _subscript_merged_formula_text(words, bbox) using local Word objects. Group words when vertical overlap is at least half the smaller height. Join each row with spaces from left to right, preserving punctuation. Read rows top to bottom. Make the formula matcher and detection path handle the reconstructed spaced expression.",
+    "power-layout": "Fix MLCC logarithmic axis labels in mlcc_vector. In some PDFs 10 and its raised exponent form separate words, separate lines, or adjacent text at the same font size. They must read as powers of ten for both axes including negative exponents. A high baseline is evidence even without a smaller font. Preserve plain decimal words and the existing refusal behavior for ambiguous labels.",
+    "caption-side": "A plot without a solid grid can sit above its caption even near the page top. Integrate a finder_caption_side helper into the finder. caption_owns_plot_above(title_bbox, lines, page_width, axis_direction, is_caption_line) should accept explicit above evidence or a nearby same-column numeric tick row just above, except when an earlier caption owns that plot or axis evidence says below. Lines are (text,bbox) pairs. Ignore prose. bound_to_caption_column(bbox, title_bbox, words, half_width, page_width) should recenter a merged side-by-side caption crop on its own caption, keeping its y labels and excluding the neighbor. Words also use (text,bbox). Leave lone captions alone.",
+    "frame-edges": "Add gate_charge_plot_box.bind_plot_box_to_rules(gray, box, *, x_ticks_px=None, y_ticks_px=None) returning (corrected_box, binding). Align a gate charge plot box to the outermost served rules on each seated axis. Ticks are (value,pixel) pairs in continuous pixel coordinates, round edges to integers. Clip stacked neighbors and text, extend over missed labels to a continuous frame up to two tick intervals beyond labels, never bridge blank paper. Expand clipped edges to include all rules. binding has changed and x/y entries. Use 'not_seated' for an untouched axis without ticks. Otherwise give lo/hi edge reasons 'bound_to_rule', 'frame_beyond_last_rule' for a retained frame, or 'bound_to_frame_beyond_last_rule' for clipping to it.",
+    "current-ticks": "Extend numeric_axis with parse_tick_text(text, quantity=None) and support quantity in fit_numeric_axis. Unicode superscript powers of ten, including negative exponents, should work on any axis. In current_a context only, accept spreadsheet exponents and SI prefixes p,n,u,\u00b5,\u03bc,m with optional trailing A. Return None for invalid, compound or wrong-unit tokens. Mixed valid labels on a decade ladder should give one accurate log10 fit. Preserve RuntimeError diagnostics containing 'monotone' for a reversed ladder and 'untrusted' for inconsistent spacing including a one-decade slip.",
+    "cap-rise": "Superjunction Crss can fall then rise slightly. Let mosfet_capacitance.trace_validation_summary accept capacitance_titles_confirmed=False and exempt a rise only if confirmed, fall_before_min_fraction exceeds rise_after_min_fraction and the rise is at most 0.25. In capacitance_validation add fall_then_rise_fractions(pixel_points, plot_height) for robust fall and rise around the minimum, using downward-positive y. Return None for very short traces. Add axis_title_identity.capacitance_titles_confirmed(x,y) returning (bool,reason). Require a VDS axis and capacitance in farads. Reject VDS used only as a condition, bare C, coulombs, temperature and inverse units. Use capacitance_titles_unevaluated for missing text and capacitance_y_title_contradicted for a wrong y title.",
+    "celsius": "Unify transfer and diode temperature parsing. Extend transfer_temperature_labels with temperature_labels(words) retaining positions (value_c, prefixed, x0), temperature_values(words) and temperature_values_in_text(text) returning sorted unique Celsius values. Accept Tj/T_J/Tc/T, split signs and degree units, Unicode minus, \u2103, \u00baC, \u02daC, o C and deg C, and adjacent labels sharing a \u00b0CT token. Keep prefix words inside the box. Refuse unrelated numbers, large gaps and temperatures outside -100..250. Preserve LEGEND_LINE_RE's role group for ', max' through normalize_temperature_text. Use the parser for diode_forward_voltage._temperatures and diode_legend_color.temperatures_from_source_words."
+  },
+  "memory_hash": "3f3c0d8c3629f96b1052733d02bd79681fabf4e1b53b9301689a1feee8ea9fca",
+  "system": {
+    "000": "aea7a9a804c2c1fa32fc42b90b36dd4cc49cc320afddf1f8ea624766e010802c",
+    "001": "f4e9aa724e00ccd6a8e673fe9bbc57f3e5ca978ed274f87c0b87499a819ece0d",
+    "010": "187417ad6bc13705164193f7b2efa5f5dd472c533f6c5567b6023a557901e1e2",
+    "011": "c83ad8eea37863ca7085d7069622318356faffc93fce2267d4c0cb828a8259fb",
+    "100": "17d40649fb6e93bae659e267bdb618f21447dbfda45b03c8257523f9e8d022dd",
+    "101": "95fad0a74af663c884506c444c3a9dae43c5f96ca397471d268e08ad0924ca7d",
+    "110": "dd29588ab29ef2013f425569cbb25c87d4412e8b9de5f66fbe812c02ef1b5f5b",
+    "111": "385caebd1279a795372be5f9785ae690c06473d93cfe553e065559258b66bfce"
+  },
+  "schema": {
+    "000": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "001": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "010": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "011": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "100": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "101": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "110": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "111": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21"
+  },
+  "prompts": {
+    "spec-rows": "eb88a0d1cfbdfed07a9934f3f8ffefc104775feeadc13a83db774f0bfdbbf16d",
+    "mlcc-powers": "16f5bc9e956a1d284e850470ac37d9be8032a00205539f9aff2b28d6945b6aea",
+    "gutter": "3c65555c223681017a135b7f95f6ed4299fcc1b77bd97ce486d498a70335811c",
+    "reverse-title": "0c40efbc2f83c819aae57448720af5af599c2e7de58f1f946787cc557cf44df6",
+    "paper-grid": "312ad8548406dc198cb91167fa3c5d77ae952a33821a6977e51980ad935a8fa1",
+    "paper-export": "b6bda04d483e82817de88d6fbe4e29ef5cafb906c1739539e7683dec05aabd95",
+    "sibling": "ea81f21d1e8461a48ae121544cccfe19c282415bff97bbeedb2ab67ba5ff3590",
+    "recovery": "53becb1fc4a57d93d81a6c6cc32dbbf922c6694daaf3bf522299d560e9fe1462",
+    "stacked": "118a6774f0c5ee6796d0ed37861176f65d0f3ad08bf07192db8ae5484fb62906",
+    "fused-grid": "249bd12d0ba0c561576e025abd5cfead3019ae11ad8f330e718cdf2d19bba826",
+    "split-grid": "a63799be6b92280d8392c49c59460559ec0bb79f2c7f8283e39c185f60a56ae6",
+    "classify": "75970e3a5da05d282cd8ccf669f88c04c7e20b882cefe49465e4e5a901d1c58f",
+    "status": "c5c99e2cb8c21cfe073ad551acbd95fdaa089cf100a41767979c8345605ef715",
+    "dashes": "b25d2cc9ca88876426e32cd78fac8051ab17cd05af902590e89afaa67361b94d",
+    "ocr-memo": "f94127376b964cabfa4036f1ed282f5fc5601dc4baa0824f035e2f6e8105c62e",
+    "exponent": "d572380dac490e831bf27023450a646f209ece3a99817889f7528140fe02ddbb",
+    "palette": "4ac386bfb08d3cb0eddcb91b33294ec1f7890242c139bb9e743cc497d1abc5d2",
+    "minor-grid": "a351d8ab78487acb3f91ed45e448a4aa5b1c0e775c3c4d95aee406b9abff4cb5",
+    "compressed": "cddd1a37bc38d88c938c28900fc3eb51667423f3c41d2da88fae5d736c0609c0",
+    "temperature": "910484d53ec0add175e54d4ddddfb3db01f3c47c4999ba0295a1d1c8cd50b92b",
+    "plateau": "00c4b6ed210098acc805de39e335eea68b8625dd8029c6f6f7f1f5987bced15f",
+    "typ-cell": "0ca01ca074f614cb80584733ec08931620eea6e7860abdfc57eec21f1fc0ebe0",
+    "charge-origin": "4b2f8574f1116c39b3458ff5999ea0ea2022f8b23d36db63743722e51b231e8a",
+    "slope-noise": "3a640d788950ea4cbeb7221e0a9522fd8aec3dc0443e889f91a58837bfbf536a",
+    "legend-cell": "21dd0a29c0cd21369f6526234a708f983fa545b7f99bacf20283d0e37529e128",
+    "formula-line": "2829f88eef137d6da2c9a1d4ae2de5fbd5e912a95d2663499401711d47df0831",
+    "power-layout": "5c2acba5382984183b11c11f633e9012bc580ef20a1dc53d1824f547d3b8e03e",
+    "caption-side": "1ceb62a62d45dd7f3e09c637db5ce63c9c43c9505af5108c8038ce93e45564d1",
+    "frame-edges": "e37a16e7df683a397dc871ee9e5dc4d6c8d816dd7c7cc4773fff9798bbed5bd7",
+    "current-ticks": "6295151a00ad278b484091f86acb1b83c82ddb956d51003ac0a08fd4baa071cb",
+    "cap-rise": "c724ecf934ac155116175f046d71137b62a3035c908b9ce3cf5bf952bf458499",
+    "celsius": "3da4eaeab6e871fb379134c756be02c05c67995f0c590982439f210a58f4e5bf"
+  },
+  "factors": [
+    "transcript",
+    "Once you know where the behavior comes from and how to check the fix, make the smallest complete change. Read more only to resolve a specific question that could change the implementation.",
+    "Apply related edits together before running a focused check. Use its result to decide whether another edit is needed."
+  ],
+  "calibration": [
+    {
+      "name": "spec-rows",
+      "parent": "bfeb0b54fe621734eac3768482a76fd0bb86783a",
+      "fix": "4def02777749755e40d8cadd7cb3aa1ef3fe4fed",
+      "tests": "21454f221c4042a330d6d4208a40aacf1797011622afea8ed1df4f40c30e9c35",
+      "bad": {
+        "source": "d2a8c840024a5cc7f493c79d00df7701654dd51bd964ca143c37f566c17a7db8",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_refs.py::test_split_coer_symbol_skips_row_index_column": "failed",
+          "tests/test_capacitance_refs.py::test_split_cotr_symbol_slices_original_text": "passed",
+          "tests/test_capacitance_refs.py::test_coer_on_row_index_with_unsplit_symbol_unchanged": "passed",
+          "tests/test_capacitance_refs.py::test_footnote_after_split_symbol_is_not_the_value": "failed",
+          "tests/test_capacitance_refs.py::test_exact_symbol_beats_earlier_spaced_mention": "passed",
+          "tests/test_capacitance_refs.py::test_parenthesised_multi_digit_value_is_not_a_footnote": "passed",
+          "tests/test_capacitance_refs.py::test_condition_voltage_is_not_qoss": "failed",
+          "tests/test_capacitance_refs.py::test_inline_conditions_are_not_qoss": "failed",
+          "tests/test_capacitance_refs.py::test_condition_range_and_garbled_decimal_are_not_cotr": "failed",
+          "tests/test_capacitance_refs.py::test_placeholder_dash_and_value_labels_are_not_conditions": "failed",
+          "tests/test_capacitance_refs.py::test_at_frequency_condition_is_not_qoss": "failed",
+          "tests/test_capacitance_refs.py::test_footnotes_figures_bounds_and_typ_column": "failed",
+          "tests/test_capacitance_refs.py::test_value_words_are_not_condition_names": "passed"
+        }
+      },
+      "fixed": {
+        "source": "16b26987108878a77933968c8b86e87b5cd88d8df262bb88b1f2452f1320a9cd",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_refs.py::test_split_coer_symbol_skips_row_index_column": "passed",
+          "tests/test_capacitance_refs.py::test_split_cotr_symbol_slices_original_text": "passed",
+          "tests/test_capacitance_refs.py::test_coer_on_row_index_with_unsplit_symbol_unchanged": "passed",
+          "tests/test_capacitance_refs.py::test_footnote_after_split_symbol_is_not_the_value": "passed",
+          "tests/test_capacitance_refs.py::test_exact_symbol_beats_earlier_spaced_mention": "passed",
+          "tests/test_capacitance_refs.py::test_parenthesised_multi_digit_value_is_not_a_footnote": "passed",
+          "tests/test_capacitance_refs.py::test_condition_voltage_is_not_qoss": "passed",
+          "tests/test_capacitance_refs.py::test_inline_conditions_are_not_qoss": "passed",
+          "tests/test_capacitance_refs.py::test_condition_range_and_garbled_decimal_are_not_cotr": "passed",
+          "tests/test_capacitance_refs.py::test_placeholder_dash_and_value_labels_are_not_conditions": "passed",
+          "tests/test_capacitance_refs.py::test_at_frequency_condition_is_not_qoss": "passed",
+          "tests/test_capacitance_refs.py::test_footnotes_figures_bounds_and_typ_column": "passed",
+          "tests/test_capacitance_refs.py::test_value_words_are_not_condition_names": "passed"
+        }
+      }
+    },
+    {
+      "name": "mlcc-powers",
+      "parent": "e2d8ddc79e3283a67ad9a8cc6ff1092170c58239",
+      "fix": "bfeb0b54fe621734eac3768482a76fd0bb86783a",
+      "tests": "082e92361e49ce9883ec3344b0c8333a9479b9e92df61d8d1116dc449e6194d8",
+      "bad": {
+        "source": "8612997c03afbf99640dc463682391a1a14f47c8d3c69d47ebd7f5bead64fd77",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_negative_exponents_far_tail_both_axes": "failed",
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_plain_number_labels_unchanged": "passed",
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_positive_exponents_read_as_powers_of_ten": "failed",
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_unpaired_superscript_label_refuses_axis": "failed"
+        }
+      },
+      "fixed": {
+        "source": "d2a8c840024a5cc7f493c79d00df7701654dd51bd964ca143c37f566c17a7db8",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_negative_exponents_far_tail_both_axes": "passed",
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_plain_number_labels_unchanged": "passed",
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_positive_exponents_read_as_powers_of_ten": "passed",
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_unpaired_superscript_label_refuses_axis": "passed"
+        }
+      }
+    },
+    {
+      "name": "gutter",
+      "parent": "85d122d565bf2fce41b2c723315c658b59edbf5c",
+      "fix": "4b871dfdaab3ede4edc449a197853cd779a8bf6a",
+      "tests": "88fc60c3928f7094bb3b405cc95f3cce3d9637f74f2a5f3020142c2dbc7b641b",
+      "bad": {
+        "source": "40e13444c4e85c9885fa1d23a981d71f2bb90f42405b753bddb15ccd22e84998",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_crop_transform.py::BlankRotatedWordsTests::test_in_plot_rotated_label_keeps_frame_and_hint": "failed",
+          "tests/test_crop_transform.py::BlankRotatedWordsTests::test_only_gutter_title_left_of_tick_labels_is_blanked": "failed",
+          "tests/test_finder_review_blockers.py::BodyDiodeAxisGutterOwnershipTests::test_reverse_drain_title_ignores_neighbour_gutter_words": "failed"
+        }
+      },
+      "fixed": {
+        "source": "8612997c03afbf99640dc463682391a1a14f47c8d3c69d47ebd7f5bead64fd77",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_crop_transform.py::BlankRotatedWordsTests::test_in_plot_rotated_label_keeps_frame_and_hint": "passed",
+          "tests/test_crop_transform.py::BlankRotatedWordsTests::test_only_gutter_title_left_of_tick_labels_is_blanked": "passed",
+          "tests/test_finder_review_blockers.py::BodyDiodeAxisGutterOwnershipTests::test_reverse_drain_title_ignores_neighbour_gutter_words": "passed"
+        }
+      }
+    },
+    {
+      "name": "reverse-title",
+      "parent": "7b51396bee3ca31226df9bfe96277f83b70dbd5c",
+      "fix": "8c56d70049228684f2d8d0c1fbae393d44029b28",
+      "tests": "ebc5fc65e0a47a4fcb46ef462241d9b06318981a1eb4075ffe5675d3512138b2",
+      "bad": {
+        "source": "a386b338289ccba45217ea662634b3e86532f67bf8398978c43c4d90cc447b39",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_finder_review_blockers.py::BodyDiodeAxisGutterOwnershipTests::test_reverse_drain_title_expands_without_neighbour_gutter_tick": "failed"
+        }
+      },
+      "fixed": {
+        "source": "384b50459ed29dfe1b90b3c012643c7f2893fdc837247aec7308495fe6d59677",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_finder_review_blockers.py::BodyDiodeAxisGutterOwnershipTests::test_reverse_drain_title_expands_without_neighbour_gutter_tick": "passed"
+        }
+      }
+    },
+    {
+      "name": "paper-grid",
+      "parent": "ab4e76e31e58b1df613f254f219aabef94de4f31",
+      "fix": "c419b43af7b9ec565bd93d3ed93ebae42bfc3833",
+      "tests": "4ee0a94dc88627b73e3608b9527524e696de8310b5a584aa8c42cd19fe3b7a1c",
+      "bad": {
+        "source": "20fb4a204e89bf24a78d7ef37fc1817a70d4ddc6069561caa7ff40fd1ac2bbb3",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_paper_line_marker.py::Gridlines::test_neighbour_panel_rules_excluded": "failed"
+        }
+      },
+      "fixed": {
+        "source": "e6725ebf225e807ae80fb4220649f8df8139123f246a87de6d4b626bd8a268b3",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_paper_line_marker.py::Gridlines::test_neighbour_panel_rules_excluded": "passed"
+        }
+      }
+    },
+    {
+      "name": "paper-export",
+      "parent": "a52824ed9bb4849804c0c7c7eda77b482db676cd",
+      "fix": "85d122d565bf2fce41b2c723315c658b59edbf5c",
+      "tests": "bc04edd20411ed414d564981b8bfca185f6ed574f8d5d5c8382737c2e7850a9f",
+      "bad": {
+        "source": "04ed456de9e875062a3ab9cf82201224f634b22c65c2f44563ff3757a56d44d7",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_clean_panel_is_ok": "passed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_csv_rows_carry_status_and_skip_unbound_paths": "failed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_unbound_error_bar_paths_carry_no_values": "failed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_unmarked_vertices_are_withheld": "failed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_unverified_axis_keeps_curve_below_ok": "failed"
+        }
+      },
+      "fixed": {
+        "source": "40e13444c4e85c9885fa1d23a981d71f2bb90f42405b753bddb15ccd22e84998",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_clean_panel_is_ok": "passed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_csv_rows_carry_status_and_skip_unbound_paths": "passed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_unbound_error_bar_paths_carry_no_values": "passed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_unmarked_vertices_are_withheld": "passed",
+          "tests/test_paper_line_marker.py::SyntheticReviewCases::test_unverified_axis_keeps_curve_below_ok": "passed"
+        }
+      }
+    },
+    {
+      "name": "sibling",
+      "parent": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "fix": "13d15695b3be0d025d10556a108cb935b0d97e61",
+      "tests": "2866b42af6d0a7fb8bb3ee8cfe5ac871cad60544efd633df56fb131337c6638b",
+      "bad": {
+        "source": "1d411ae6d1c1908162fdb3f5743378a3e8135f04214a478ce866f399400e21ad",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_recovers_every_missing_row_between_two_read_ticks": "failed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_refuses_a_label_off_the_axis_by_position": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_sibling_recovery_binds_the_grid_over_the_caption_centre": "failed"
+        }
+      },
+      "fixed": {
+        "source": "a4ae33f3097309288893b580006ac60492bd0ed8d9792ef188a472805732c9d1",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_recovers_every_missing_row_between_two_read_ticks": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_refuses_a_label_off_the_axis_by_position": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_sibling_recovery_binds_the_grid_over_the_caption_centre": "passed"
+        }
+      }
+    },
+    {
+      "name": "recovery",
+      "parent": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "fix": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "tests": "bb3b5384b6d62c0fe0d8e44bd0b2550d70a31d4f5e6464db65721ef3a8860b64",
+      "bad": {
+        "source": "8cc2481a34128eac765085af60483210891a7abf845c360131fe269405f2a9eb",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_decimal_loss_repairs_out_of_range_reads": "failed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_does_not_refill_an_occupied_label_row": "failed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_still_adds_a_missing_row_on_the_axis": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_sibling_recovery_does_not_bind_a_disjoint_column": "failed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_stroke_merge_refuses_a_junction_with_a_single_segment_branch": "failed"
+        }
+      },
+      "fixed": {
+        "source": "1d411ae6d1c1908162fdb3f5743378a3e8135f04214a478ce866f399400e21ad",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_decimal_loss_repairs_out_of_range_reads": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_does_not_refill_an_occupied_label_row": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_fill_in_still_adds_a_missing_row_on_the_axis": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_sibling_recovery_does_not_bind_a_disjoint_column": "passed",
+          "tests/test_corpus_fix_review_findings.py::ReviewFindingTests::test_stroke_merge_refuses_a_junction_with_a_single_segment_branch": "passed"
+        }
+      }
+    },
+    {
+      "name": "stacked",
+      "parent": "171627ff7d62ee8bcf892b78d9578ddd4ac5a903",
+      "fix": "f2b0cd43003f3c128162a8ae6132cb00e30a078d",
+      "tests": "c427d35ae086010a65f520697461db8184792fa8a2b3a0b0ac473445fd926dc3",
+      "bad": {
+        "source": "c88372279962a96bd4f68712b29c5f27d386d2595fce3911569e0a6afc0ba026",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_finder_review_blockers.py::FinderProductionPathGuardTests::test_captions_above_layout_wins_over_below_only": "failed",
+          "tests/test_finder_review_blockers.py::FinderProductionPathGuardTests::test_captions_below_layout_keeps_below_when_it_titles_more_frames": "passed"
+        }
+      },
+      "fixed": {
+        "source": "6e28a0b294d8a551294d37c231fb782a22daa1ba98357380752f1e9abeb4d550",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_finder_review_blockers.py::FinderProductionPathGuardTests::test_captions_above_layout_wins_over_below_only": "passed",
+          "tests/test_finder_review_blockers.py::FinderProductionPathGuardTests::test_captions_below_layout_keeps_below_when_it_titles_more_frames": "passed"
+        }
+      }
+    },
+    {
+      "name": "fused-grid",
+      "parent": "8b9ed96b27b8205295463a0b2803cf76a3ecba95",
+      "fix": "b97bc2d1551a9d6e5b1831220653887800207627",
+      "tests": "c30d6e6fa0a9b6c33776e57a7c02499fe2bcd08d5c16d07b1a178439afd7512d",
+      "bad": {
+        "source": "ec6d519be6e5d73e7385af03b6a95f8ce55c30d2fda8174a0b8fb3ca78425f75",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_curve_fused_with_the_rule_is_served_on_the_rule": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_bold_rules_are_kept": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_curve_on_the_rule_off_centre_is_recovered": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_curve_sliding_onto_the_rule_never_serves_wrong": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_gap_ink_sweep_never_serves_wrong": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_guard_needs_peers_and_an_anomalous_width": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_partial_fusion_is_recovered_at_any_gap_ink": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_served_check_on_a_fused_run": "failed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_whole_length_fusion_showing_two_strokes_refuses": "failed"
+        }
+      },
+      "fixed": {
+        "source": "726a50e6251a519c08dbeae38960f70b08ddbc7dca1ee9d457fd231d5b7b5517",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_curve_fused_with_the_rule_is_served_on_the_rule": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_bold_rules_are_kept": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_curve_on_the_rule_off_centre_is_recovered": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_curve_sliding_onto_the_rule_never_serves_wrong": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_gap_ink_sweep_never_serves_wrong": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_guard_needs_peers_and_an_anomalous_width": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_partial_fusion_is_recovered_at_any_gap_ink": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_served_check_on_a_fused_run": "passed",
+          "tests/test_gridline_merged_curve.py::FusedRuleTests::test_whole_length_fusion_showing_two_strokes_refuses": "passed"
+        }
+      }
+    },
+    {
+      "name": "split-grid",
+      "parent": "6a1a61bee1ae5d208fd857277415ed6a15954ae9",
+      "fix": "8b9ed96b27b8205295463a0b2803cf76a3ecba95",
+      "tests": "5c7b0573a1c6f8f1ec68e044fbfc0e9d9549ea8d5ee744003db4d3b627dee8ce",
+      "bad": {
+        "source": "6d9b44051a3b8b549abe6e43e94c5ff34000135c2c832e82ad68a925f24197ab",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_black_rules_too": "failed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_curve_lying_on_the_rule_is_not_split": "passed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_isc058_analogue_binds_the_rule_not_the_merged_centre": "failed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_pieces_the_pitch_cannot_tell_apart_refuse": "passed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_split_pieces_never_settle_a_tie_by_rule_weight": "passed"
+        }
+      },
+      "fixed": {
+        "source": "ec6d519be6e5d73e7385af03b6a95f8ce55c30d2fda8174a0b8fb3ca78425f75",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_black_rules_too": "passed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_curve_lying_on_the_rule_is_not_split": "passed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_isc058_analogue_binds_the_rule_not_the_merged_centre": "passed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_pieces_the_pitch_cannot_tell_apart_refuse": "passed",
+          "tests/test_gridline_merged_curve.py::SyntheticMergedRuleTests::test_split_pieces_never_settle_a_tie_by_rule_weight": "passed"
+        }
+      }
+    },
+    {
+      "name": "classify",
+      "parent": "7a11011e87a74e5cbef877b9adfabfa59aec6616",
+      "fix": "48605c2f038f7b1e348219693ce6c32617bd868d",
+      "tests": "73a0ed70540c8996099356266ecf6217c5794d5b8a9bd12507ec1dc18895ab07",
+      "bad": {
+        "source": "60acaa52ec0cd196ce1ee82d468f097b9938fcfc5190709fdb2419acec613ec4",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_not_mosfet_capacitance.py::MlccClassifierTests::test_mlcc_charts_are_not_mosfet_capacitance": "failed",
+          "tests/test_mlcc_not_mosfet_capacitance.py::MlccClassifierTests::test_semiconductor_capacitance_charts_keep_their_kind": "passed"
+        }
+      },
+      "fixed": {
+        "source": "785d89e491698ae925afa739c7c2b3128ff6d1aec7f71b1fb45e826440008dc2",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_not_mosfet_capacitance.py::MlccClassifierTests::test_mlcc_charts_are_not_mosfet_capacitance": "passed",
+          "tests/test_mlcc_not_mosfet_capacitance.py::MlccClassifierTests::test_semiconductor_capacitance_charts_keep_their_kind": "passed"
+        }
+      }
+    },
+    {
+      "name": "status",
+      "parent": "d5fd368d99d19aba060e51f30db47e8a017f046b",
+      "fix": "7a0acd25ea78ec9b5cb6c86247b15c6c1dbb840b",
+      "tests": "9931db52ba9d8a0e444881cd9e4707e36856ad47950f1a3171e39d35376c4b41",
+      "bad": {
+        "source": "2f20e15644567351c45183b156334aefff7cd8c98df815e0fc79a25756f99514",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_rds_panel_fail_closed.py::UnroutedRdsPanelTests::test_rdson_temperature_ownership_failure_is_a_refusal_not_a_skip": "failed"
+        }
+      },
+      "fixed": {
+        "source": "d9da104f54fcc212bb1eecde68407204e257dff0baad1f89910c5ef8d04c3086",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_rds_panel_fail_closed.py::UnroutedRdsPanelTests::test_rdson_temperature_ownership_failure_is_a_refusal_not_a_skip": "passed"
+        }
+      }
+    },
+    {
+      "name": "dashes",
+      "parent": "6a1a61bee1ae5d208fd857277415ed6a15954ae9",
+      "fix": "d5fd368d99d19aba060e51f30db47e8a017f046b",
+      "tests": "a7ecd30eb9fab093d3bff451a6e77b5d5400f96dfd84502f26955ea2843427e8",
+      "bad": {
+        "source": "6d9b44051a3b8b549abe6e43e94c5ff34000135c2c832e82ad68a925f24197ab",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_title_dashes.py::TitleDashTests::test_body_diode_axis_identity_reads_folded_source_to_drain": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_classifier_folds_dashes_in_titles": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_rdson_current_title_found_with_nonbreaking_hyphen": "failed",
+          "tests/test_title_dashes.py::TitleDashTests::test_rdson_temperature_ownership_reads_folded_title": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_rdson_temperature_stem_title_found_with_every_dash": "failed"
+        }
+      },
+      "fixed": {
+        "source": "2f20e15644567351c45183b156334aefff7cd8c98df815e0fc79a25756f99514",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_title_dashes.py::TitleDashTests::test_body_diode_axis_identity_reads_folded_source_to_drain": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_classifier_folds_dashes_in_titles": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_rdson_current_title_found_with_nonbreaking_hyphen": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_rdson_temperature_ownership_reads_folded_title": "passed",
+          "tests/test_title_dashes.py::TitleDashTests::test_rdson_temperature_stem_title_found_with_every_dash": "passed"
+        }
+      }
+    },
+    {
+      "name": "ocr-memo",
+      "parent": "2cefeeed57009a7a448247f9ef46c015c905bedd",
+      "fix": "a0cfabc0a689ac2c74287a2dacead6bf4c26ddc6",
+      "tests": "d7b37007fd5c43ba00300e2c54f303c5fa95cebdc55a05789e89bf730ea1d2e5",
+      "bad": {
+        "source": "f112afb24981e5f60ead9c1c2aea2e91ff13248933a30482c68e5f4bc2300b93",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_tesseract_memo.py::TesseractMemoTests::test_a_call_that_cannot_be_keyed_passes_through_unchanged": "failed",
+          "tests/test_tesseract_memo.py::TesseractMemoTests::test_an_unidentifiable_installation_is_not_fingerprinted": "failed"
+        }
+      },
+      "fixed": {
+        "source": "185ceeee79b864f342e0fecb41e63adaf3a7fee6f23a74069caf779523e9ac9b",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_tesseract_memo.py::TesseractMemoTests::test_a_call_that_cannot_be_keyed_passes_through_unchanged": "passed",
+          "tests/test_tesseract_memo.py::TesseractMemoTests::test_an_unidentifiable_installation_is_not_fingerprinted": "passed"
+        }
+      }
+    },
+    {
+      "name": "exponent",
+      "parent": "680636168e07185744fef14ed4fff42a409791fe",
+      "fix": "b0ac359dd68b4944f6f60572b44f83fd2c1a0833",
+      "tests": "1478e92ae79b06d36a041d0545769866b9c390cc0e2cca92282371b04391bc01",
+      "bad": {
+        "source": "6b4025ae7d768a2f55eafb8f65256206c50c37cf29c489a4df12bea9efc00c3b",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_e_notation.py::ScientificLabelTests::test_e_notation_decades": "failed",
+          "tests/test_capacitance_e_notation.py::ScientificLabelTests::test_existing_forms_unchanged": "passed",
+          "tests/test_capacitance_e_notation.py::ScientificLabelTests::test_mixed_superscript_and_e_is_not_a_number": "passed"
+        }
+      },
+      "fixed": {
+        "source": "8a3e8d80cdf5eac50b0d7620448f0827493f034da3b5bc58160e135acda3a65d",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_e_notation.py::ScientificLabelTests::test_e_notation_decades": "passed",
+          "tests/test_capacitance_e_notation.py::ScientificLabelTests::test_existing_forms_unchanged": "passed",
+          "tests/test_capacitance_e_notation.py::ScientificLabelTests::test_mixed_superscript_and_e_is_not_a_number": "passed"
+        }
+      }
+    },
+    {
+      "name": "palette",
+      "parent": "bba9a0c3e63dbabe84d7aa42e3088c23dcad4eee",
+      "fix": "680636168e07185744fef14ed4fff42a409791fe",
+      "tests": "ab1434084c41539bddb1951ed39bb9bc7ed469cea5597e497a369caeec875cf5",
+      "bad": {
+        "source": "f77971c78ca48021a4a79d1ce972e9b6841a77c987b4169e0b66c3f8749a4680",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_office_palette.py::OfficePaletteTests::test_gridline_greys_are_not_curves": "passed",
+          "tests/test_capacitance_office_palette.py::OfficePaletteTests::test_office_default_series_colours_are_curves": "failed",
+          "tests/test_capacitance_office_palette.py::OfficePaletteTests::test_pale_tint_is_not_a_curve": "passed"
+        }
+      },
+      "fixed": {
+        "source": "6b4025ae7d768a2f55eafb8f65256206c50c37cf29c489a4df12bea9efc00c3b",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_office_palette.py::OfficePaletteTests::test_gridline_greys_are_not_curves": "passed",
+          "tests/test_capacitance_office_palette.py::OfficePaletteTests::test_office_default_series_colours_are_curves": "passed",
+          "tests/test_capacitance_office_palette.py::OfficePaletteTests::test_pale_tint_is_not_a_curve": "passed"
+        }
+      }
+    },
+    {
+      "name": "minor-grid",
+      "parent": "2261720d618d97b418e27b84ffef74c2553039df",
+      "fix": "cae884f5a0033e3e863b4b7f7600672054de1ab2",
+      "tests": "18fd88e76427614e554e8030c0e2f994251c4f5fa9243a570940eec411343172",
+      "bad": {
+        "source": "d310328bdad8391073dda3ec528f5a9133ccfcabd92600d2e744dfdaf0b9748c",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_grid_check_guard.py::ProgressiveMinorChainTests::test_complete_grid_anchors_on_the_decades": "passed",
+          "tests/test_grid_check_guard.py::ProgressiveMinorChainTests::test_missing_decade_rule_does_not_register_onto_a_minor_chain": "failed",
+          "tests/test_grid_check_guard.py::ProgressiveMinorChainTests::test_unread_decade_label_still_anchors": "passed",
+          "tests/test_grid_check_guard.py::IdentityOnlyShortRegistrationTests::test_frame_lost_registration_is_refused": "failed",
+          "tests/test_grid_check_guard.py::DecorativeGridTests::test_incommensurate_grid_is_not_a_tick_grid": "failed"
+        }
+      },
+      "fixed": {
+        "source": "4a3aee0ee2014c5a7cd4982784a5320d0b49366d076aac6aacbb7dad9b11fe7c",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_grid_check_guard.py::ProgressiveMinorChainTests::test_complete_grid_anchors_on_the_decades": "passed",
+          "tests/test_grid_check_guard.py::ProgressiveMinorChainTests::test_missing_decade_rule_does_not_register_onto_a_minor_chain": "passed",
+          "tests/test_grid_check_guard.py::ProgressiveMinorChainTests::test_unread_decade_label_still_anchors": "passed",
+          "tests/test_grid_check_guard.py::IdentityOnlyShortRegistrationTests::test_frame_lost_registration_is_refused": "passed",
+          "tests/test_grid_check_guard.py::DecorativeGridTests::test_incommensurate_grid_is_not_a_tick_grid": "passed"
+        }
+      }
+    },
+    {
+      "name": "compressed",
+      "parent": "9baf8a748a80b44d190653527733794e6498c05b",
+      "fix": "9c46a16c825a76e019f986fcaea255ece761a37c",
+      "tests": "846fcc5ef54d3885258a86078c9312ad305c7be800aeb6bc23ecc6a6eb757fbf",
+      "bad": {
+        "source": "3b6baf6459245f997f23640117bad34009b1dedb46c02d70ae87cd94771518ce",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_grid_check_guard.py::ScaleDisagreementTests::test_compressed_registration_is_refused": "failed",
+          "tests/test_grid_check_guard.py::ScaleDisagreementTests::test_true_lines_still_anchor": "passed"
+        }
+      },
+      "fixed": {
+        "source": "7f7c1783c25ed14bcd8542839f87d9d559e7cb84fd2e294e24c006ab702cb7f9",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_grid_check_guard.py::ScaleDisagreementTests::test_compressed_registration_is_refused": "passed",
+          "tests/test_grid_check_guard.py::ScaleDisagreementTests::test_true_lines_still_anchor": "passed"
+        }
+      }
+    },
+    {
+      "name": "temperature",
+      "parent": "d780c0a615a7cc83a5dbb648a773dfe15d869790",
+      "fix": "fb628d7d475864f6c1a807d29ff346d7fd1ded28",
+      "tests": "d1b975debc16d10e4be3a27ae7cdc68bfd26fe1315f3ac28aa7f5e8afffcdf41",
+      "bad": {
+        "source": "b6739ebb265a5c4e951e2799bb97991db82244ad5f83c168de95442f5281b693",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_breakdown_voltage.py::TemperatureTickSignRecoveryUnit::test_multiple_textual_minuses_refuse_as_ambiguous": "failed",
+          "tests/test_breakdown_voltage.py::TemperatureTickSignRecoveryUnit::test_separate_textual_minus_is_owned_by_adjacent_tick": "failed",
+          "tests/test_breakdown_voltage.py::TemperatureTickSignRecoveryUnit::test_textual_and_drawn_minus_refuse_as_ambiguous": "failed",
+          "tests/test_capacitance_trace_validation.py::CapacitanceTraceValidationTests::test_source_owned_vector_small_common_left_inset_passes": "failed",
+          "tests/test_capacitance_trace_validation.py::CapacitanceTraceValidationTests::test_uniform_material_raster_left_gap_refuses": "passed"
+        }
+      },
+      "fixed": {
+        "source": "59a3076d2009ae87d11a1c1320d57819d56ae70fa8c4fea51e38f913939507d7",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_breakdown_voltage.py::TemperatureTickSignRecoveryUnit::test_multiple_textual_minuses_refuse_as_ambiguous": "passed",
+          "tests/test_breakdown_voltage.py::TemperatureTickSignRecoveryUnit::test_separate_textual_minus_is_owned_by_adjacent_tick": "passed",
+          "tests/test_breakdown_voltage.py::TemperatureTickSignRecoveryUnit::test_textual_and_drawn_minus_refuse_as_ambiguous": "passed",
+          "tests/test_capacitance_trace_validation.py::CapacitanceTraceValidationTests::test_source_owned_vector_small_common_left_inset_passes": "passed",
+          "tests/test_capacitance_trace_validation.py::CapacitanceTraceValidationTests::test_uniform_material_raster_left_gap_refuses": "passed"
+        }
+      }
+    },
+    {
+      "name": "plateau",
+      "parent": "27c2559894ae109d098de0e691bbfe82b6d3f710",
+      "fix": "d069d0e9124d55aea2796d5ccb6cc1cb76a4fe51",
+      "tests": "63e64df2d98a7401dc6f581e8929eaa6c65e2694a47f61853fc7f3dd3556772b",
+      "bad": {
+        "source": "a4ae33f3097309288893b580006ac60492bd0ed8d9792ef188a472805732c9d1",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_band_centre_is_the_stroke_middle_not_an_edge": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_band_far_from_the_trace_ends_is_not_used": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_erased_thick_plateau_is_served_flat_on_the_centreline": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_flat_without_grid_specks_too": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_grid_rule_alone_is_not_a_plateau": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_partial_stroke_is_not_bridged": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_rule_touching_the_stroke_is_stripped": "failed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_speck_inside_the_gap_is_skipped": "failed"
+        }
+      },
+      "fixed": {
+        "source": "adc465bd26a68a549cfd2e6fc29bde94a414e0e6a7dd40edab271051952f93be",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_band_centre_is_the_stroke_middle_not_an_edge": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_band_far_from_the_trace_ends_is_not_used": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_erased_thick_plateau_is_served_flat_on_the_centreline": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_flat_without_grid_specks_too": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_grid_rule_alone_is_not_a_plateau": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_partial_stroke_is_not_bridged": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_rule_touching_the_stroke_is_stripped": "passed",
+          "tests/test_gate_charge_plateau_centreline.py::SyntheticPlateauTests::test_speck_inside_the_gap_is_skipped": "passed"
+        }
+      }
+    },
+    {
+      "name": "typ-cell",
+      "parent": "f267a7b1c008c9fe486743fc8569ffd581e12f3f",
+      "fix": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "tests": "0371120aeb5ca94f1e31d498a1deeccf32cedf8a5540579b57ad461fac33e108",
+      "bad": {
+        "source": "70b8a5fb47f87dc141c4e36853ddb9d188aac9c0357cf4b0c6dc8959faec7775",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_refs.py::test_condition_cell_before_value_is_not_read": "failed",
+          "tests/test_capacitance_refs.py::test_uppercase_frequency_condition_is_not_read": "failed",
+          "tests/test_capacitance_refs.py::test_value_equal_to_vds_in_a_value_cell_is_kept": "passed",
+          "tests/test_capacitance_refs.py::test_min_typ_max_with_only_max_filled_refuses": "failed",
+          "tests/test_capacitance_refs.py::test_missing_value_gives_no_anchor": "failed",
+          "tests/test_capacitance_refs.py::test_row_in_another_unit_refuses": "failed",
+          "tests/test_capacitance_refs.py::test_unitless_chart_label_row_does_not_override_table_row": "failed"
+        }
+      },
+      "fixed": {
+        "source": "ec56a89382788358bd6ee30445f0c61688c2515cc3c16b9a037b7a8cfaddea14",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_refs.py::test_condition_cell_before_value_is_not_read": "passed",
+          "tests/test_capacitance_refs.py::test_uppercase_frequency_condition_is_not_read": "passed",
+          "tests/test_capacitance_refs.py::test_value_equal_to_vds_in_a_value_cell_is_kept": "passed",
+          "tests/test_capacitance_refs.py::test_min_typ_max_with_only_max_filled_refuses": "passed",
+          "tests/test_capacitance_refs.py::test_missing_value_gives_no_anchor": "passed",
+          "tests/test_capacitance_refs.py::test_row_in_another_unit_refuses": "passed",
+          "tests/test_capacitance_refs.py::test_unitless_chart_label_row_does_not_override_table_row": "passed"
+        }
+      }
+    },
+    {
+      "name": "charge-origin",
+      "parent": "807eee250b7159e4f8f81c2ea9c8e0052553d110",
+      "fix": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "tests": "3d78f178b41ec66ac984b2cd6ff5a4a0653950c2ddb47756f86f361ffea3c3d3",
+      "bad": {
+        "source": "5a5e66384a5269fe8fad686fb4a92a16e781fc11559ce9c6eb1c6d417fc3fc76",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_output_charge.py::EvaluateTraceTests::test_knots_integrate_absolutely_from_zero": "failed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_known_bad_missing_initial_charge_is_caught_absolutely": "failed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_known_bad_nonfinite_reference": "failed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_pixel_quantized_trace_withholds_or_resolves_within_tolerance": "failed"
+        }
+      },
+      "fixed": {
+        "source": "080cf2e23113e5a33b1016075d94554a59db1c12035caa52b4ad9a9cbfb3a0d7",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_output_charge.py::EvaluateTraceTests::test_knots_integrate_absolutely_from_zero": "passed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_known_bad_missing_initial_charge_is_caught_absolutely": "passed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_known_bad_nonfinite_reference": "passed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_pixel_quantized_trace_withholds_or_resolves_within_tolerance": "passed"
+        }
+      }
+    },
+    {
+      "name": "slope-noise",
+      "parent": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "fix": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "tests": "e8c52a589bfc09d21d7b95d44ec2c6c60515d5c659be35b2f57ca664f8eb7382",
+      "bad": {
+        "source": "8bcab2331db901a716c1565e8d131f388a4a7f3ae70243774d9f07c24ed813db",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_output_charge.py::EvaluateTraceTests::test_horizontal_error_bound_covers_the_true_slope": "failed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_known_bad_more_allowed_noise_never_turns_refusal_into_pass": "passed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_served_knots_match_the_window_resolved_truth": "failed"
+        }
+      },
+      "fixed": {
+        "source": "6c655aa471f1419e5010120daefe1d8a9e451c4163f015a9b1b2c38833cc6cea",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_output_charge.py::EvaluateTraceTests::test_horizontal_error_bound_covers_the_true_slope": "passed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_known_bad_more_allowed_noise_never_turns_refusal_into_pass": "passed",
+          "tests/test_output_charge.py::EvaluateTraceTests::test_served_knots_match_the_window_resolved_truth": "passed"
+        }
+      }
+    },
+    {
+      "name": "legend-cell",
+      "parent": "91db60f8fb5ccb45a6b1b3988f4a96ce262cb2ea",
+      "fix": "857bf459b459a7a938346a69733a8ac721e536a1",
+      "tests": "30663ae115c1bd9a298e2a1928b5b94d060e6025c3dd5126ce4ef8de906c2986",
+      "bad": {
+        "source": "8d7227dba430f564025a5a879b4b862b64210113fd92a1ba7c6d73565c2384eb",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_vector.py::TestPdfLabelsAreSafe::test_cell": "failed"
+        }
+      },
+      "fixed": {
+        "source": "0e6d49e61b8db4215ae8795c3097a2da66c8478ff729f14eac19b5ac3bf12159",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_vector.py::TestPdfLabelsAreSafe::test_cell": "passed"
+        }
+      }
+    },
+    {
+      "name": "formula-line",
+      "parent": "7a0acd25ea78ec9b5cb6c86247b15c6c1dbb840b",
+      "fix": "7a11011e87a74e5cbef877b9adfabfa59aec6616",
+      "tests": "6801e2a0c82f5166b8e8608aeecbddbec10fa2e018af3e1b9db7a40ec15ff1b8",
+      "bad": {
+        "source": "d9da104f54fcc212bb1eecde68407204e257dff0baad1f89910c5ef8d04c3086",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_rds_panel_fail_closed.py::SubscriptSplitFormulaTests::test_formula_line_reassembles_subscripts": "failed"
+        }
+      },
+      "fixed": {
+        "source": "60acaa52ec0cd196ce1ee82d468f097b9938fcfc5190709fdb2419acec613ec4",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_rds_panel_fail_closed.py::SubscriptSplitFormulaTests::test_formula_line_reassembles_subscripts": "passed"
+        }
+      }
+    },
+    {
+      "name": "power-layout",
+      "parent": "114b99331a27c4edbb103e80cddbf0508c7e72dd",
+      "fix": "3da5eadc807b6df924c4b4ae2f3772a97abc71d3",
+      "tests": "77a7c4e25bafeef0e3e1042fc4d261f186adbfa6fe4067a0ccee990929d6af71",
+      "bad": {
+        "source": "e68e2f5ee20958ca033fb7f2915f54ec8e55802d688405ab0569ed35c179e5cd",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_every_word_form_reads_as_powers_of_ten": "failed"
+        }
+      },
+      "fixed": {
+        "source": "70b8a5fb47f87dc141c4e36853ddb9d188aac9c0357cf4b0c6dc8959faec7775",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_mlcc_vector.py::SuperscriptDecadeLabels::test_every_word_form_reads_as_powers_of_ten": "passed"
+        }
+      }
+    },
+    {
+      "name": "caption-side",
+      "parent": "cbe5da94a8c30b63b78c34bbe1eb34d7ad40cc8e",
+      "fix": "6e9226d150d919289ae708bd339eb39b67ad55ae",
+      "tests": "093468abd5b6b569a30a537e262cf5f0478d62d37f43c48674ada8684cabcef6",
+      "bad": {
+        "source": "f60f6d67c7afcc556e665660e5e41957ba3f33e8e9a053a45ec91f0ae4b45986",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_axis_evidence_below_never_flips": "failed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_earlier_caption_above_owns_that_plot": "failed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_lone_caption_is_unchanged": "failed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_own_axis_title_above_flips": "failed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_same_row_caption_trims_and_recentres_a_merged_title": "failed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_tick_row_directly_above_flips": "failed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_tick_row_in_the_other_column_or_far_above_is_not_evidence": "failed",
+          "tests/test_finder_caption_side.py::FinderEndToEndTests::test_plot_above_its_caption_is_cropped": "failed",
+          "tests/test_finder_caption_side.py::FinderEndToEndTests::test_plot_owned_by_an_earlier_caption_is_not_taken": "passed"
+        }
+      },
+      "fixed": {
+        "source": "0857773de8bf59cc167351261791e4a5f5a00d23c33288a3d6bdf7c81ae07407",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_axis_evidence_below_never_flips": "passed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_earlier_caption_above_owns_that_plot": "passed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_lone_caption_is_unchanged": "passed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_own_axis_title_above_flips": "passed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_same_row_caption_trims_and_recentres_a_merged_title": "passed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_tick_row_directly_above_flips": "passed",
+          "tests/test_finder_caption_side.py::CaptionSideTests::test_tick_row_in_the_other_column_or_far_above_is_not_evidence": "passed",
+          "tests/test_finder_caption_side.py::FinderEndToEndTests::test_plot_above_its_caption_is_cropped": "passed",
+          "tests/test_finder_caption_side.py::FinderEndToEndTests::test_plot_owned_by_an_earlier_caption_is_not_taken": "passed"
+        }
+      }
+    },
+    {
+      "name": "frame-edges",
+      "parent": "5a5d0377b696592f276f2ff6cce256d3fb331949",
+      "fix": "e43eda31405369164f3d133e334f622e6f207fbc",
+      "tests": "114b970b6af85525cc639fb196cbf8af792c11fa2ef6b38dc414fd261cc599ab",
+      "bad": {
+        "source": "0f570c75a12132eb224b64289f8c87f7df2c75de390d95df36939e7164303661",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_over_a_stacked_neighbour_is_bound_to_the_rules": "failed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_past_the_frame_is_pulled_onto_it": "failed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_edge_inside_the_labelled_range_grows_to_the_rule": "failed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_neighbour_frame_one_pitch_out_but_separated_is_not_kept": "failed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_qg_edges_follow_the_qg_rules": "failed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unlabelled_terminal_intervals_on_the_frame_are_kept": "failed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unseated_axes_leave_the_box_alone": "failed"
+        }
+      },
+      "fixed": {
+        "source": "6a1b0aefc7661dc2e76880ce22c1431120a17b6125a585128988c46ea2acbde0",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_over_a_stacked_neighbour_is_bound_to_the_rules": "passed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_past_the_frame_is_pulled_onto_it": "passed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_edge_inside_the_labelled_range_grows_to_the_rule": "passed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_neighbour_frame_one_pitch_out_but_separated_is_not_kept": "passed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_qg_edges_follow_the_qg_rules": "passed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unlabelled_terminal_intervals_on_the_frame_are_kept": "passed",
+          "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unseated_axes_leave_the_box_alone": "passed"
+        }
+      }
+    },
+    {
+      "name": "current-ticks",
+      "parent": "cbdf087875138202d9f29d2e1f00e24ce9d72291",
+      "fix": "ce73432429df1cec1be7b3ce2bd6014bd0589d1e",
+      "tests": "eef28b33dfbb921d86473035737d03e230280ff1d5efeadf46cd7db23b7dc761",
+      "bad": {
+        "source": "dd263ebacdf18a9536278afc841267662c680480f055209d162f75fc9a60b4cc",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_current_prefixes_and_e_notation_are_exact": "failed",
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_mixed_formats_share_one_log_fit": "failed",
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_prefixes_stay_context_gated": "failed",
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_unicode_superscript_powers_are_exponents_on_every_axis": "failed",
+          "tests/test_reverse_leakage_decade_ladder.py::KnownBadLadderTests::test_flipped_exponent_sign_refuses": "failed",
+          "tests/test_reverse_leakage_decade_ladder.py::KnownBadLadderTests::test_one_contradicting_label_in_mixed_formats_refuses": "failed",
+          "tests/test_reverse_leakage_decade_ladder.py::KnownBadLadderTests::test_one_decade_slip_refuses": "failed"
+        }
+      },
+      "fixed": {
+        "source": "56cc47699c0951e3eca0b86355286a804977d3ddfa25712f3ad208f220b9c342",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_current_prefixes_and_e_notation_are_exact": "passed",
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_mixed_formats_share_one_log_fit": "passed",
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_prefixes_stay_context_gated": "passed",
+          "tests/test_reverse_leakage_decade_ladder.py::TokenSemanticsTests::test_unicode_superscript_powers_are_exponents_on_every_axis": "passed",
+          "tests/test_reverse_leakage_decade_ladder.py::KnownBadLadderTests::test_flipped_exponent_sign_refuses": "passed",
+          "tests/test_reverse_leakage_decade_ladder.py::KnownBadLadderTests::test_one_contradicting_label_in_mixed_formats_refuses": "passed",
+          "tests/test_reverse_leakage_decade_ladder.py::KnownBadLadderTests::test_one_decade_slip_refuses": "passed"
+        }
+      }
+    },
+    {
+      "name": "cap-rise",
+      "parent": "4def02777749755e40d8cadd7cb3aa1ef3fe4fed",
+      "fix": "2e2444b03ec891f8525742888ae4f80d3fda3601",
+      "tests": "8068c3a171747658befbab795a916e7c2975a4d38afa11143de17e11c82ca665",
+      "bad": {
+        "source": "16b26987108878a77933968c8b86e87b5cd88d8df262bb88b1f2452f1320a9cd",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_capacitance_title_confirmation": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_fractions_measures_shape": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_needs_confirmed_capacitance_titles": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_other_axis_variables_and_inverse_units_do_not_confirm": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_above_cap_flags_even_after_larger_fall": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_without_prior_fall_still_flags": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_superjunction_crss_fall_then_rise_passes": "failed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_units_that_contain_c_do_not_confirm": "failed"
+        }
+      },
+      "fixed": {
+        "source": "e68e2f5ee20958ca033fb7f2915f54ec8e55802d688405ab0569ed35c179e5cd",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_capacitance_title_confirmation": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_fractions_measures_shape": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_needs_confirmed_capacitance_titles": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_other_axis_variables_and_inverse_units_do_not_confirm": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_above_cap_flags_even_after_larger_fall": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_without_prior_fall_still_flags": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_superjunction_crss_fall_then_rise_passes": "passed",
+          "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_units_that_contain_c_do_not_confirm": "passed"
+        }
+      }
+    },
+    {
+      "name": "celsius",
+      "parent": "ce73432429df1cec1be7b3ce2bd6014bd0589d1e",
+      "fix": "7caed2d8c999dc84df9731b2b7c414ba792fe327",
+      "tests": "bdfe1230c512f43369c2409d0a0c0e5e08a453200912a8893bd54c7a3d7b6854",
+      "bad": {
+        "source": "56cc47699c0951e3eca0b86355286a804977d3ddfa25712f3ad208f220b9c342",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_distant_tick_is_not_joined_to_unit": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_duplicate_label_values_collapse_but_positions_are_kept": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_flattened_text_parser": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_legend_line_keeps_maximum_role": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_non_temperature_numbers_are_not_labels": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_out_of_range_values_are_dropped": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_prefixed_and_split_labels_parse": "failed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_touching_legend_entries_split_into_two_labels": "failed"
+        }
+      },
+      "fixed": {
+        "source": "df78b1c4254dfca584f1153696df268f242b3928e8d972440af78a0338672d68",
+        "public": {
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_decade_ticks_fit_log": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_linear_ticks_stay_linear": "passed",
+          "tests/test_axis_calibration.py::CalibrateAxesLogXTests::test_mixed_sign_vds_ticks_refuse_magnitude_transform": "passed"
+        },
+        "hidden": {
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_distant_tick_is_not_joined_to_unit": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_duplicate_label_values_collapse_but_positions_are_kept": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_flattened_text_parser": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_legend_line_keeps_maximum_role": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_non_temperature_numbers_are_not_labels": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_out_of_range_values_are_dropped": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_prefixed_and_split_labels_parse": "passed",
+          "tests/test_temperature_labels.py::TemperatureLabelTests::test_touching_legend_entries_split_into_two_labels": "passed"
+        }
+      }
+    }
+  ],
+  "project": "fhbench-5bd7ed33ddeb",
+  "data_hash": "c260e7cc9f400d2dc6662f5f090f0795703b573225acff2abfced11c57987c94",
+  "interrupted": [],
+  "audit_hashes": {
+    "transcript_analysis.py": "ae66046acbd02dc4db3e8cf20cdc94ca72c041e84c3eead087228d8f39091c96",
+    "schema_report.py": "5d033ae17932e3be5ef37bbabf6cb1edf04a026b13c3290c0eea18ebfc893c02",
+    "prompt_report.py": "33b94c3cfda18e6a04525cafcb5ff2e919d7cb66aafe40a1e08ac03ea9adcaf9",
+    "batch_audit.py": "2093bbc63cc3d7d88bfb71277c231105f88d90876fe23700b90646d5eeda7c2f",
+    "loop_audit.py": "99c38e56a803519af502d1ee6b57163c844c943afe86fd6236e9f7340a1581d9",
+    "batch_report.py": "0b7b8e95f9a2489ffdfe8c54c87a315ab386b7f971ee53d2ef7a2def5a4936f1"
+  }
+}

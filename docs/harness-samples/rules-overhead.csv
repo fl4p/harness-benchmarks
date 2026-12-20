@@ -1,0 +1,38 @@
+batch,kind,rep,task,arm,requests,metered,known_usd,error
+non-django-1218,interrupted,2,sympy__sympy-21847,both,5,4,0.001873818,Provider HTTP 502
+non-django-1218,interrupted,2,sympy__sympy-22456,both,55,54,0.105880038,Incomplete stream or missing model identity
+non-django-1218,smoke,0,sphinx-doc__sphinx-7454,both,2,2,0.00041355,
+non-django-1218,smoke,0,sphinx-doc__sphinx-7454,plain,2,2,0.000418212,
+rules-direct-1219,smoke,0,pytest-dev__pytest-10051,both,2,2,0.000246852,
+rules-direct-1219,smoke,0,pytest-dev__pytest-10051,edit,2,2,0.00020418,
+rules-extra-1219,smoke,0,matplotlib__matplotlib-25311,both,2,2,0.000214254,
+rules-extra-1219,smoke,0,matplotlib__matplotlib-25311,plain,2,2,0.000284568,
+rules-factor-1219,interrupted,1,sympy__sympy-15599,edit,18,17,0.022254012,Incomplete stream or missing model identity
+rules-factor-1219,interrupted,2,sympy__sympy-20428,plain,30,30,0.038786784,Tool launch count mismatch
+rules-factor-1219,interrupted,3,sympy__sympy-12419,edit,11,10,0.00406128,Provider HTTP 502
+rules-factor-1219,smoke,0,sphinx-doc__sphinx-7454,both,2,2,0.000179952,
+rules-factor-1219,smoke,0,sphinx-doc__sphinx-7454,edit,2,2,0.000399576,
+rules-factor-1219,smoke,0,sphinx-doc__sphinx-7454,group,2,2,0.000253956,
+rules-factor-1219,smoke,0,sphinx-doc__sphinx-7454,plain,2,2,0.000290814,
+rules-factor-wide-1219,interrupted,2,astropy__astropy-12907,edit,2,1,7.2978e-05,Provider HTTP 502
+rules-factor-wide-1219,interrupted,3,pydata__xarray-4075,edit,6,5,0.003173724,Incomplete stream or missing model identity
+rules-factor-wide-1219,interrupted,3,pydata__xarray-4629,both,3,2,0.000696222,Provider HTTP 502
+rules-factor-wide-1219,smoke,0,astropy__astropy-12907,both,2,2,0.000168852,
+rules-factor-wide-1219,smoke,0,astropy__astropy-12907,edit,2,2,0.000219276,
+rules-factor-wide-1219,smoke,0,astropy__astropy-12907,group,2,2,0.000254142,
+rules-factor-wide-1219,smoke,0,astropy__astropy-12907,plain,2,2,0.000192768,
+rules-native-1219,initial-smoke,0,scikit-learn__scikit-learn-25102,edit,2,2,0.000242076,
+rules-native-1219,initial-smoke,0,scikit-learn__scikit-learn-25102,plain,2,2,0.000277416,
+rules-native-1219,interrupted,2,scikit-learn__scikit-learn-25102,plain,37,36,0.04366608,Incomplete stream or missing model identity
+rules-native-1219,smoke,0,scikit-learn__scikit-learn-25102,both,2,2,0.000209904,
+rules-native-1219,smoke,0,scikit-learn__scikit-learn-25102,edit,2,2,0.000173784,
+rules-native-1219,smoke,0,scikit-learn__scikit-learn-25102,group,2,2,0.000265842,
+rules-native-1219,smoke,0,scikit-learn__scikit-learn-25102,plain,2,2,0.000217824,
+rules-original-1219,smoke,0,pytest-dev__pytest-10051,both,2,2,0.000175104,
+rules-original-1219,smoke,0,pytest-dev__pytest-10051,plain,2,2,0.000215418,
+rules-pytest-1219,smoke,0,pytest-dev__pytest-5631,both,2,2,0.000216504,
+rules-pytest-1219,smoke,0,pytest-dev__pytest-5631,edit,2,2,0.000170076,
+rules-pytest-1219,smoke,0,pytest-dev__pytest-5631,group,2,2,0.000261792,
+rules-pytest-1219,smoke,0,pytest-dev__pytest-5631,plain,2,2,0.000188718,
+rules-wide-1219,smoke,0,astropy__astropy-12907,both,2,2,0.000297966,
+rules-wide-1219,smoke,0,astropy__astropy-12907,plain,2,2,0.000167118,

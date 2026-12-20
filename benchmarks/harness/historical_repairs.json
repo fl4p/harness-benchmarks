@@ -1,0 +1,258 @@
+{
+  "parquet_sha256": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "runtimes": {
+    "django__django-11885": {
+      "image_id": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "reference": "docker.io/swebench/sweb.eval.arm64.django_1776_django-11885@sha256:42d0a63039c31bddee5e6fa8a7f3211f48cfaa3bd203ca74f3fb6f9a66649ad6"
+    },
+    "django__django-16263": {
+      "image_id": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "reference": "docker.io/swebench/sweb.eval.arm64.django_1776_django-16263@sha256:751f9b498e6a00099566cb9226fcdf12ab523c9a5a956415dea075a842326401"
+    },
+    "pytest-dev__pytest-5787": {
+      "image_id": "33b9530fac24675b6dd5456ee6ef2438bf6d0c4a600c2b677ec2cdf3a3eb806f",
+      "reference": "docker.io/swebench/sweb.eval.arm64.pytest-dev_1776_pytest-5787@sha256:6bcbcc57c8a36cdff7bb491ac6c141924297f00fcd383a4ef240b9c1dbd7b6fe"
+    },
+    "pytest-dev__pytest-10356": {
+      "image_id": "87c0030446f4bd3acd83728f5e85c5b966dfb75ec516f6268b6e1fc8d60ef257",
+      "reference": "docker.io/swebench/sweb.eval.arm64.pytest-dev_1776_pytest-10356@sha256:a4847c7cafe12ffeb27265470836b78c48276ca6a56f2391535e593c8883c557"
+    },
+    "sphinx-doc__sphinx-7590": {
+      "image_id": "a54c914d1169386ce55915d7c9913ed03df378fd0416cdb7ec9b330cfda051db",
+      "reference": "docker.io/swebench/sweb.eval.arm64.sphinx-doc_1776_sphinx-7590@sha256:a4b4b5cf0e392d96d493d3462fc9ad3b8094372ba748939e9f7b2654a288946d"
+    },
+    "sphinx-doc__sphinx-9461": {
+      "image_id": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "reference": "docker.io/swebench/sweb.eval.arm64.sphinx-doc_1776_sphinx-9461@sha256:f4f7a1ff7f78da11721db80141fddf02fb2940cd731974dd1f6cb0b0d827ae57"
+    },
+    "sympy__sympy-13091": {
+      "image_id": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "reference": "docker.io/swebench/sweb.eval.arm64.sympy_1776_sympy-13091@sha256:211e3bbdce42e77b5b5e47ad8dc69d68acba01a745c9db7325c75bafd71aa7a9"
+    },
+    "sympy__sympy-16597": {
+      "image_id": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "reference": "docker.io/swebench/sweb.eval.arm64.sympy_1776_sympy-16597@sha256:029d3c0133f51447b8cb643b0baf9f303c7a55baa2c41d6387ebb6ecfbbbfe14"
+    }
+  },
+  "tasks": [
+    {
+      "id": "django__django-11400",
+      "title": "Admin filter ordering across related fields",
+      "base_commit": "1f8382d34d54061eddc41df6994e20ee38c60907",
+      "runtime": "django__django-11885"
+    },
+    {
+      "id": "django__django-11999",
+      "title": "Preserve custom get_FIELD_display methods after upgrading to Django 2.2",
+      "base_commit": "84633905273fc916e3d17883810d9969c03f73c2",
+      "runtime": "django__django-11885",
+      "compatibility": true
+    },
+    {
+      "id": "django__django-12155",
+      "title": "Render multiline view docstrings in admin documentation",
+      "base_commit": "e8fcdaad5c428878d0a5d6ba820d957013f75595",
+      "runtime": "django__django-11885"
+    },
+    {
+      "id": "django__django-12262",
+      "title": "Accept keyword-only arguments in template tags",
+      "base_commit": "69331bb851c34f05bc77e9fc24020fe6908b9cd5",
+      "runtime": "django__django-11885"
+    },
+    {
+      "id": "django__django-12325",
+      "title": "Resolve parent links in multi-table inheritance",
+      "base_commit": "29c126bb349526b5f1cd78facbe9f25906f18563",
+      "runtime": "django__django-11885"
+    },
+    {
+      "id": "django__django-12708",
+      "title": "Drop an index sharing columns with a unique constraint",
+      "base_commit": "447980e72ac01da1594dd3373a03ba40b7ee6f80",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-12965",
+      "title": "Restore efficient deletion after the Django 3.1 query regression",
+      "base_commit": "437196da9a386bd4cc62b0ce3f2de4aba468613d",
+      "runtime": "django__django-11885"
+    },
+    {
+      "id": "django__django-13121",
+      "title": "Evaluate duration arithmetic on SQLite and MySQL",
+      "base_commit": "ec5aa2161d8015a3fe57dcbbfe14200cd18f0a16",
+      "runtime": "django__django-11885"
+    },
+    {
+      "id": "django__django-13128",
+      "title": "Infer the result of temporal subtraction",
+      "base_commit": "2d67222472f80f251607ae1b720527afceba06ad",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-13449",
+      "title": "Handle decimal window expressions on SQLite",
+      "base_commit": "2a55431a5678af52f669ffe7dff3dd0bd21727f8",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-13837",
+      "title": "Reload a server launched as a Python module",
+      "base_commit": "415f50298f97fb17f841a9df38d995ccf347dfcc",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-14007",
+      "title": "Apply database converters to returned insert fields",
+      "base_commit": "619f26d2895d121854b1bed1b535d42b722e2eba",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-14053",
+      "title": "Yield each processed static asset once",
+      "base_commit": "179ee13eb37348cd87169a198aec18fedccc8668",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-15103",
+      "title": "Allow json_script without an element ID",
+      "base_commit": "dd528cb2cefc0db8b91a7ff0a2bc87305b976597",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "django__django-16032",
+      "title": "Select the correct subquery fields after alias and annotate",
+      "base_commit": "0c3981eb5094419fe200eb46c71b5376a2266166",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "pytest-dev__pytest-5840",
+      "title": "Preserve import path casing across the pytest 5.1.2 upgrade",
+      "base_commit": "73c5b7f4b11a81e971f7d1bb18072e06a87060f4",
+      "runtime": "pytest-dev__pytest-5787",
+      "compatibility": true
+    },
+    {
+      "id": "pytest-dev__pytest-7205",
+      "title": "Display byte parameters with strict bytes warnings",
+      "base_commit": "5e7f1ab4bf58e473e5d7f878eb2b499d7deabd29",
+      "runtime": "pytest-dev__pytest-5787"
+    },
+    {
+      "id": "pytest-dev__pytest-10051",
+      "title": "Keep captured records consistent after caplog.clear",
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "runtime": "pytest-dev__pytest-10356"
+    },
+    {
+      "id": "sphinx-doc__sphinx-7748",
+      "title": "Handle overloaded signatures from docstrings",
+      "base_commit": "9988d5ce267bf0df4791770b469431b1fb00dcdd",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sphinx-doc__sphinx-7757",
+      "title": "Preserve positional-only defaults in generated signatures",
+      "base_commit": "212fd67b9f0b4fae6a7c3501fdf1a9a5b2801329",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8548",
+      "title": "Document inherited data attributes",
+      "base_commit": "dd1615c59dc6fff633e27dbb3861f2d27e1fb976",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8551",
+      "title": "Resolve type references without spurious ambiguity",
+      "base_commit": "57ed10c68057c96491acbd3e62254ccfaf9e3861",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8593",
+      "title": "Honor explicit public metadata on variables",
+      "base_commit": "07983a5a8704ad91ae855218ecbda1c8598200ca",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8638",
+      "title": "Scope cross-references to the right instance variable",
+      "base_commit": "4b452338f914d4f6b54704222d70ae8a746e3db5",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sphinx-doc__sphinx-9229",
+      "title": "Respect type aliases across annotation modes",
+      "base_commit": "876fa81e0a038cda466925b85ccf6c5452e0f685",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sphinx-doc__sphinx-9658",
+      "title": "Document inheritance from mocked classes",
+      "base_commit": "232dbe41c5250eb7d559d40438c4743483e95f15",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sphinx-doc__sphinx-10673",
+      "title": "Resolve generated indexes in the table of contents",
+      "base_commit": "f35d2a6cc726f97d0e859ca7a0e1729f7da8a6c8",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sympy__sympy-12489",
+      "title": "Support subclassing Permutation",
+      "base_commit": "aa9780761ad8c3c0f68beeef3a0ce5caac9e100b",
+      "runtime": "sympy__sympy-13091"
+    },
+    {
+      "id": "sympy__sympy-14531",
+      "title": "Propagate printer settings to nested expressions",
+      "base_commit": "205da797006360fc629110937e39a19c9561313e",
+      "runtime": "sympy__sympy-13091"
+    },
+    {
+      "id": "sympy__sympy-17318",
+      "title": "Avoid an indexing error in radical simplification",
+      "base_commit": "d4e0231b08147337745dcf601e62de7eefe2fb2d",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-17630",
+      "title": "Multiply block matrices containing zero blocks",
+      "base_commit": "58e78209c8577b9890e957b624466e5beed7eb08",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-19783",
+      "title": "Simplify products of adjoints with the identity",
+      "base_commit": "586a43201d0357e92e8c93548d69a9f42bf548f4",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-20154",
+      "title": "Yield independent partition dictionaries",
+      "base_commit": "bdb49c4abfb35554a3c8ce761696ffff3bb837fe",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-20438",
+      "title": "Correct symbolic set inclusion",
+      "base_commit": "33b47e4bd60e2302e42616141e76285038b724d6",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-20590",
+      "title": "Restore the pre-1.7 Symbol attribute layout",
+      "base_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+      "runtime": "sympy__sympy-16597",
+      "compatibility": true
+    },
+    {
+      "id": "sympy__sympy-21930",
+      "title": "Render second-quantization expressions in LaTeX",
+      "base_commit": "de446c6d85f633271dfec1452f6f28ea783e293f",
+      "runtime": "sympy__sympy-16597"
+    }
+  ]
+}

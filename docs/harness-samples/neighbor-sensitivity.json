@@ -1,0 +1,53 @@
+{
+  "tasks": 158,
+  "commits": 157,
+  "draws": 10000,
+  "seed": 20261218,
+  "shared": [
+    [
+      "sphinx-doc__sphinx-7350",
+      "sphinx-doc__sphinx-7351"
+    ]
+  ],
+  "commit_bootstrap_ci95_pp": [
+    -2.5316455696202533,
+    3.3755274261603376
+  ],
+  "commit_flip_p": 0.8895912170410156,
+  "gains_by_round": {
+    "1": -1,
+    "2": 0,
+    "3": 3
+  },
+  "pairs": {
+    "gained": 20,
+    "lost": 18,
+    "tied": 436
+  },
+  "issues_missing_prices": [
+    "sphinx-doc__sphinx-7923"
+  ],
+  "fully_priced_issues_only": {
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": 0.424628450106157,
+      "ci95": [
+        -2.547770700636942,
+        3.397027600849256
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.8895912170410156
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 7.252053705684025,
+      "ci95": [
+        -0.34523532025887976,
+        15.559604503071172
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  }
+}

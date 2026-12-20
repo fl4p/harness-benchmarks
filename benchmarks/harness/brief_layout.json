@@ -1,0 +1,152 @@
+{
+  "rotate_in_area_quarter_turns": {
+    "path": "kikit_packer/geometry.py",
+    "function": "rotate_in_area",
+    "body": "\"\"\"Point (x, y) of `area` (left, top, right, bottom) after turning the area by `rotation`\ndegrees counter-clockwise on screen (KiCad's sense, y down), relative to the top-left corner\nof the turned area.\"\"\"\nleft, top, right, bottom = area\nif rotation == 0:\n    return x - left, y - top\nif rotation == 90:\n    return y - top, right - x\nif rotation == 180:\n    return right - x, bottom - y\nreturn y - top, x - left",
+    "issue": "A board instance placed with a 270-degree packing rotation lands at the wrong offset, and an unsupported angle such as 45 degrees is silently treated as a turn instead of being rejected. All four quarter turns must map points consistently with the documented origin mapping, and any other rotation must raise ValueError.",
+    "setup": "from kikit_packer.geometry import rotate_in_area",
+    "examples": [
+      "assert rotate_in_area(13, 27, (10, 20, 50, 80), 0) == (3, 7)\nassert rotate_in_area(13, 27, (10, 20, 50, 80), 90) == (7, 37)\nassert rotate_in_area(13, 27, (10, 20, 50, 80), 180) == (37, 53)\nassert rotate_in_area(13, 27, (10, 20, 50, 80), 270) == (53, 3)",
+      "assert rotate_in_area(10, 20, (10, 20, 50, 80), 270) == (60, 0)\nassert rotate_in_area(50, 80, (10, 20, 50, 80), 90) == (60, 0)\ntry:\n    rotate_in_area(0, 0, (0, 0, 10, 10), 45)\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"expected an unsupported rotation to raise ValueError\")"
+    ],
+    "hidden": [
+      "from kikit_packer.geometry import planned_substrate_bounds\nx = dict(append={'destination_iu': (2,1)}, outline_bounds_iu=(-4,3,7,9),source_area_iu=(-10,-2,10,20), packing_rotation_deg=270)\nassert planned_substrate_bounds(x) == [13,7,19,18]",
+      "import pytest\nfor angle in (1, 359, -15):\n    with pytest.raises(ValueError):\n        rotate_in_area(3,3,(0,0,9,9),angle)"
+    ]
+  },
+  "canonical_ring_start_direction": {
+    "path": "kikit_packer/geometry.py",
+    "function": "canonical_ring_points",
+    "body": "cleaned = []\nfor point in points:\n    normalized = (int(point[0]), int(point[1]))\n    if not cleaned or cleaned[-1] != normalized:\n        cleaned.append(normalized)\nif len(cleaned) > 1 and cleaned[0] == cleaned[-1]:\n    cleaned.pop()\nreturn [list(point) for point in cleaned]",
+    "issue": "The same closed outline hashes differently depending on which vertex comes first or whether its winding is reversed, so copies of a board do not compare equal. A canonical ring must be independent of starting vertex and winding while still collapsing repeated consecutive points and the closing duplicate.",
+    "setup": "from kikit_packer.geometry import canonical_ring_points",
+    "examples": [
+      "ring = [(10, 0), (10, 10), (0, 10), (0, 0), (0, 0)]\nexpected = [[0, 0], [0, 10], [10, 10], [10, 0]]\nassert canonical_ring_points(ring) == expected\nassert canonical_ring_points(list(reversed(ring))) == expected",
+      "assert canonical_ring_points([(2, 2), (2, 1), (1, 1), (1, 2), (2, 2)]) == [[1, 1], [1, 2], [2, 2], [2, 1]]\nassert canonical_ring_points([]) == []\nassert canonical_ring_points([(3, 4), (3, 4)]) == [[3, 4]]"
+    ],
+    "hidden": [
+      "pts = [(0,0),(2,0),(2,2),(0,0),(0,3),(-1,1)]\nfor ring in (pts,pts[::-1]):\n    for i in range(len(ring)):\n        assert canonical_ring_points(iter(ring[i:]+ring[:i])) == [[-1,1],[0,0],[2,0],[2,2],[0,0],[0,3]]",
+      "assert canonical_ring_points([(5,4)]*5+[(1,1)]*2+[(5,4)]) == [[1,1],[5,4]]"
+    ]
+  },
+  "board_label_empty_parts": {
+    "path": "kikit_packer/titles.py",
+    "function": "board_label",
+    "body": "\"\"\"The plugin's label for a board: its title (or its name) and revision, joined by '-'.\"\"\"\nlabel = title or name\nreturn f\"{label}-{revision}\"",
+    "issue": "Boards without a revision get labels with a trailing dash (and boards without a title or name become just '-'), which then appear in the merged panel title. Empty title/revision parts must be omitted so the label only joins the non-empty title-or-name and revision.",
+    "setup": "from kikit_packer.titles import board_label",
+    "examples": [
+      "assert board_label(\"Sensor\", \"B\", \"sensor\") == \"Sensor-B\"\nassert board_label(\"Sensor\", \"\", \"sensor\") == \"Sensor\"\nassert board_label(\"\", \"B\", \"sensor\") == \"sensor-B\"",
+      "assert board_label(\"\", \"\", \"sensor\") == \"sensor\"\nassert board_label(\"Sensor\", \"\", \"sensor\") != \"Sensor-\"\nassert board_label(\"\", \"\", \"\") == \"\""
+    ],
+    "hidden": [
+      "from kikit_packer.titles import merged_title\nassert merged_title([(board_label('', 'R1',''),2),(board_label('R1','',''),1)]) == '3x R1'",
+      "assert board_label('A-B', '0','xyz') == 'A-B-0'"
+    ]
+  },
+  "merged_title_duplicate_labels": {
+    "path": "kikit_packer/titles.py",
+    "function": "merged_title",
+    "body": "\"\"\"'2x A + B' from [(label, copies), ...] in board order; rows with the same label add up.\"\"\"\nreturn \" + \".join(\n    f\"{copies}x {label}\" if copies > 1 else label\n    for label, copies in labels\n)",
+    "issue": "When several rows use the same board label, the merged panel title repeats that label instead of combining their quantities (for example '2x A + B + A' instead of '3x A + B'). Rows with the same label must add their copies together and keep the position of the first occurrence.",
+    "setup": "from kikit_packer.titles import merged_title",
+    "examples": [
+      "assert merged_title([(\"A\", 2), (\"B\", 1), (\"A\", 1)]) == \"3x A + B\"\nassert merged_title([(\"A\", 1), (\"B\", 1)]) == \"A + B\"",
+      "assert merged_title([(\"Controller\", 1), (\"Sensor\", 2), (\"Controller\", 1), (\"Sensor\", 1)]) == \"2x Controller + 3x Sensor\"\nassert merged_title([]) == \"\""
+    ],
+    "hidden": [
+      "rows = [('Z',2), ('A',4), ('Z',8), ('a',1), ('A',3)]\nassert merged_title(rows) == '10x Z + 7x A + a'\nassert rows[0] == ('Z',2)",
+      "assert merged_title([]) == ''\nassert merged_title([('B',1),('B',1)]) == '2x B'"
+    ]
+  },
+  "stackup_setup_digest_panel_fields": {
+    "path": "kikit_packer/stackup.py",
+    "function": "parse_setup_digest",
+    "body": "tree = _parse(_tokens(path.read_text(encoding=\"utf-8\")))\nsetup = _find_named(tree, \"setup\")\nif setup is None:\n    raise StackupParseError(\"board has no setup section\")\nnormalized = [setup[0]] + [\n    item\n    for item in setup[1:]\n    if not (isinstance(item, list) and item and item[0] == \"aux_axis_origin\")\n]\nreturn digest(normalized)",
+    "issue": "The setup digest changes when only grid_origin differs, so equivalent boards placed on a panel are treated as having different setup sections. Both panel-owned setup fields, aux_axis_origin and grid_origin, must be excluded from the digest, while every other setup setting must still affect it.",
+    "setup": "from pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom kikit_packer.stackup import parse_setup_digest",
+    "examples": [
+      "with TemporaryDirectory() as tmp:\n    first = Path(tmp) / \"first.kicad_pcb\"\n    second = Path(tmp) / \"second.kicad_pcb\"\n    third = Path(tmp) / \"third.kicad_pcb\"\n    first.write_text(\"(kicad_pcb (setup (pad_to_mask_clearance 0) (aux_axis_origin 1 2) (grid_origin 3 4)))\", encoding=\"utf-8\")\n    second.write_text(\"(kicad_pcb (setup (pad_to_mask_clearance 0) (aux_axis_origin 9 8) (grid_origin 7 6)))\", encoding=\"utf-8\")\n    third.write_text(\"(kicad_pcb (setup (pad_to_mask_clearance 1) (aux_axis_origin 1 2) (grid_origin 3 4)))\", encoding=\"utf-8\")\n    assert parse_setup_digest(first) == parse_setup_digest(second)\n    assert parse_setup_digest(first) != parse_setup_digest(third)",
+      "with TemporaryDirectory() as tmp:\n    base = Path(tmp) / \"base.kicad_pcb\"\n    moved = Path(tmp) / \"moved.kicad_pcb\"\n    closed = Path(tmp) / \"closed.kicad_pcb\"\n    base.write_text(\"(kicad_pcb (setup (grid_origin 1 1) (pad_to_mask_clearance 0) (stackup (layer top))))\", encoding=\"utf-8\")\n    moved.write_text(\"(kicad_pcb (setup (grid_origin 5 6) (pad_to_mask_clearance 0) (stackup (layer top))))\", encoding=\"utf-8\")\n    closed.write_text(\"(kicad_pcb (setup (aux_axis_origin 5 6) (pad_to_mask_clearance 0) (stackup (layer top))))\", encoding=\"utf-8\")\n    assert parse_setup_digest(base) == parse_setup_digest(moved)\n    assert parse_setup_digest(base) == parse_setup_digest(closed)"
+    ],
+    "hidden": [
+      "with TemporaryDirectory() as td:\n    path=Path(td)/'p'\n    def get(x):\n        path.write_text('(kicad_pcb (setup (other 1) '+x+'))')\n        return parse_setup_digest(path)\n    assert get('(grid_origin -4 -2)') == get('')\n    assert get('(grid_origin_extra 1)') != get('')",
+      "with TemporaryDirectory() as td:\n    path=Path(td)/'q'\n    path.write_text('(kicad_pcb (setup (foo (grid_origin 0 0))))')\n    a=parse_setup_digest(path)\n    path.write_text('(kicad_pcb (setup (foo (grid_origin 4 0))))')\n    assert a!=parse_setup_digest(path)"
+    ]
+  },
+  "stackup_tokenizer_quoted_strings": {
+    "path": "kikit_packer/stackup.py",
+    "function": "_tokens",
+    "body": "position = 0\npattern = re.compile(r'\\s*(?:(\\()|(\\))|\"([^\"]*)\"|([^\\s()]+))')\nwhile position < len(text):\n    match = pattern.match(text, position)\n    if match is None:\n        if text[position:].strip():\n            raise StackupParseError(f\"invalid S-expression at byte {position}\")\n        return\n    position = match.end()\n    if match.group(1):\n        yield \"(\"\n    elif match.group(2):\n        yield \")\"\n    elif match.group(3) is not None:\n        yield match.group(3)\n    elif match.group(4):\n        yield match.group(4)",
+    "issue": "Quoted S-expression strings containing escaped quotes are split at the wrong place and escape sequences such as \\n remain unexpanded, corrupting layer names and text values. The tokenizer must keep escaped quote characters inside the string, use the following closing quote as its end, and decode backslash escapes.",
+    "setup": "from kikit_packer.stackup import _tokens",
+    "examples": [
+      "assert list(_tokens(r'(layer \"a\\\"b\" 0.035)')) == [\"(\", \"layer\", 'a\"b', \"0.035\", \")\"]\nassert list(_tokens(r'(title \"line\\nbreak\")')) == [\"(\", \"title\", \"line\\nbreak\", \")\"]",
+      "assert list(_tokens(r'(pad \"a\\\\b\" \"x\\\"y\")')) == [\"(\", \"pad\", \"a\\\\b\", 'x\"y', \")\"]\nassert list(_tokens(\"  (a b)\\n\")) == [\"(\", \"a\", \"b\", \")\"]"
+    ],
+    "hidden": [
+      "assert list(_tokens(r'(a \"before \\\"quoted\\\" (pair)\" \"\" z)')) == ['(','a','before \"quoted\" (pair)','','z',')']",
+      "assert list(_tokens(r' (x \"a\\tb\" \"c\\\\d\") ')) == ['(','x','a\\tb','c\\\\d',')']"
+    ]
+  },
+  "semantic_item_rectangle_order": {
+    "path": "kikit_packer/fingerprint.py",
+    "function": "semantic_item",
+    "body": "\"\"\"The part of a fingerprint compared exactly. Zone outlines are left out: KiKit crops zones\nto the board outline in floating point, so they are compared within the outline tolerance\ninstead (verify._verify_zone_outlines).\"\"\"\nvalue = dict(fingerprint)\nvalue.pop(\"filled_geometry\", None)\nif value.get(\"class\") == \"ZONE\":\n    value.pop(\"outline_geometry\", None)\nfor field in (\"orientationdegrees\", \"textangle\"):\n    angle = value.get(field)\n    if isinstance(angle, (int, float, str)) and not isinstance(angle, bool):\n        value[field] = format(float(angle) % 360 + 0.0, \".15g\")\nreturn value",
+    "issue": "Two fingerprints of the same rectangle compare unequal when KiCad has re-sorted the stored start/end corners after a turn: the semantic view keeps the old corner order and position. Semantic comparison must normalize a rectangle so either diagonal endpoint order produces the same start, end and position, while still wrapping angles and omitting zone geometry.",
+    "setup": "from kikit_packer.fingerprint import semantic_item",
+    "examples": [
+      "left = semantic_item({\"class\": \"PCB_SHAPE\", \"layer\": 0, \"shape\": 1, \"start\": [10, 20], \"end\": [3, 4], \"position\": [10, 20], \"width\": 1})\nright = semantic_item({\"class\": \"PCB_SHAPE\", \"layer\": 0, \"shape\": 1, \"start\": [3, 4], \"end\": [10, 20], \"position\": [3, 4], \"width\": 1})\nassert left == right\nassert left[\"start\"] == [3, 4] and left[\"end\"] == [10, 20] and left[\"position\"] == [3, 4]",
+      "zone = semantic_item({\"class\": \"ZONE\", \"layer\": 0, \"layers\": [0], \"minthickness\": 1, \"outline_geometry\": [], \"filled_geometry\": {\"0\": []}})\nassert \"outline_geometry\" not in zone and \"filled_geometry\" not in zone\nshape = semantic_item({\"class\": \"PCB_SHAPE\", \"layer\": 0, \"shape\": 1, \"start\": [5, 8], \"end\": [2, 9], \"position\": [5, 8], \"width\": 1, \"textangle\": -90, \"orientationdegrees\": \"450\"})\nassert shape[\"textangle\"] == \"270\" and shape[\"orientationdegrees\"] == \"90\"\nassert shape[\"start\"] == [2, 8] and shape[\"end\"] == [5, 9] and shape[\"position\"] == [2, 8]"
+    ],
+    "hidden": [
+      "d = {'class':'FP_SHAPE','shape':1,'position':[3,2], 'start':[3,2],'end':[9,-1],'textangle':-90}\nv=semantic_item(d)\nassert v['start']==[3,-1] and v['end']==[9,2] and v['position']==[3,-1]\nassert v['textangle']=='270' and d['end']==[9,-1]",
+      "d = {'class':'PCB_SHAPE','shape':0,'start':[8,7],'end':[1,1]}\nassert semantic_item(d)==d"
+    ]
+  },
+  "kept_upright_threshold": {
+    "path": "kikit_packer/fingerprint.py",
+    "function": "_kept_upright",
+    "body": "\"\"\"KiCad's keep-upright rule for footprint text when the footprint turns by `rotation`\n(measured on KiCad 10): text that would end at 180deg or more is turned back by 180deg and its\njustification mirrored, so it reads the same and stays in place. Turning by 0 changes nothing.\"\"\"\nangle = value.get(\"textangle\")\nif rotation % 360 == 0 or angle is None:\n    return value\noutput = dict(value)\noutput[\"textangle\"] = format((float(angle) - 180) % 360, \".15g\")\nfor field in (\"horizjustify\", \"vertjustify\"):\n    if isinstance(output.get(field), int):\n        output[field] = -output[field]\nreturn output",
+    "issue": "Upright footprint text is being rotated and its justification flipped even when its resulting angle is below 180 degrees, so a footprint turned by 90 degrees changes text that should stay put. Keep-upright must only flip text whose resulting angle is 180 degrees or more, and a full 360-degree turn must change nothing.",
+    "setup": "from kikit_packer.fingerprint import _kept_upright",
+    "examples": [
+      "original = {\"textangle\": \"90\", \"horizjustify\": 1, \"vertjustify\": -1}\nassert _kept_upright(original, 90) == original\nzero = {\"textangle\": \"0\", \"horizjustify\": 0, \"vertjustify\": 0}\nassert _kept_upright(zero, 90) == zero",
+      "assert _kept_upright({\"textangle\": \"250\", \"horizjustify\": 1, \"vertjustify\": -1}, 90) == {\"textangle\": \"70\", \"horizjustify\": -1, \"vertjustify\": 1}\nassert _kept_upright({\"textangle\": \"180\", \"horizjustify\": 2, \"vertjustify\": 0}, 180) == {\"textangle\": \"0\", \"horizjustify\": -2, \"vertjustify\": 0}\nassert _kept_upright({\"textangle\": \"250\", \"horizjustify\": 1}, 360) == {\"textangle\": \"250\", \"horizjustify\": 1}"
+    ],
+    "hidden": [
+      "d={'textangle': '179.999', 'horizjustify': -1}\nassert _kept_upright(d,270)==d",
+      "d={'textangle':'180','horizjustify':-1}\nassert _kept_upright(d,180)=={'textangle':'0','horizjustify':1}\nassert _kept_upright(d,720)==d and d['textangle']=='180'"
+    ]
+  },
+  "map_geometry_filled_zone": {
+    "path": "kikit_packer/fingerprint.py",
+    "function": "_map_geometry",
+    "body": "def transformed(x, y):\n    return _quantized(transform(x, y))\n\noutput = dict(value)\nfor field in _POINT_FIELDS:\n    item = output.get(field)\n    if not isinstance(item, list):\n        continue\n    if len(item) == 2:\n        output[field] = list(transformed(item[0], item[1]))\nfor field in (\"outline_geometry\", \"polygon_geometry\"):\n    if field in output:\n        output[field] = _transform_polyset(output[field], transformed)\nreturn output",
+    "issue": "When a zone fingerprint is translated or rotated, only its point fields and outline move; the filled polygon geometry stays at the original coordinates and no longer overlaps the zone. Mapping a fingerprint through a transform must also transform every layer's filled_geometry rings and holes consistently with the outline.",
+    "setup": "from kikit_packer.fingerprint import _map_geometry",
+    "examples": [
+      "moved = _map_geometry({\"class\": \"ZONE\", \"layer\": 0, \"position\": [1, 2], \"filled_geometry\": {\"0\": [{\"outline\": [[1, 2], [3, 2], [3, 4]], \"holes\": [[[2, 2], [2, 3], [3, 3]]]}]}}, lambda x, y: (x + 10, y - 5))\nassert moved[\"position\"] == [11, -3]\nassert moved[\"filled_geometry\"][\"0\"][0][\"outline\"] == [[11, -3], [13, -3], [13, -1]]\nassert moved[\"filled_geometry\"][\"0\"][0][\"holes\"] == [[[12, -3], [12, -2], [13, -2]]]",
+      "flip = lambda x, y: (-x, y)\nresult = _map_geometry({\"class\": \"PCB_SHAPE\", \"layer\": 0, \"start\": [2, 3], \"end\": [5, 8], \"outline_geometry\": [{\"outline\": [[2, 3], [5, 3], [5, 8]], \"holes\": []}], \"filled_geometry\": {\"1\": [{\"outline\": [[1, 1], [4, 1], [4, 4]], \"holes\": []}]}}, flip)\nassert result[\"start\"] == [-2, 3] and result[\"end\"] == [-5, 8]\nassert result[\"outline_geometry\"][0][\"outline\"] == [[-5, 3], [-5, 8], [-2, 3]]\nassert result[\"filled_geometry\"][\"1\"][0][\"outline\"] == [[-4, 1], [-4, 4], [-1, 1]]"
+    ],
+    "hidden": [
+      "shape={'outline':[[1,1],[3,1],[1,3]],'holes':[]}\nd={'class':'ZONE','filled_geometry':{'A':[shape],'B':[shape],'C':[]}}\nout=_map_geometry(d,lambda x,y:(-y,x))\nfor layer in ('A','B'):\n    assert out['filled_geometry'][layer][0]['outline']==[[-3,1],[-1,1],[-1,3]]\nassert shape['outline'][0]==[1,1] and out['filled_geometry']['C']==[]",
+      "assert _map_geometry({'class':'ZONE'},lambda x,y:(x+1,y))=={'class':'ZONE'}"
+    ]
+  },
+  "canonical_json_key_order": {
+    "path": "kikit_packer/protocol.py",
+    "function": "canonical_json_bytes",
+    "body": "return json.dumps(\n    value, separators=(\",\", \":\"), ensure_ascii=False, allow_nan=False\n).encode(\"utf-8\")",
+    "issue": "Equivalent protocol objects produce different bytes and digests when their dictionary keys are inserted in a different order. Canonical JSON must order keys deterministically at every nesting level while keeping compact separators, raw UTF-8 for non-ASCII characters, and rejection of non-finite numbers.",
+    "setup": "from kikit_packer.protocol import canonical_json_bytes",
+    "examples": [
+      "assert canonical_json_bytes({\"b\": 1, \"a\": 2}) == b'{\"a\":2,\"b\":1}'\nassert canonical_json_bytes({\"outer\": {\"z\": 0, \"a\": 1}}) == b'{\"outer\":{\"a\":1,\"z\":0}}'",
+      "assert canonical_json_bytes({\"title\": \"Café\", \"items\": [2, 1]}) == '{\"items\":[2,1],\"title\":\"Café\"}'.encode(\"utf-8\")\ntry:\n    canonical_json_bytes({\"value\": float(\"nan\")})\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"NaN must be rejected\")"
+    ],
+    "hidden": [
+      "from kikit_packer.protocol import digest\nassert digest([{'β':2,'a':1}])==digest([{'a':1,'β':2}])\nassert digest([1,2])!=digest([2,1])",
+      "import pytest\nwith pytest.raises(ValueError):\n    canonical_json_bytes([{'x':float('inf')}])"
+    ]
+  }
+}

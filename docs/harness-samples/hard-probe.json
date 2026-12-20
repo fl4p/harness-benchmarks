@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-17",
+  "launches": 134,
+  "estimated_usd": 2.718081738,
+  "system_sha256": [
+    "c0d3e8dada2cf3ba59c53cb22be882fd4ae749678c2516dbd4a81693a44e8e4e"
+  ],
+  "source": {
+    "benchmarks/harness/hard_claim_summary.py": "708e619742d63c648812086c54d125123a1dfde714f2a6054791290de28516b1",
+    "benchmarks/harness/hard_effort_claims.py": "618aa7fffdfffa3b3114288c1cdeab49ac71687881bfa6d37d17338738aa6764",
+    "benchmarks/harness/hard_escalation.py": "547b36fa36f4225d70807b07961b8408e611a88d8f4c1198aae65ea3643c0357",
+    "benchmarks/harness/hard_probe.py": "bcc4a87fc02701c8bb177beb977e2edb324bf94062882d3bf7f03c878b84487b",
+    "benchmarks/harness/hard_reviews.py": "1d11534bea594633b872f42ec03ac0fae0195dfa326b32e2017bd2745e1d94db",
+    "benchmarks/harness/hard_review_summary.py": "3ae512e3b1b94baf45379cf6283d6bce16b0044c0ef787558a0ae229b8d28380",
+    "benchmarks/harness/hard_precision.py": "71bd510e2c6f27db6f99fa1355bbbbe674f38667141ad0cc09468316808d1319",
+    "benchmarks/harness/hard_cases.py": "3714414ed0f4429ebdbad7a0a8ae00058fff8d7a8401f6bc9520f097566c42d6",
+    "benchmarks/harness/history_cases.py": "3c3f75208339c63b226560cc6d4e3ab6b598231b97824e6670f088fafc650ef6",
+    "benchmarks/harness/history_fixtures.py": "a7a68d2515ee46878d6a91464c3c395bd8940f567919f293bea065e4eb4b3069",
+    "benchmarks/harness/fresh_cases.py": "5fcf33cfd3c4ce86ecb3d24868c02e64fcbff4b21daf9abae55c6cce75a55fe9",
+    "benchmarks/harness/dsdig_review_bench.py": "3f37b5ed7113f1c662d5d81e8aa1da5abc44c47f4e71b991cd9062fec56ecbb5",
+    "benchmarks/harness/pi_tools_runtime.py": "e3b32e216152e1507543268f67e5230db4c1891d25d38bae5f8421d2b658c963",
+    "benchmarks/harness/reviewer_instructions.py": "44cad9f9e0be610327681e19c561847b0c9239e2ed5c464ffc3cb7273143990a",
+    "benchmarks/harness/hard-grading.md": "5557ea1c71947b31e0dc617343eb65ecd6c56f44e416a8e624e223d9270de468",
+    "skills/delegate/scripts/delegate.py": "458ee043582ddebe32b369225b19159a47f6b1ed41fc5fa245faedb0f6da67f0",
+    "skills/delegate/scripts/runtime.py": "c9cd56a62ce5eff0b13be052a003e034fa865638498e972fdab4cbfb6e1f037a",
+    "skills/delegate/scripts/routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+    "skills/delegate/scripts/telemetry.py": "4782c6eecfd65350d552d8dd31e08ec846a06f4b7ea497d3a14c936b29d55cb3"
+  },
+  "exports_and_inputs": {
+    "docs/harness-samples/hard-high.csv": "399f16913843ac862a003e2d314d18f0adceb2f43c415bcac9b3b81b5779a82c",
+    "docs/harness-samples/hard-probe.csv": "2c04c07e5ea60ac8b08278aa1e781b7ad0eed322a6b28d1ca0019798670deb16",
+    "docs/harness-samples/hard-effort-claims.csv": "036dc51fa9ee65ded0120e3f3b07aa571300acb0f8279f060edfb25302d5af32",
+    "docs/harness-samples/hard-effort-checks.csv": "4ebca0b8eb916336bd1322f4f9aefe56406ae49fbf9dd1da40c73b7bc152f26c",
+    "docs/harness-samples/hard-effort-studies.csv": "a48ac436d60ae155322fbf0eac3fe639c4bccb6746cc04e9a8abae9ecff86510",
+    "docs/harness-samples/hard-effort-controls.csv": "f523cbebf4f27ed53217bfdeebacca8b11ccfdb9d5ce4cb088ebcc5e780f2701"
+  },
+  "calibration_sha256": "15e15928513a95e477ecd98688ed226ce943a35bf251d0f3dbb81081f28ddf41",
+  "study_source_sha256": "21f185a0c2cae0b01cf2e20c05f0f5e96f4e37328392e1bd0bb66de02a1377a9",
+  "pi": "1.10.0"
+}

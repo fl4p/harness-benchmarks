@@ -1,0 +1,22 @@
+--- a/inputs.py
++++ b/inputs.py
+@@ -255,7 +255,7 @@
+     """Run the person's own `!command` in their shell environment. Returns (exit code, output, middle-truncated).
+     *started* is given the process, so that it can be stopped (the page's Esc); it runs in a group of its own, so
+     stopping it stops what it started too. *output* gets the output as it comes, for the screen to show it live."""
+-    proc = subprocess.Popen(["bash", "-lc", command], cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
++    proc = subprocess.Popen(["bash", "-c", command], cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             stdin=subprocess.DEVNULL, start_new_session=True)
+     if started:
+         started(proc)
+--- a/runtime/agent.py
++++ b/runtime/agent.py
+@@ -1513,7 +1513,7 @@
+         with open(outfile, "wb") as f:
+             f.write(f"$ {cmd}\n".encode())
+             f.flush()
+-            argv = [shell, "-lc", cmd]
++            argv = [shell, "-c", cmd]
+             p = subprocess.Popen(argv, cwd=cwd, stdout=f, stderr=subprocess.STDOUT,
+                                  stdin=subprocess.DEVNULL, start_new_session=True, env=env)
+             with self._cancel_lock:

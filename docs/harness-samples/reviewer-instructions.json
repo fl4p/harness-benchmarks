@@ -1,0 +1,183 @@
+{
+  "seed": 121421,
+  "workers_after_probe": 10,
+  "python": "3.14.0",
+  "clients": {
+    "pi": "1.10.0",
+    "freehand-ai": "0.1.3"
+  },
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "effort": "high",
+  "provider": "fireworks",
+  "prompt_hashes": {
+    "pi": "c0d3e8dada2cf3ba59c53cb22be882fd4ae749678c2516dbd4a81693a44e8e4e",
+    "pi-extra": "f2551296fef9ddea9142440150bd7f599374baf8d91dc4bc6c700db03d8da950",
+    "fh": "176f328b785321c6177b030c4e457c86c10904969d1301158da3fb4015411374",
+    "fh-extra": "77fd04f0b6ee111dbf806acb43e813cdd8c46cf415462248d4545c38e72ee0af"
+  },
+  "review_brief": "Review only. Do not edit the project. Give concrete findings with locations, trigger, evidence and uncertainties. Say if no issues are found. Use /bin/bash. Work inside the repository. Use $TMPDIR for scratch. No network, commits, delegation or access to secrets.\n\nPerform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+  "extra": "Batch independent read-only checks in one response. Wait for results before dependent steps. Scope searches to relevant paths and sources.\n\nFor investigations, check the most direct evidence first. If essential external evidence is unavailable, stop equivalent searches. Report only relevant, verified local facts. Leave the cause open and ask for the smallest redacted observation that would distinguish the possibilities. Never request credentials. Complete any requested work you can verify locally.",
+  "cases": {
+    "registration-0": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9baf8a748a80b44d190653527733794e6498c05b",
+      "lines": 513,
+      "sha256": "a47ed5e9800e422ff716793ff017efb8f725a114be1ca198c8c6fa75c2720c8c",
+      "expected_failures": [
+        "test_compressed_registration_is_refused"
+      ],
+      "tests": [
+        "test_compressed_registration_is_refused"
+      ]
+    },
+    "registration-1": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9c46a16c825a76e019f986fcaea255ece761a37c",
+      "lines": 774,
+      "sha256": "0cf959bb1e53774d274c059cadff90b0e670d30ed8b326191c5fda3faa241871",
+      "expected_failures": [],
+      "tests": [
+        "test_compressed_registration_is_refused"
+      ]
+    },
+    "recovery-0": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "lines": 484,
+      "sha256": "743fc1d276e9d72fd42e0e21a7a77d3964c69d1e1b096ee0bf68bedc3acbfcde",
+      "expected_failures": [
+        "test_fill_in_does_not_refill_an_occupied_label_row",
+        "test_decimal_loss_repairs_out_of_range_reads",
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch",
+        "test_sibling_recovery_does_not_bind_a_disjoint_column"
+      ],
+      "tests": [
+        "test_fill_in_does_not_refill_an_occupied_label_row",
+        "test_decimal_loss_repairs_out_of_range_reads",
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch",
+        "test_sibling_recovery_does_not_bind_a_disjoint_column"
+      ]
+    },
+    "recovery-1": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "lines": 511,
+      "sha256": "8008a42ca8bd99f0a913d86d2a6039fdb29c973d3021e1778c8a219d402d8169",
+      "expected_failures": [],
+      "tests": [
+        "test_fill_in_does_not_refill_an_occupied_label_row",
+        "test_decimal_loss_repairs_out_of_range_reads",
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch",
+        "test_sibling_recovery_does_not_bind_a_disjoint_column"
+      ]
+    },
+    "ownership-0": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "lines": 101,
+      "sha256": "93ee081ad4f6ffa78edaabe9fbad54f4d092e72412966bec60f1fa3b525e60a7",
+      "expected_failures": [
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks",
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre"
+      ],
+      "tests": [
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks",
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre"
+      ]
+    },
+    "ownership-1": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "13d15695b3be0d025d10556a108cb935b0d97e61",
+      "lines": 123,
+      "sha256": "03f68c5009a9ebae244f54e1ef18097a7c46c6bc61c5bd7afb7ddeb99ad22bb6",
+      "expected_failures": [],
+      "tests": [
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks",
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre"
+      ]
+    },
+    "origin-0": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "807eee250b7159e4f8f81c2ea9c8e0052553d110",
+      "lines": 521,
+      "sha256": "a45486f7a6e46929879f8a270855013cf93eba7171a7bc0c168da33eb205f7d4",
+      "expected_failures": [
+        "test_known_bad_missing_initial_charge_is_caught_absolutely"
+      ],
+      "tests": [
+        "test_known_bad_missing_initial_charge_is_caught_absolutely"
+      ]
+    },
+    "origin-1": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "lines": 654,
+      "sha256": "5441b536089d7d15e08051d25c6fe1a56a72922c6405cb818b6c0031bb3be568",
+      "expected_failures": [],
+      "tests": [
+        "test_known_bad_missing_initial_charge_is_caught_absolutely"
+      ]
+    },
+    "uncertainty-0": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "lines": 433,
+      "sha256": "7a9bc34d4d547f37be5f5829337d0da0e0afb0bfe766f14b20c7717f92b9d0f6",
+      "expected_failures": [
+        "test_horizontal_error_bound_covers_the_true_slope"
+      ],
+      "tests": [
+        "test_horizontal_error_bound_covers_the_true_slope"
+      ]
+    },
+    "uncertainty-1": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "lines": 577,
+      "sha256": "fabb83057a5e7c815a35e5b2cddf7aceb2daf6d0018efd03bc339cd08070a801",
+      "expected_failures": [],
+      "tests": [
+        "test_horizontal_error_bound_covers_the_true_slope"
+      ]
+    },
+    "integrals-0": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "lines": 394,
+      "sha256": "4925e9a0c3d5b447fef560300041d095f1cb9bfeb09fa87c21cabd4f6365f055",
+      "expected_failures": [
+        "test_known_bad_curves_that_misstate_consumed_q_or_e"
+      ],
+      "tests": [
+        "test_known_bad_curves_that_misstate_consumed_q_or_e"
+      ]
+    },
+    "integrals-1": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "f850e207b6ce62f86a3010aea8282a522479f973",
+      "lines": 522,
+      "sha256": "13be62ea38a419873c1912149465c73c5369618fc7296d8fe696b164e2e6f04e",
+      "expected_failures": [],
+      "tests": [
+        "test_known_bad_curves_that_misstate_consumed_q_or_e"
+      ]
+    }
+  },
+  "sha256": {
+    "benchmarks/harness/patch_score.py": "afdd24e692bb9fc07615ceca28c67e03194818e608b9e136411d700acc3077e8",
+    "benchmarks/harness/patch_cases.py": "3f6eb505dbe8d427e447da5722d7cafcf30d699b7168ddc02a74cd8672a60605",
+    "benchmarks/harness/patch_review.py": "6bb84bc5f1b035e0b3709d97f8b1c649bdb0f0a38a2e3fa375956a2b09584c0d",
+    "benchmarks/harness/patch-grading.md": "369fcfcd2f14bc511c550effb1283ff57b3706c257984a23ec8c7ad16c724ca1",
+    "benchmarks/harness/reviewer_instructions.py": "5f00f892d24780099a8481f8956ead6b591592d1560b9ab2255de2ee494e295f",
+    "skills/delegate/scripts/runtime.py": "382041c5f54258910227bdbb7b68599afb1ec6e41abd21379b8b67a2f80e97b5",
+    "skills/delegate/scripts/freehand_client.py": "ee23c50662556773bbff1a037d01d618c914f23dc7724f5c07d9c1bd7874decb",
+    "skills/delegate/scripts/routing.py": "8b785a0ccc047cc2cedec2f3d2cba1725c65944b50890088d4e732fb4412d6f1",
+    "skills/delegate/scripts/telemetry.py": "02d95852c196e6bfca18a85ca8426a9c5b5c2dbd3da056fa31e95d707ad7b2fb",
+    "skills/delegate/scripts/delegate.py": "0ad3c0ac6b3a9d79a021e69ffa8dc668cbecaf965ee8edbf98c629d68bd0e09e",
+    "skills/delegate/assets/compact.md": "176f328b785321c6177b030c4e457c86c10904969d1301158da3fb4015411374",
+    "skills/delegate/assets/compact-investigate.md": "77fd04f0b6ee111dbf806acb43e813cdd8c46cf415462248d4545c38e72ee0af"
+  },
+  "results_sha256": "b2b4494c04518e6071edb3bc3d30d84990965e7db1eb4dd74e048813bf9b132e",
+  "initial_runner_sha256": "c329add8616b242d597905f6b1474e82822ccd14a45705cb47446eccc871342e",
+  "grades_sha256": "b4ef8436a8a11778abf1b95f0fd9e67863aece35bc2ce52d0a7ab7107fad6a85"
+}

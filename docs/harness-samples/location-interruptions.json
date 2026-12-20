@@ -1,0 +1,64 @@
+[
+  {
+    "task": "sympy__sympy-21379",
+    "arm": "paths",
+    "effort": "high",
+    "run_id": "644603cf2aaae480e5ca617e",
+    "error": "Provider HTTP 504",
+    "attempted": 15,
+    "metered": 14,
+    "tools": 13,
+    "client_seconds": 626.413,
+    "metered_input": 105377,
+    "metered_cached": 91346,
+    "metered_output": 4325,
+    "metered_usd": 0.004973688,
+    "estimated_usd": null,
+    "trace_sha256": "42665bc139ca55cd458f7f68a28fe68f2673649d693ba53f88ef2f19c93b9a27",
+    "patch_sha256": "5159f743474e5b2a93f9703821e2576595977539c2a3abfafff2e21e6a576b1c",
+    "prompt_sha256": "b59a05e07d2101835cb98a12b47e692657f0c72908ba5ae726951128861038f1",
+    "worker_sha256": "5430972b96c9681d2aaa62073de7c72249c5c26de6e067a62f23e56614bf203a",
+    "status": "done",
+    "missing": [
+      [
+        9,
+        "TimeoutError",
+        300.026
+      ]
+    ],
+    "patch_passed": true,
+    "test_edits": false,
+    "held_out_grade": "0d7d0800ef422da70616881448ef1e218996b74e9d96af023badcffa2712507c"
+  },
+  {
+    "task": "sympy__sympy-21930",
+    "arm": "paths",
+    "effort": "low",
+    "run_id": "5e496cb6580341dee19f3088",
+    "error": "ConnectionResetError",
+    "attempted": 26,
+    "metered": 25,
+    "tools": 24,
+    "client_seconds": 462.86,
+    "metered_input": 558123,
+    "metered_cached": 507854,
+    "metered_output": 13659,
+    "metered_usd": 0.017259312,
+    "estimated_usd": null,
+    "trace_sha256": "09eeb546c6c009296ae87663b7699e662ebdb133a85d5021ce64e58fe1f25736",
+    "patch_sha256": "2a6097b18087bde04abb764bfd62ebd24f6d055babc92eb0e7ce4272d6aa730a",
+    "prompt_sha256": "7cf0ef3c1f12c5a5da4874bd6177948e6e711bf9d308057b2796ff8c3e99a4b0",
+    "worker_sha256": "c6bf980687e7887dddfb7b5b44c9e0ccf36cde50aee6c40717952e2709fd271e",
+    "status": "done",
+    "missing": [
+      [
+        13,
+        "TimeoutError",
+        300.015
+      ]
+    ],
+    "patch_passed": false,
+    "test_edits": false,
+    "held_out_grade": "5a684fa394c1adf7333974be147f511e4fa120676fed59c3033228c53f99169c"
+  }
+]

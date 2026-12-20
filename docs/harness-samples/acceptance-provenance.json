@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "9c7571a2549d4fba9a967729270893ddb6dc4a42273155931f8ad986b0c7ccab",
+  "frozen_sha256": {
+    "archived.py": "bdd566fff1a3aa0e9812fabf18147e68251278d347a49678c8e8c427728330c6",
+    "audit.py": "d181c434104139d362fa5da691dfc7fb5d7574ccd007f97e0b78303ebeddf95a",
+    "batch/acceptance.json": "4ed0d7a7489320cf5d9e2c3ea7fcd009eac4fb48679358b859b1460b46e7830e",
+    "batch/countercheck.json": "80f2c7482eac26e62c0ec03aecdb4d7584ffc070ec5861696fd712198a0493ab",
+    "batch/roster.csv": "214136af4e44b3a46a7a4ca1244351a9649ff77ce351677ce37913c722a48e44",
+    "batch/subset.json": "08e70b52b77cc9bd4871c25c2cd600a70fbcfc5b0d2a983aa4d8d3aa4f092383",
+    "bundle.py": "f6477c1803127288aea25a7f1c3b443ff2865af680cf919f98217a91097072a8",
+    "cross.py": "64036beb0db1966b9ee8a6f952fbf12c314fb15862b8c4674c9969152e8df2f7",
+    "decisions.json": "a43f2045bcd413d03f672234ffdaf8da00968a49f70bdac92a28e00728646d43",
+    "diagnose.py": "f06a95018ab302605c4bb14fac198402949a78281ed8a19216746e91467bb75b",
+    "evaluate.py": "b3c5370523f3717d11606703868c13dd4248b2345489b66ac142d5fed505cac7",
+    "freeze.py": "b09f5266a0c36e30f5968f1b94da0f9b4466045ec808652066c75e5fb299b5f7",
+    "fresh.parquet": "fd57a01c2d2e7cbff6710644483de45899e342b989b14af277009ca5d075a630",
+    "frozen.json": "19ca847b1e5534975ca47335b3fca15f84daba0fcf2961c1bb3edc7ea260b7bb",
+    "grade.py": "3fbaa0fb7edd659fc059b23a50d15ee2779ec0ddd21ddecee42d1e18610d9141",
+    "independent.py": "cdf7d7d59e4d3d3ef90b2ac2ffaf3e5b3e95480c64cbf348f2185b2ffdb679af",
+    "inputs.csv": "68efd08c599e6698e9d70ffd57f349f334f8c29b8e337ef30080e15c6d6a3c61",
+    "repeat.py": "edea8d86496f1e4e4c1c88224c670b6a3f1328fcff9433ba71ba5f7801403264",
+    "replay.py": "42f0fc43ed38b39219202d86b748878c3815174ce1c5450ad0662f01da3af979",
+    "report.py": "c929d7587052d3dcb49f86b1c9f5cd6a92203adf4f7883143caa6cc9ed0b9e5c",
+    "score.sh": "54ccb6e66673c12d5a0f12511aab0b79e583a312687bb55e835e3ab3599cbd5c",
+    "screen.csv": "4b58dd2bff2fa7ea0a3dc551e2e795dfb7c5ee9db755c4e82f9d83036ac318fd",
+    "screen.json": "cfea50e0455bddf72106734fdf382e5f19c529314bc6ee901884b3c6a5dd65d7",
+    "snapshot/benchmarks/harness/acceptance_run.py": "9d9eab98a58cf41bf39ed6393a6692f99b8c4b0fae7ae0d7fdad46bf9429906c",
+    "snapshot/benchmarks/harness/acceptance_stats.py": "b88ade3a7580fc3b8b848c0a054e61c9e31f49e51db10c4453ec7b078f3f7283",
+    "snapshot/benchmarks/harness/test_acceptance_stats.py": "d0881a4f45ff40907d6ae5bf14e36a20b39286a45ace01e640bf1b9272375fe5"
+  },
+  "exports": {
+    "acceptance-archive.csv": "0f9cbfd1aec48aa1197d3cb3c975782d30c2d17d06f88f16b97fd4fc19311a03",
+    "acceptance-controls.csv": "eee4973a49a59decd76a5324e37bef3fc2aa83fd6ac7fdead4554966351f04c2",
+    "acceptance-cross.csv": "bcf3e9566dc4e2544669bfca57e54bfd000d8b00551b549e88852146d95e7f24",
+    "acceptance-scores.csv": "5fc72fbdd7303b283a599bd92655da4952884273a21ba301073c92df5acf297b",
+    "acceptance-sphinx.csv": "a8488b08dd99a24c1b643248bd5ba3358e61674d6df2aa88510d86cd48221c0f",
+    "acceptance-stats.json": "3a5f42ec7435d80f680bb91840419d9a407b6e7c5860afbc79503a33238f770d",
+    "acceptance-trials.csv": "26c659ad90dc178ace057ce3b80bb5f4d98055cefce67cb88d3106a401bb4489"
+  }
+}

@@ -1,0 +1,40 @@
+wave,kind,task,rep,arm,error,requests,metered,known_usd
+wave4,smoke,matplotlib__matplotlib-25565,0,both,,2,2,0.000209004
+wave4,smoke,matplotlib__matplotlib-25565,0,neighbor,,2,2,0.000179754
+wave5,smoke,matplotlib__matplotlib-14471,0,both,,2,2,0.000209754
+wave5,smoke,matplotlib__matplotlib-14471,0,neighbor,,2,2,0.000202128
+wave6,smoke,sphinx-doc__sphinx-7234,0,both,,2,2,0.00017001
+wave6,smoke,sphinx-doc__sphinx-7234,0,neighbor,,2,2,0.000231384
+wave1,smoke,astropy__astropy-12825,0,both,,2,2,0.000199254
+wave1,smoke,astropy__astropy-12825,0,neighbor,,2,2,0.000314958
+wave2,smoke,astropy__astropy-12057,0,both,,2,2,0.000200904
+wave2,smoke,astropy__astropy-12057,0,neighbor,,2,2,0.000195804
+wave3,smoke,matplotlib__matplotlib-22991,0,both,,2,2,0.000208254
+wave3,smoke,matplotlib__matplotlib-22991,0,neighbor,,2,2,0.000276054
+wave4,interrupted,pytest-dev__pytest-7985,2,both,Provider HTTP 502,49,48,0.026843454
+wave4,interrupted,pytest-dev__pytest-7985,2,neighbor,Provider HTTP 502,19,18,0.006859584
+wave4,interrupted,sphinx-doc__sphinx-7670,2,both,Provider HTTP 502,33,32,0.027747552
+wave4,interrupted,sphinx-doc__sphinx-7670,2,neighbor,Provider HTTP 502,36,35,0.027935346
+wave4,interrupted,sympy__sympy-16334,2,neighbor,Incomplete stream or missing model identity,45,44,0.027793926
+wave5,interrupted,pytest-dev__pytest-5404,2,neighbor,Provider HTTP 502,14,13,0.010640736
+wave5,interrupted,sphinx-doc__sphinx-8075,2,neighbor,Incomplete stream or missing model identity,58,57,0.055118952
+wave5,interrupted,sphinx-doc__sphinx-9207,2,both,Provider HTTP 502,26,25,0.014127414
+wave5,interrupted,sympy__sympy-16988,2,both,Incomplete stream or missing model identity,40,39,0.02755707
+wave5,interrupted,sympy__sympy-16988,2,neighbor,Incomplete stream or missing model identity,53,51,0.03214287
+wave5,interrupted,sympy__sympy-21527,2,both,Provider HTTP 502,60,59,0.035990946
+wave5,interrupted,sympy__sympy-23560,2,both,Provider HTTP 502,7,6,0.002385108
+wave6,interrupted,sympy__sympy-17720,1,neighbor,Incomplete stream or missing model identity,18,17,0.008223066
+wave6,interrupted,sphinx-doc__sphinx-8611,2,both,Provider HTTP 502,28,27,0.026943114
+wave6,interrupted,sympy__sympy-20476,2,neighbor,Provider HTTP 502,4,3,0.000385182
+wave6,interrupted,sympy__sympy-23117,2,both,Incomplete stream or missing model identity,14,13,0.011152392
+wave1,interrupted,sympy__sympy-13624,3,neighbor,Incomplete stream or missing model identity,21,20,0.01574616
+wave4,podman-loss,sphinx-doc__sphinx-7395,2,neighbor,,53,53,0.061762812
+wave4,podman-loss,sympy__sympy-24455,3,both,,9,9,0.002550828
+wave5,podman-loss,sphinx-doc__sphinx-10353,2,both,,136,136,0.177327612
+wave5,podman-loss,sphinx-doc__sphinx-10353,2,neighbor,,134,134,0.178740414
+wave5,podman-loss,sphinx-doc__sphinx-10807,2,neighbor,,191,191,0.12033681
+wave6,podman-loss,sphinx-doc__sphinx-8481,3,neighbor,,35,35,0.018193626
+wave5,podman-loss,pytest-dev__pytest-5555,2,neighbor,No worker record,,,
+wave4,podman-loss,pytest-dev__pytest-9709,3,both,No worker record,,,
+wave6,podman-loss,sphinx-doc__sphinx-8481,3,both,No worker record,,,
+wave6,podman-loss,sympy__sympy-20476,3,both,No worker record,,,

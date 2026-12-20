@@ -1,0 +1,153 @@
+{
+  "seed": 8102,
+  "jobs": 4,
+  "timeout": 180,
+  "plan": [
+    {
+      "order": 1,
+      "repeat": 1,
+      "task": "dsdig-diode",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 2,
+      "repeat": 1,
+      "task": "dsdig-transfer",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 3,
+      "repeat": 1,
+      "task": "dsdig-capacitance",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 4,
+      "repeat": 1,
+      "task": "dsdig-gate",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 5,
+      "repeat": 2,
+      "task": "dsdig-diode",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 6,
+      "repeat": 2,
+      "task": "dsdig-capacitance",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 7,
+      "repeat": 2,
+      "task": "dsdig-gate",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 8,
+      "repeat": 2,
+      "task": "dsdig-transfer",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 9,
+      "repeat": 3,
+      "task": "dsdig-transfer",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 10,
+      "repeat": 3,
+      "task": "dsdig-diode",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 11,
+      "repeat": 3,
+      "task": "dsdig-capacitance",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 12,
+      "repeat": 3,
+      "task": "dsdig-gate",
+      "group": "fix",
+      "model": "ultra",
+      "client": "freehand",
+      "variant": "base"
+    }
+  ],
+  "hashes": {
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "run.py": "cd1d50ef1637f739c3b5cd210819c62a021b2dbfea28052b41a7294408dc8256",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "paired_tasks.py": "baea0839f1e448a684d68302d727fdea431c34c44b4984fc3fc006ccb3b77f78",
+    "paired_tests.py": "27a6e22255689174d638791bd262189ef11445b7fbb59c7f769c9ba9ea43c80d",
+    "paired_extra.py": "d1996230cc1e5b6aaeb1624d9d3ab0825f2df765ddd717f68bc75e627c946019",
+    "tune.py": "444031999730b1115d3e41c371fc7fece3a30477adee0e1f8f0fd797f520674a",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "astra-coding.md": "1f20b85a6d81c5039b710d76a7a2249acae37c162812abb41265ea9a16da1874",
+    "dsdig_tasks.py": "8888beacac13dab7fba2ae2d684f9b0f4684e0753363932ad64c187f8dc4b781",
+    "dsdig.json": "18437c1fb9275075eac053d968afe349c44ad2a32b87e3212678113f1b323ea1",
+    "export_dsdig.py": "b0eeb0659d8191dc72bcd481a58b5b61d8b5cc92bdf733771a64e0b560276457"
+  },
+  "fixtures": "def8828c04af3584e826528e3e3d35bd81cf735ea4975162a9c73044837d0685",
+  "versions": {
+    "pi": "1.10.0",
+    "freehand": "freehand 0.1.3",
+    "codex": "codex-cli 0.177.4",
+    "/opt/homebrew/bin/python3": "Python 3.15.0"
+  },
+  "sample": "dsdig",
+  "settings": {
+    "base": {
+      "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.",
+      "status_line": true,
+      "effort": "max"
+    }
+  },
+  "installed": {
+    "runtime/agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+    "runtime/providers.py": "1e76c8e359d3fa04a79ae2b5aebe2a8a402df46b77c7f059462e7398a3d2b968",
+    "session.py": "d600d48c8fee7e9124eac8d248060305be1d149cead324b40085a3781e8b5f96",
+    "cli.py": "5e20ee26ad89e85e8ad5ca49759736359540ab19ada5fd02386e42aa620328f9"
+  },
+  "project": "fhbench-7d694b26481f"
+}

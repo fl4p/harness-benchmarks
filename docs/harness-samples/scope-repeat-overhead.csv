@@ -1,0 +1,3 @@
+kind,task,arm,requests,metered,known_usd
+smoke,mwaskom__seaborn-2979,both,2,2,0.000220554
+smoke,mwaskom__seaborn-2979,scope,2,2,0.000204528

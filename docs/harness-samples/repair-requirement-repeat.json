@@ -1,0 +1,538 @@
+{
+  "plan": {
+    "parent": {
+      "seed": 181236,
+      "schedule": [
+        [
+          "django__django-12325",
+          "standard"
+        ],
+        [
+          "sympy__sympy-14531",
+          "evidence"
+        ],
+        [
+          "pytest-dev__pytest-7205",
+          "standard"
+        ],
+        [
+          "django__django-13121",
+          "evidence"
+        ],
+        [
+          "sympy__sympy-17318",
+          "standard"
+        ],
+        [
+          "sphinx-doc__sphinx-10673",
+          "evidence"
+        ],
+        [
+          "sphinx-doc__sphinx-8551",
+          "standard"
+        ],
+        [
+          "django__django-13837",
+          "evidence"
+        ],
+        [
+          "sphinx-doc__sphinx-9229",
+          "standard"
+        ],
+        [
+          "django__django-11999",
+          "evidence"
+        ],
+        [
+          "sphinx-doc__sphinx-8548",
+          "standard"
+        ],
+        [
+          "pytest-dev__pytest-10051",
+          "evidence"
+        ],
+        [
+          "sphinx-doc__sphinx-7748",
+          "standard"
+        ],
+        [
+          "django__django-12325",
+          "evidence"
+        ],
+        [
+          "sympy__sympy-14531",
+          "standard"
+        ],
+        [
+          "pytest-dev__pytest-7205",
+          "evidence"
+        ],
+        [
+          "django__django-13121",
+          "standard"
+        ],
+        [
+          "sympy__sympy-17318",
+          "evidence"
+        ],
+        [
+          "sphinx-doc__sphinx-10673",
+          "standard"
+        ],
+        [
+          "sphinx-doc__sphinx-8551",
+          "evidence"
+        ],
+        [
+          "django__django-13837",
+          "standard"
+        ],
+        [
+          "sphinx-doc__sphinx-9229",
+          "evidence"
+        ],
+        [
+          "django__django-11999",
+          "standard"
+        ],
+        [
+          "sphinx-doc__sphinx-8548",
+          "evidence"
+        ],
+        [
+          "pytest-dev__pytest-10051",
+          "standard"
+        ],
+        [
+          "sphinx-doc__sphinx-7748",
+          "evidence"
+        ]
+      ],
+      "reviewer": {
+        "role": "reviewer",
+        "harness": "pi-minimal",
+        "prompt": "native",
+        "provider": "fireworks",
+        "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "effort": "high",
+        "matched": [],
+        "web": "offline"
+      },
+      "previous": "ed269263809be6696eed57b1a056b22597c3d3c43f26f3d8ffa8122087c9ee3f",
+      "inputs": {
+        "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+        "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+        "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+        "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+        "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+        "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+        "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+        "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+        "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d"
+      },
+      "decisions": "0955b8bbd1fd989a6c123804b42dccd35e33d30499b253c434115eebe71ab994",
+      "runner": "f6efe7205b04f68e54b0aec7e5bafc40c6de3f5af6b2817ede401dafada7996d"
+    },
+    "schedule": [
+      [
+        2,
+        "pytest-dev__pytest-10051",
+        "standard"
+      ],
+      [
+        2,
+        "pytest-dev__pytest-7205",
+        "evidence"
+      ],
+      [
+        2,
+        "django__django-12325",
+        "evidence"
+      ],
+      [
+        2,
+        "pytest-dev__pytest-10051",
+        "evidence"
+      ],
+      [
+        2,
+        "pytest-dev__pytest-7205",
+        "standard"
+      ],
+      [
+        2,
+        "django__django-12325",
+        "standard"
+      ],
+      [
+        3,
+        "django__django-12325",
+        "standard"
+      ],
+      [
+        3,
+        "pytest-dev__pytest-7205",
+        "standard"
+      ],
+      [
+        3,
+        "pytest-dev__pytest-10051",
+        "evidence"
+      ],
+      [
+        3,
+        "django__django-12325",
+        "evidence"
+      ],
+      [
+        3,
+        "pytest-dev__pytest-7205",
+        "evidence"
+      ],
+      [
+        3,
+        "pytest-dev__pytest-10051",
+        "standard"
+      ]
+    ],
+    "runner": "f977d8afa3fb5992c7031170d27a0a8b793cb1b013b523c2da0a3738a0155a97"
+  },
+  "records": [
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "3fb87709d015e7e260df5eac8ccdad6b941685cadc028b8798c82eb3299bacb4",
+        "answer.md": "b2d47f5e3de2f4a0f880c87af85cf64b25c939fe434e4109d27cdb8ed57622a7",
+        "prompt.txt": "b319a7bbbafad3fdc852040a2c5013639dac9fb2b4506fb7422e6ddd3e7e6319"
+      },
+      "stats": {
+        "run_id": "c00cb597d0385848d18ce019",
+        "requests": 3,
+        "system_sha256": "211f51d437c818226f331ff25bd6185bf04d3e392c8fd8a9d03b63d174f4cae4",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 9.433,
+        "tools": 4,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 3,
+        "input": 11493,
+        "output": 623,
+        "cached": 6452,
+        "reasoning": 47,
+        "estimated_usd": 0.001149306
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "eb70bb6434dfefd40081522531b44371d7e3ee39ca6d739368859fae38e3a431",
+        "answer.md": "31ff30d8a3c977bd364a9d604b112f0560915d9fbeb5c99ae7fb59ea66a1c7d5",
+        "prompt.txt": "8c4ed8aa887d0392f69435992e969ba1fb1305f8cb0e0bb3fcbef3c92c686cd6"
+      },
+      "stats": {
+        "run_id": "5be44098d3eb56fe9718f652",
+        "requests": 4,
+        "system_sha256": "070abdf7605cf90585cc3fe614238be5b56a2c6ceaf8c9df085f4fcbe1d574b8",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 19.965,
+        "tools": 6,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 4,
+        "input": 38815,
+        "output": 1732,
+        "cached": 20896,
+        "reasoning": 1187,
+        "estimated_usd": 0.003789738
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "c77b06c3456a67a229cfa62b79b3732263d4f1356721c7b9a57cb8c510b8fe25",
+        "answer.md": "e5bb31aa66cc3c2de21dce916d0d5003934bf4b6a1c84b5bf7f802e58092b916",
+        "prompt.txt": "8f825f81e0c8cf76d6d3e55a9aa1218f6b4553e0c17af928c1fd052254961f09"
+      },
+      "stats": {
+        "run_id": "c74cc463bb11dddf90251e45",
+        "requests": 8,
+        "system_sha256": "499abccf13d7724c0b463addf9846145cc1e50f4044e0a0546377dd9f5c0dedb",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 24.449,
+        "tools": 7,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 8,
+        "input": 36865,
+        "output": 1736,
+        "cached": 28984,
+        "reasoning": 599,
+        "estimated_usd": 0.002310702
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "a92a48643d4c8ece962d4babfa0140607c23969202a85f7936d330d00195247d",
+        "answer.md": "d0e5f9be318e12487f35a0024b02e82ed53b28155dd0a44bd7330d661bc579a6",
+        "prompt.txt": "730db61406801e93f12c65b1f87c640a2c3258a9254c0070f0795a45cb049b31"
+      },
+      "stats": {
+        "run_id": "285de95c18f14fea47dea5d4",
+        "requests": 5,
+        "system_sha256": "ac01bd0707fce978fe1ca78fb21d3d386a5c9233afe74c7635c2fd1ef2d63361",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 14.172,
+        "tools": 4,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 5,
+        "input": 27401,
+        "output": 1039,
+        "cached": 19080,
+        "reasoning": 385,
+        "estimated_usd": 0.00192879
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "c3a8a27801fac1985c717e44633042d3bc6056ea590b769054d4e1839ac9181d",
+        "answer.md": "0ed25852acf9fa625fa8017f12b415cc9a25e07569ef02900c92ec09cecdd719",
+        "prompt.txt": "a39ed411ccef3c765fb0b209120a526d7d91046ae49c7d562e0472d36adb5497"
+      },
+      "stats": {
+        "run_id": "e0fe589b034efceb85f2680b",
+        "requests": 3,
+        "system_sha256": "7c2e9bc10a0023a87fe74e2f8dddfabc30c89ba7f364afadc5e7c5d604d4fff4",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 12.27,
+        "tools": 4,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 3,
+        "input": 13198,
+        "output": 462,
+        "cached": 7354,
+        "reasoning": 97,
+        "estimated_usd": 0.001175862
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "5d747af0ce22e00803d250cc9eaa23ba04f9978599b609ff9e7a6f230d1eef41",
+        "answer.md": "c316bdfebdbc19159a3982edd37bf65a3206985b7cbc570d29afbd40257ed6f4",
+        "prompt.txt": "6fb1fc8100d5f78ee4ca130ebdae9462a0170f1ddcbe79855ddb4443e22a865b"
+      },
+      "stats": {
+        "run_id": "ebb5d2f19cdc38afcc404858",
+        "requests": 4,
+        "system_sha256": "c76599914922a3d2c6205b2d45c944faa079721390f358e9ccbdf79af791e090",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 18.115,
+        "tools": 8,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 4,
+        "input": 13722,
+        "output": 1001,
+        "cached": 8410,
+        "reasoning": 177,
+        "estimated_usd": 0.00142263
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "6f1f214a957cab11a15ae8342e029a18525a55b3c1f78e1286b1eeff5caee22d",
+        "answer.md": "4d814f523f1adba8fd8f5852b2545414b3415184ce2dc96ce30c6d75d8b1b648",
+        "prompt.txt": "6fb1fc8100d5f78ee4ca130ebdae9462a0170f1ddcbe79855ddb4443e22a865b"
+      },
+      "stats": {
+        "run_id": "a8e679a0cb80516553cfb874",
+        "requests": 8,
+        "system_sha256": "94347e131d87cadbb3c8ec017a2f916e002f0656f4f7c7b59347f90e3193dd25",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 28.212,
+        "tools": 7,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 8,
+        "input": 35324,
+        "output": 1513,
+        "cached": 25892,
+        "reasoning": 391,
+        "estimated_usd": 0.002400276
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "dbd95deeaf1adb08e25bb35bfc876e605149d0743084aafb180c7d7ab1d177e2",
+        "answer.md": "f05af49203065527ce5d5694630eeba426361bb592eaa43b96f4c98acfd8e7e0",
+        "prompt.txt": "a39ed411ccef3c765fb0b209120a526d7d91046ae49c7d562e0472d36adb5497"
+      },
+      "stats": {
+        "run_id": "78898780ad292d9f8217eaad",
+        "requests": 3,
+        "system_sha256": "76f5b8bb193099cf678a357e3a336bfbe560bbb6d1679977d3c1583f8725592a",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 10.474,
+        "tools": 3,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 3,
+        "input": 15950,
+        "output": 523,
+        "cached": 9278,
+        "reasoning": 185,
+        "estimated_usd": 0.001342434
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "7e0d5e30a4de3f0369826c3eee127a2b4aff0ea669757008e8a0c4ea275691cc",
+        "answer.md": "8672fbac3b24eb17164ce3eafc42b0b4f1d995ccf1559338f90a6cafd17ca37d",
+        "prompt.txt": "730db61406801e93f12c65b1f87c640a2c3258a9254c0070f0795a45cb049b31"
+      },
+      "stats": {
+        "run_id": "aebde2386fbc39267078d6e3",
+        "requests": 4,
+        "system_sha256": "bc75e8cfdd75f76eece4b8d127896bb36e3346c83ff0dc012b46bd30236a6759",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 12.842,
+        "tools": 6,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 4,
+        "input": 27479,
+        "output": 1282,
+        "cached": 16584,
+        "reasoning": 447,
+        "estimated_usd": 0.002453202
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "ac0dbeeaf477bc1caffe9b2e513bc20f8c39b05ebd1a13268bf6e03a94e497af",
+        "answer.md": "8b8e129b876bf6491ce0052074e5904b309180a29069c8996fe5fd9e74bed572",
+        "prompt.txt": "8f825f81e0c8cf76d6d3e55a9aa1218f6b4553e0c17af928c1fd052254961f09"
+      },
+      "stats": {
+        "run_id": "bd822db7f9fe52e41e843219",
+        "requests": 7,
+        "system_sha256": "58b7665bacb1f9c34198ec9e2cfd5849d576cbfeccb99bc3bc9d740025a59a08",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 37.572,
+        "tools": 11,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 7,
+        "input": 54698,
+        "output": 4716,
+        "cached": 39138,
+        "reasoning": 3325,
+        "estimated_usd": 0.005281014
+      }
+    },
+    {
+      "decision": "clear",
+      "files": {
+        "worker.json": "52679cc82756f35a66741fbc0851e0e0f80fdc92850616b2f67afdb25ebb24b2",
+        "answer.md": "6c9e431a981d50c0d73b3663f91688f92e4f75dd19ef11b7a9dc345656c6a986",
+        "prompt.txt": "8c4ed8aa887d0392f69435992e969ba1fb1305f8cb0e0bb3fcbef3c92c686cd6"
+      },
+      "stats": {
+        "run_id": "44b9ed84baba58c329d847a3",
+        "requests": 5,
+        "system_sha256": "81eafc9784c8ce2165c491a1834c581f7e51f1b00e46ec24a6890f4ff7f3ebbd",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 26.6,
+        "tools": 6,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 5,
+        "input": 34279,
+        "output": 4602,
+        "cached": 21554,
+        "reasoning": 3920,
+        "estimated_usd": 0.004734612
+      }
+    },
+    {
+      "decision": "flag",
+      "files": {
+        "worker.json": "7c092191302f9bf5029a6166afe9fafb005314c9c99a7c306c220109c032a827",
+        "answer.md": "2a70265735dc1d56a86a4096c0b8b5187d49099c24d6ca538ba576d233b35362",
+        "prompt.txt": "b319a7bbbafad3fdc852040a2c5013639dac9fb2b4506fb7422e6ddd3e7e6319"
+      },
+      "stats": {
+        "run_id": "1dcdf8f2e53de5a178301bfb",
+        "requests": 4,
+        "system_sha256": "a28ba6248726eb4f1ac68f4192a48d3923ebf94e3b5ae5928b7c4e6b1bd39d6e",
+        "reported_model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "seconds": 7.059,
+        "tools": 3,
+        "web_calls": 0,
+        "web_seconds": 0.0,
+        "web_search": 0,
+        "web_fetch": 0,
+        "web_browse": 0,
+        "web_errors": 0,
+        "metered": 4,
+        "input": 18605,
+        "output": 579,
+        "cached": 12162,
+        "reasoning": 98,
+        "estimated_usd": 0.001350336
+      }
+    }
+  ]
+}

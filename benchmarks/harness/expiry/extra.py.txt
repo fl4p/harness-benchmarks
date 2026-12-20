@@ -1,0 +1,48 @@
+from cache import LRUCache
+
+def test_deadline():
+    now=[2.]
+    c=LRUCache(2,clock=lambda:now[0])
+    c.put('a',1,ttl=0.25)
+    now[0]=2.125
+    assert c.get('a')==1
+    now[0]=2.25
+    assert c.get('a','gone')=='gone'
+    assert 'a' not in c.data
+
+def test_reclaim():
+    now=[0]
+    c=LRUCache(2,clock=lambda:now[0])
+    c.put('old',1)
+    c.put('new',2,ttl=5)
+    now[0]=6
+    c.put('third',3)
+    assert c.data=={'old':1,'third':3}
+    c.get('old')
+    c.put('fourth',None)
+    assert c.data=={'old':1,'fourth':None}
+
+def test_replacement():
+    now=[0]
+    c=LRUCache(2,clock=lambda:now[0])
+    c.put('x',1,ttl=2)
+    c.put('x',2)
+    now[0]=4
+    assert c.get('x')==2
+    c.put('x',3,ttl=2)
+    c.put('x',4,ttl=6)
+    now[0]=7
+    assert c.get('x')==4
+    now[0]=10
+    assert c.get('x','gone')=='gone'
+
+def test_nonpositive():
+    c=LRUCache(1)
+    c.put('x',1)
+    c.put('y',3,ttl=-1)
+    assert c.get('x')==1
+    c.put('x',3,ttl=0)
+    assert not c.data
+    c=LRUCache(0,clock=lambda:1)
+    c.put('x',3,ttl=1)
+    assert not c.data

@@ -1,0 +1,2497 @@
+{
+  "seed": 7103,
+  "jobs": 10,
+  "timeout": 180,
+  "plan": [
+    {
+      "order": 1,
+      "repeat": 1,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 2,
+      "repeat": 1,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 3,
+      "repeat": 1,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 4,
+      "repeat": 1,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 5,
+      "repeat": 1,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 6,
+      "repeat": 1,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 7,
+      "repeat": 1,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 8,
+      "repeat": 1,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 9,
+      "repeat": 1,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 10,
+      "repeat": 1,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 11,
+      "repeat": 1,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 12,
+      "repeat": 1,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 13,
+      "repeat": 1,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 14,
+      "repeat": 1,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 15,
+      "repeat": 1,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 16,
+      "repeat": 1,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 17,
+      "repeat": 1,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 18,
+      "repeat": 1,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 19,
+      "repeat": 1,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 20,
+      "repeat": 1,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 21,
+      "repeat": 1,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 22,
+      "repeat": 1,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 23,
+      "repeat": 1,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 24,
+      "repeat": 1,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 25,
+      "repeat": 1,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 26,
+      "repeat": 1,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 27,
+      "repeat": 1,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 28,
+      "repeat": 1,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 29,
+      "repeat": 1,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 30,
+      "repeat": 1,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 31,
+      "repeat": 1,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 32,
+      "repeat": 1,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 33,
+      "repeat": 1,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 34,
+      "repeat": 1,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 35,
+      "repeat": 1,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 36,
+      "repeat": 1,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 37,
+      "repeat": 1,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 38,
+      "repeat": 1,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 39,
+      "repeat": 1,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 40,
+      "repeat": 1,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 41,
+      "repeat": 1,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 42,
+      "repeat": 1,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 43,
+      "repeat": 1,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 44,
+      "repeat": 1,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 45,
+      "repeat": 1,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 46,
+      "repeat": 1,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 47,
+      "repeat": 1,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 48,
+      "repeat": 1,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 49,
+      "repeat": 1,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 50,
+      "repeat": 1,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 51,
+      "repeat": 1,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 52,
+      "repeat": 1,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 53,
+      "repeat": 1,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 54,
+      "repeat": 1,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 55,
+      "repeat": 1,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 56,
+      "repeat": 1,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 57,
+      "repeat": 1,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 58,
+      "repeat": 1,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 59,
+      "repeat": 1,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 60,
+      "repeat": 1,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 61,
+      "repeat": 1,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 62,
+      "repeat": 1,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 63,
+      "repeat": 1,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 64,
+      "repeat": 1,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 65,
+      "repeat": 1,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 66,
+      "repeat": 1,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 67,
+      "repeat": 1,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 68,
+      "repeat": 1,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 69,
+      "repeat": 1,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 70,
+      "repeat": 1,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 71,
+      "repeat": 1,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 72,
+      "repeat": 1,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 73,
+      "repeat": 1,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 74,
+      "repeat": 1,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 75,
+      "repeat": 1,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 76,
+      "repeat": 1,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 77,
+      "repeat": 1,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 78,
+      "repeat": 1,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 79,
+      "repeat": 1,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 80,
+      "repeat": 1,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 81,
+      "repeat": 1,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 82,
+      "repeat": 1,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 83,
+      "repeat": 1,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 84,
+      "repeat": 1,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 85,
+      "repeat": 1,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 86,
+      "repeat": 1,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 87,
+      "repeat": 1,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 88,
+      "repeat": 1,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 89,
+      "repeat": 1,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 90,
+      "repeat": 1,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 91,
+      "repeat": 2,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 92,
+      "repeat": 2,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 93,
+      "repeat": 2,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 94,
+      "repeat": 2,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 95,
+      "repeat": 2,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 96,
+      "repeat": 2,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 97,
+      "repeat": 2,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 98,
+      "repeat": 2,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 99,
+      "repeat": 2,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 100,
+      "repeat": 2,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 101,
+      "repeat": 2,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 102,
+      "repeat": 2,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 103,
+      "repeat": 2,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 104,
+      "repeat": 2,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 105,
+      "repeat": 2,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 106,
+      "repeat": 2,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 107,
+      "repeat": 2,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 108,
+      "repeat": 2,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 109,
+      "repeat": 2,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 110,
+      "repeat": 2,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 111,
+      "repeat": 2,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 112,
+      "repeat": 2,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 113,
+      "repeat": 2,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 114,
+      "repeat": 2,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 115,
+      "repeat": 2,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 116,
+      "repeat": 2,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 117,
+      "repeat": 2,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 118,
+      "repeat": 2,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 119,
+      "repeat": 2,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 120,
+      "repeat": 2,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 121,
+      "repeat": 2,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 122,
+      "repeat": 2,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 123,
+      "repeat": 2,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 124,
+      "repeat": 2,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 125,
+      "repeat": 2,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 126,
+      "repeat": 2,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 127,
+      "repeat": 2,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 128,
+      "repeat": 2,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 129,
+      "repeat": 2,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 130,
+      "repeat": 2,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 131,
+      "repeat": 2,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 132,
+      "repeat": 2,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 133,
+      "repeat": 2,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 134,
+      "repeat": 2,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 135,
+      "repeat": 2,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 136,
+      "repeat": 2,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 137,
+      "repeat": 2,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 138,
+      "repeat": 2,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 139,
+      "repeat": 2,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 140,
+      "repeat": 2,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 141,
+      "repeat": 2,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 142,
+      "repeat": 2,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 143,
+      "repeat": 2,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 144,
+      "repeat": 2,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 145,
+      "repeat": 2,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 146,
+      "repeat": 2,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 147,
+      "repeat": 2,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 148,
+      "repeat": 2,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 149,
+      "repeat": 2,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 150,
+      "repeat": 2,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 151,
+      "repeat": 2,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 152,
+      "repeat": 2,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 153,
+      "repeat": 2,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 154,
+      "repeat": 2,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 155,
+      "repeat": 2,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 156,
+      "repeat": 2,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 157,
+      "repeat": 2,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 158,
+      "repeat": 2,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 159,
+      "repeat": 2,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 160,
+      "repeat": 2,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 161,
+      "repeat": 2,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 162,
+      "repeat": 2,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 163,
+      "repeat": 2,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 164,
+      "repeat": 2,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 165,
+      "repeat": 2,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 166,
+      "repeat": 2,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 167,
+      "repeat": 2,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 168,
+      "repeat": 2,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 169,
+      "repeat": 2,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 170,
+      "repeat": 2,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 171,
+      "repeat": 2,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 172,
+      "repeat": 2,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 173,
+      "repeat": 2,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 174,
+      "repeat": 2,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 175,
+      "repeat": 2,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 176,
+      "repeat": 2,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 177,
+      "repeat": 2,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 178,
+      "repeat": 2,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 179,
+      "repeat": 2,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 180,
+      "repeat": 2,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 181,
+      "repeat": 3,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 182,
+      "repeat": 3,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 183,
+      "repeat": 3,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 184,
+      "repeat": 3,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 185,
+      "repeat": 3,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 186,
+      "repeat": 3,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 187,
+      "repeat": 3,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 188,
+      "repeat": 3,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 189,
+      "repeat": 3,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 190,
+      "repeat": 3,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 191,
+      "repeat": 3,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 192,
+      "repeat": 3,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 193,
+      "repeat": 3,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 194,
+      "repeat": 3,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 195,
+      "repeat": 3,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 196,
+      "repeat": 3,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 197,
+      "repeat": 3,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 198,
+      "repeat": 3,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 199,
+      "repeat": 3,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 200,
+      "repeat": 3,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 201,
+      "repeat": 3,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 202,
+      "repeat": 3,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 203,
+      "repeat": 3,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 204,
+      "repeat": 3,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 205,
+      "repeat": 3,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 206,
+      "repeat": 3,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 207,
+      "repeat": 3,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 208,
+      "repeat": 3,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 209,
+      "repeat": 3,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 210,
+      "repeat": 3,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 211,
+      "repeat": 3,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 212,
+      "repeat": 3,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 213,
+      "repeat": 3,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 214,
+      "repeat": 3,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 215,
+      "repeat": 3,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 216,
+      "repeat": 3,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 217,
+      "repeat": 3,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 218,
+      "repeat": 3,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 219,
+      "repeat": 3,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 220,
+      "repeat": 3,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 221,
+      "repeat": 3,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 222,
+      "repeat": 3,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 223,
+      "repeat": 3,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 224,
+      "repeat": 3,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 225,
+      "repeat": 3,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 226,
+      "repeat": 3,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 227,
+      "repeat": 3,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 228,
+      "repeat": 3,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 229,
+      "repeat": 3,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 230,
+      "repeat": 3,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 231,
+      "repeat": 3,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 232,
+      "repeat": 3,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 233,
+      "repeat": 3,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 234,
+      "repeat": 3,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 235,
+      "repeat": 3,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 236,
+      "repeat": 3,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 237,
+      "repeat": 3,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 238,
+      "repeat": 3,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 239,
+      "repeat": 3,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 240,
+      "repeat": 3,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 241,
+      "repeat": 3,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 242,
+      "repeat": 3,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 243,
+      "repeat": 3,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 244,
+      "repeat": 3,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 245,
+      "repeat": 3,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 246,
+      "repeat": 3,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 247,
+      "repeat": 3,
+      "task": "range-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 248,
+      "repeat": 3,
+      "task": "ledger-replay",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 249,
+      "repeat": 3,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 250,
+      "repeat": 3,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 251,
+      "repeat": 3,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 252,
+      "repeat": 3,
+      "task": "watermark",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 253,
+      "repeat": 3,
+      "task": "glob-router",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 254,
+      "repeat": 3,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 255,
+      "repeat": 3,
+      "task": "merge-tombstones",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 256,
+      "repeat": 3,
+      "task": "nested-rollback",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 257,
+      "repeat": 3,
+      "task": "utf16-edit",
+      "group": "fix",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 258,
+      "repeat": 3,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 259,
+      "repeat": 3,
+      "task": "session-blocks",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 260,
+      "repeat": 3,
+      "task": "schema-upgrade",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 261,
+      "repeat": 3,
+      "task": "frame-decoder",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 262,
+      "repeat": 3,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 263,
+      "repeat": 3,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 264,
+      "repeat": 3,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 265,
+      "repeat": 3,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 266,
+      "repeat": 3,
+      "task": "rollup-zones",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 267,
+      "repeat": 3,
+      "task": "catalog-rename",
+      "group": "integration",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 268,
+      "repeat": 3,
+      "task": "pointer-list",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 269,
+      "repeat": 3,
+      "task": "rebuild-plan",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "batch+quiet"
+    },
+    {
+      "order": 270,
+      "repeat": 3,
+      "task": "stock-bundle",
+      "group": "feature",
+      "model": "luna",
+      "client": "freehand",
+      "variant": "brief"
+    }
+  ],
+  "hashes": {
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "run.py": "cd1d50ef1637f739c3b5cd210819c62a021b2dbfea28052b41a7294408dc8256",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "paired_tasks.py": "baea0839f1e448a684d68302d727fdea431c34c44b4984fc3fc006ccb3b77f78",
+    "paired_tests.py": "27a6e22255689174d638791bd262189ef11445b7fbb59c7f769c9ba9ea43c80d",
+    "paired_extra.py": "d1996230cc1e5b6aaeb1624d9d3ab0825f2df765ddd717f68bc75e627c946019",
+    "tune.py": "cbe487e3bad06eaab4549594c9d07e9830aa0ea114d6c0ccdb2aabada22587d3",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "astra-coding.md": "1f20b85a6d81c5039b710d76a7a2249acae37c162812abb41265ea9a16da1874",
+    "tune_tasks.py": "50dd1196c874d9a1d272cbc898427c0125069cccc98b51b36ecddda6d3aebe87"
+  },
+  "fixtures": "db0b57f1bc9787679483e861416ae4df0d619f21fd5531c9a576bf4e698bdf8c",
+  "versions": {
+    "pi": "1.10.0",
+    "freehand": "freehand 0.1.3",
+    "codex": "codex-cli 0.177.4",
+    "/opt/homebrew/bin/python3": "Python 3.15.0"
+  },
+  "sample": "new",
+  "settings": {
+    "base": {
+      "text": "## Coding tasks\n\n- Start with the files named in the task and the relevant tests. Read short related files together in one Bash call. If paths are unclear, use a scoped search to locate them. Expand the search when the evidence calls for it.\n- Identify the behavior callers rely on. Keep unrelated behavior and local changes intact. Prefer a small edit in the existing style. Avoid new dependencies for work the project already supports.\n- Check the changed behavior against the request, including boundary cases the visible tests may miss. When practical, run the focused tests in the same shell call as the edit. Preserve the test exit status. Inspect failures before retrying and keep large outputs focused on the relevant lines.\n- For a small fix, skip routine progress narration. Once verified, summarize the change and the checks that ran in a few lines. Mention any remaining failure or untested behavior. Follow the user's requested format.",
+      "status_line": true,
+      "effort": "medium"
+    },
+    "quiet": {
+      "text": "## Coding tasks\n\n- Start with the files named in the task and the relevant tests. Read short related files together in one Bash call. If paths are unclear, use a scoped search to locate them. Expand the search when the evidence calls for it.\n- Identify the behavior callers rely on. Keep unrelated behavior and local changes intact. Prefer a small edit in the existing style. Avoid new dependencies for work the project already supports.\n- Check the changed behavior against the request, including boundary cases the visible tests may miss. When practical, run the focused tests in the same shell call as the edit. Preserve the test exit status. Inspect failures before retrying and keep large outputs focused on the relevant lines.\n- For a small fix, skip routine progress narration. Once verified, summarize the change and the checks that ran in a few lines. Mention any remaining failure or untested behavior. Follow the user's requested format.",
+      "status_line": false,
+      "effort": "medium"
+    },
+    "batch": {
+      "text": "## Coding tasks\n\n- Start with the files named in the task and the relevant tests. Read short related files together in one Bash call. If paths are unclear, use a scoped search to locate them. Expand the search when the evidence calls for it.\n- Identify the behavior callers rely on. Keep unrelated behavior and local changes intact. Prefer a small edit in the existing style. Avoid new dependencies for work the project already supports.\n- Check the changed behavior against the request, including boundary cases the visible tests may miss. When practical, run the focused tests in the same shell call as the edit. Preserve the test exit status. Inspect failures before retrying and keep large outputs focused on the relevant lines.\n- For a small fix, skip routine progress narration. Once verified, summarize the change and the checks that ran in a few lines. Mention any remaining failure or untested behavior. Follow the user's requested format.\n\nFor a straightforward change, aim for two Bash calls. First inspect the relevant source and tests together, then edit and run tests in one call. Use additional calls whenever needed for correctness.",
+      "status_line": true,
+      "effort": "medium"
+    },
+    "brief": {
+      "text": "## Coding tasks\n\n- Start with the files named in the task and the relevant tests. Read short related files together in one Bash call. If paths are unclear, use a scoped search to locate them. Expand the search when the evidence calls for it.\n- Identify the behavior callers rely on. Keep unrelated behavior and local changes intact. Prefer a small edit in the existing style. Avoid new dependencies for work the project already supports.\n- Check the changed behavior against the request, including boundary cases the visible tests may miss. When practical, run the focused tests in the same shell call as the edit. Preserve the test exit status. Inspect failures before retrying and keep large outputs focused on the relevant lines.\n- For a small fix, skip routine progress narration. Once verified, summarize the change and the checks that ran in a few lines. Mention any remaining failure or untested behavior. Follow the user's requested format.\n\nSkip progress updates. Unless asked for detail, finish with one short sentence naming the change and test outcome. State any unresolved issues.",
+      "status_line": true,
+      "effort": "medium"
+    },
+    "low": {
+      "text": "## Coding tasks\n\n- Start with the files named in the task and the relevant tests. Read short related files together in one Bash call. If paths are unclear, use a scoped search to locate them. Expand the search when the evidence calls for it.\n- Identify the behavior callers rely on. Keep unrelated behavior and local changes intact. Prefer a small edit in the existing style. Avoid new dependencies for work the project already supports.\n- Check the changed behavior against the request, including boundary cases the visible tests may miss. When practical, run the focused tests in the same shell call as the edit. Preserve the test exit status. Inspect failures before retrying and keep large outputs focused on the relevant lines.\n- For a small fix, skip routine progress narration. Once verified, summarize the change and the checks that ran in a few lines. Mention any remaining failure or untested behavior. Follow the user's requested format.",
+      "status_line": true,
+      "effort": "low"
+    },
+    "batch+quiet": {
+      "text": "## Coding tasks\n\n- Start with the files named in the task and the relevant tests. Read short related files together in one Bash call. If paths are unclear, use a scoped search to locate them. Expand the search when the evidence calls for it.\n- Identify the behavior callers rely on. Keep unrelated behavior and local changes intact. Prefer a small edit in the existing style. Avoid new dependencies for work the project already supports.\n- Check the changed behavior against the request, including boundary cases the visible tests may miss. When practical, run the focused tests in the same shell call as the edit. Preserve the test exit status. Inspect failures before retrying and keep large outputs focused on the relevant lines.\n- For a small fix, skip routine progress narration. Once verified, summarize the change and the checks that ran in a few lines. Mention any remaining failure or untested behavior. Follow the user's requested format.\n\nFor a straightforward change, aim for two Bash calls. First inspect the relevant source and tests together, then edit and run tests in one call. Use additional calls whenever needed for correctness.",
+      "status_line": false,
+      "effort": "medium"
+    }
+  },
+  "installed": {
+    "runtime/agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+    "runtime/providers.py": "1e76c8e359d3fa04a79ae2b5aebe2a8a402df46b77c7f059462e7398a3d2b968",
+    "session.py": "d600d48c8fee7e9124eac8d248060305be1d149cead324b40085a3781e8b5f96",
+    "cli.py": "5e20ee26ad89e85e8ad5ca49759736359540ab19ada5fd02386e42aa620328f9"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "both": {
+    "pairs": 1400,
+    "harnesses": 16,
+    "low": {
+      "passes": 2974,
+      "attempts": 4200,
+      "per_pass": 0.07204588063214534
+    },
+    "high": {
+      "passes": 3008,
+      "attempts": 4200,
+      "per_pass": 0.09187231216755314
+    }
+  },
+  "deep-swe": {
+    "pairs": 683,
+    "harnesses": 15,
+    "low": {
+      "passes": 1282,
+      "attempts": 2049,
+      "per_pass": 0.13248670982839328
+    },
+    "high": {
+      "passes": 1309,
+      "attempts": 2049,
+      "per_pass": 0.16513458135981673
+    }
+  },
+  "terminal-bench-2.1": {
+    "pairs": 717,
+    "harnesses": 16,
+    "low": {
+      "passes": 1692,
+      "attempts": 2151,
+      "per_pass": 0.026250878841607556
+    },
+    "high": {
+      "passes": 1699,
+      "attempts": 2151,
+      "per_pass": 0.0354271618599176
+    }
+  },
+  "deep-swe predictors of terminal-bench-2.1 low": {
+    "calls": -0.18181818181818182,
+    "output": -0.08051948051948052,
+    "cached": -0.014285714285714285,
+    "uncached": 0.374025974025974,
+    "cost": 0.1,
+    "per_pass": 0.34545454545454546
+  },
+  "deep-swe predictors of terminal-bench-2.1 high": {
+    "calls": -0.2753246753246753,
+    "output": 0.3116883116883117,
+    "cached": 0.20779220779220778,
+    "uncached": 0.0,
+    "cost": 0.17272727272727273,
+    "per_pass": 0.37532467532467534
+  },
+  "terminal-bench-2.1 predictors of deep-swe low": {
+    "calls": 0.11168831168831168,
+    "output": 0.2506493506493506,
+    "cached": 0.18051948051948052,
+    "uncached": 0.4766233766233766,
+    "cost": 0.33246753246753247,
+    "per_pass": 0.34545454545454546
+  },
+  "terminal-bench-2.1 predictors of deep-swe high": {
+    "calls": -0.08961038961038961,
+    "output": 0.11038961038961038,
+    "cached": -0.0025974025974025974,
+    "uncached": 0.8233766233766234,
+    "cost": 0.4077922077922078,
+    "per_pass": 0.37532467532467534
+  }
+}

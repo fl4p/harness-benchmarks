@@ -1,0 +1,149 @@
+{
+  "seed": 1214,
+  "order": [
+    [
+      0,
+      "asof",
+      "docs"
+    ],
+    [
+      1,
+      "asof",
+      "offline"
+    ],
+    [
+      2,
+      "windows",
+      "offline"
+    ],
+    [
+      3,
+      "windows",
+      "docs"
+    ],
+    [
+      4,
+      "versions",
+      "docs"
+    ],
+    [
+      5,
+      "versions",
+      "offline"
+    ],
+    [
+      6,
+      "evolve",
+      "offline"
+    ],
+    [
+      7,
+      "evolve",
+      "docs"
+    ],
+    [
+      8,
+      "struct",
+      "docs"
+    ],
+    [
+      9,
+      "struct",
+      "offline"
+    ],
+    [
+      10,
+      "unpivot",
+      "offline"
+    ],
+    [
+      11,
+      "unpivot",
+      "docs"
+    ],
+    [
+      12,
+      "omit",
+      "docs"
+    ],
+    [
+      13,
+      "omit",
+      "offline"
+    ],
+    [
+      14,
+      "tagged",
+      "offline"
+    ],
+    [
+      15,
+      "tagged",
+      "docs"
+    ],
+    [
+      16,
+      "split",
+      "docs"
+    ],
+    [
+      17,
+      "split",
+      "offline"
+    ],
+    [
+      18,
+      "assignment",
+      "offline"
+    ],
+    [
+      19,
+      "assignment",
+      "docs"
+    ],
+    [
+      20,
+      "wheel",
+      "docs"
+    ],
+    [
+      21,
+      "wheel",
+      "offline"
+    ],
+    [
+      22,
+      "aliases",
+      "offline"
+    ],
+    [
+      23,
+      "aliases",
+      "docs"
+    ]
+  ],
+  "jobs": 3,
+  "python": "Python 3.14.0",
+  "hashes": {
+    "benchmarks/harness/docs_run.py": "65d677be52973616a4804a348cb37f28d4aeddcf5a417f32950a2b0216f689d7",
+    "benchmarks/harness/docs_cases.py": "8f7205f21105b5ab17293793565028bbc9407bb49ea840c4e72322b602f5998a",
+    "benchmarks/harness/docs_packages.txt": "b963f91b84b350766ca71851247ecbf89a78f15ff038d73e61299469762ba21b",
+    "skills/delegate/scripts/pi-web.ts": "1760b3c1dec30596b1ae6ad1a3dd34428058670c6d6bb00fb27d07cf799ae627",
+    "skills/delegate/scripts/web_tools.py": "cfd3dcac894d54d468daf879b2f8b14247ccafbe46d290e7c94d01ad0e4c5ae6",
+    "skills/delegate/scripts/browser.cjs": "6539197046fe0ad00272daa17f0e82a13b3731d0750bc76ff9a905981f2c6647",
+    "skills/delegate/scripts/telemetry.py": "8189f172e140e97195a1ce5f59ce764065974cdfbb63031fd6343c7649be186f",
+    "skills/delegate/scripts/delegate": "0b9cf4e281b4e1a6edeb2a5fe5892088a28aa96ba7ba3c6a217e1974784ee11c",
+    "skills/delegate/scripts/delegate.py": "05cd6ab4c9487392315e8cd6b1ee3f71902d1a4b07e50d6f868ad1dbd33f4a7c",
+    "skills/delegate/scripts/pi-parent.ts": "b541a74941faba985b62f9063feaa4d28606871396be82d2be4bfd9f0847a5d1",
+    "skills/delegate/scripts/runtime.py": "89a3693ac59e8cada298bf311844e9d2f05932924d2bb211000f6ccb45308d9a",
+    "skills/delegate/scripts/browser.py": "67aeea78046a91320b9f831782410f52279c04c1791500e1784d9c8ed3925c66",
+    "skills/delegate/scripts/routing.py": "e04c7aacf5bc3c3db15c8e9ae51e69e684e5b8313281d606d0f9583d186e4bdc",
+    "skills/delegate/scripts/freehand_client.py": "ee23c50662556773bbff1a037d01d618c914f23dc7724f5c07d9c1bd7874decb",
+    "skills/delegate/assets/defaults.yaml": "e3720d406348c0f2c6d8ea822651d412c85ade83e1f27555ebac5cf43ff6f1a6",
+    "skills/delegate/assets/compact-both.md": "8ac6b86f7951a2584682d5e9f04642b28bb426cb79befda7e165ecf436bede5c",
+    "skills/delegate/assets/web.md": "b3ad770fed4fdc212264a07d5c37fdcaf44a9218dbd3089769dffe339868b8b9",
+    "skills/delegate/assets/compact.md": "176f328b785321c6177b030c4e457c86c10904969d1301158da3fb4015411374"
+  },
+  "wall": 119.61,
+  "unchanged": true
+}

@@ -1,0 +1,300 @@
+{
+  "commit": "9da0416f2bb5bb217549391033a19f4a1671c787",
+  "jobs": [
+    {
+      "task": "mcp",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 1
+    },
+    {
+      "task": "websocket",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 2
+    },
+    {
+      "task": "warm",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 3
+    },
+    {
+      "task": "session",
+      "model": "astra",
+      "client": "freehand",
+      "order": 4
+    },
+    {
+      "task": "logs",
+      "model": "astra",
+      "client": "freehand",
+      "order": 5
+    },
+    {
+      "task": "limits",
+      "model": "astra",
+      "client": "freehand",
+      "order": 6
+    },
+    {
+      "task": "packages",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 7
+    },
+    {
+      "task": "estimation",
+      "model": "astra",
+      "client": "freehand",
+      "order": 8
+    },
+    {
+      "task": "estimation",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 9
+    },
+    {
+      "task": "websocket",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 10
+    },
+    {
+      "task": "estimation",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 11
+    },
+    {
+      "task": "warm",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 12
+    },
+    {
+      "task": "exec",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 13
+    },
+    {
+      "task": "transport",
+      "model": "astra",
+      "client": "freehand",
+      "order": 14
+    },
+    {
+      "task": "limits",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 15
+    },
+    {
+      "task": "packages",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 16
+    },
+    {
+      "task": "warm",
+      "model": "astra",
+      "client": "freehand",
+      "order": 17
+    },
+    {
+      "task": "mcp",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 18
+    },
+    {
+      "task": "mcp",
+      "model": "astra",
+      "client": "freehand",
+      "order": 19
+    },
+    {
+      "task": "logs",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 20
+    },
+    {
+      "task": "session",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 21
+    },
+    {
+      "task": "websocket",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 22
+    },
+    {
+      "task": "transport",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 23
+    },
+    {
+      "task": "logs",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 24
+    },
+    {
+      "task": "packages",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 25
+    },
+    {
+      "task": "exec",
+      "model": "astra",
+      "client": "freehand",
+      "order": 26
+    },
+    {
+      "task": "logs",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 27
+    },
+    {
+      "task": "providers",
+      "model": "astra",
+      "client": "freehand",
+      "order": 28
+    },
+    {
+      "task": "session",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 29
+    },
+    {
+      "task": "transport",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 30
+    },
+    {
+      "task": "limits",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 31
+    },
+    {
+      "task": "session",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 32
+    },
+    {
+      "task": "packages",
+      "model": "astra",
+      "client": "freehand",
+      "order": 33
+    },
+    {
+      "task": "exec",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 34
+    },
+    {
+      "task": "providers",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 35
+    },
+    {
+      "task": "declarations",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 36
+    },
+    {
+      "task": "estimation",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 37
+    },
+    {
+      "task": "limits",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 38
+    },
+    {
+      "task": "exec",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 39
+    },
+    {
+      "task": "websocket",
+      "model": "astra",
+      "client": "freehand",
+      "order": 40
+    },
+    {
+      "task": "declarations",
+      "model": "astra",
+      "client": "freehand",
+      "order": 41
+    },
+    {
+      "task": "declarations",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 42
+    },
+    {
+      "task": "transport",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 43
+    },
+    {
+      "task": "providers",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 44
+    },
+    {
+      "task": "providers",
+      "model": "astra",
+      "client": "freehand-rules",
+      "order": 45
+    },
+    {
+      "task": "mcp",
+      "model": "ultra",
+      "client": "freehand-rules",
+      "order": 46
+    },
+    {
+      "task": "declarations",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 47
+    },
+    {
+      "task": "warm",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 48
+    }
+  ],
+  "sha256": {
+    "repo_search.py": "98592d9d432f487da5a95add514f17cd7608995e1a95a780f60342fa935fe462",
+    "run.py": "95051013f2504178813f85549c9dbfcc9ea8ab353e15150c6899eac61310a60a",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "search.md": "d5e6966747978a1cdcedb73288da2e3c2467f72c6cd70761f90d84df5a5742ed",
+    "price.py": "75369ae856407a641f79db24b328e27b0c154edc9ffa73552cdfc50ca9f43264"
+  }
+}

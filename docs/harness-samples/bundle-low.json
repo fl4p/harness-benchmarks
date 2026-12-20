@@ -1,0 +1,723 @@
+{
+  "plan": {
+    "schedule": [
+      [
+        "sympy__sympy-19783",
+        "shell"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "multi"
+      ],
+      [
+        "django__django-12708",
+        "stock"
+      ],
+      [
+        "django__django-13449",
+        "stock"
+      ],
+      [
+        "sympy__sympy-17630",
+        "multi"
+      ],
+      [
+        "sympy__sympy-21612",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "multi"
+      ],
+      [
+        "django__django-13128",
+        "shell"
+      ],
+      [
+        "django__django-14053",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "stock"
+      ],
+      [
+        "sympy__sympy-20590",
+        "shell"
+      ],
+      [
+        "sympy__sympy-14976",
+        "multi"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "multi"
+      ],
+      [
+        "sympy__sympy-18211",
+        "shell"
+      ],
+      [
+        "sympy__sympy-21379",
+        "multi"
+      ],
+      [
+        "sympy__sympy-24661",
+        "shell"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "stock"
+      ],
+      [
+        "sympy__sympy-20801",
+        "stock"
+      ],
+      [
+        "django__django-12965",
+        "shell"
+      ],
+      [
+        "sympy__sympy-20154",
+        "multi"
+      ],
+      [
+        "django__django-12155",
+        "multi"
+      ],
+      [
+        "sympy__sympy-17318",
+        "stock"
+      ],
+      [
+        "django__django-12325",
+        "shell"
+      ],
+      [
+        "django__django-15103",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "multi"
+      ],
+      [
+        "sympy__sympy-14531",
+        "stock"
+      ],
+      [
+        "django__django-16032",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "stock"
+      ],
+      [
+        "sympy__sympy-23262",
+        "multi"
+      ],
+      [
+        "django__django-13837",
+        "shell"
+      ],
+      [
+        "django__django-14007",
+        "multi"
+      ],
+      [
+        "django__django-13121",
+        "shell"
+      ],
+      [
+        "sympy__sympy-12489",
+        "stock"
+      ],
+      [
+        "sympy__sympy-20438",
+        "shell"
+      ],
+      [
+        "django__django-12262",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "multi"
+      ],
+      [
+        "django__django-11400",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "multi"
+      ],
+      [
+        "sympy__sympy-21930",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "multi"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "shell"
+      ],
+      [
+        "django__django-11999",
+        "stock"
+      ],
+      [
+        "sympy__sympy-24213",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "multi"
+      ],
+      [
+        "django__django-15957",
+        "shell"
+      ],
+      [
+        "django__django-12708",
+        "multi"
+      ],
+      [
+        "sympy__sympy-19783",
+        "stock"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "shell"
+      ],
+      [
+        "django__django-13449",
+        "multi"
+      ],
+      [
+        "sympy__sympy-17630",
+        "shell"
+      ],
+      [
+        "sympy__sympy-21612",
+        "stock"
+      ],
+      [
+        "django__django-13128",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "stock"
+      ],
+      [
+        "django__django-14053",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "multi"
+      ],
+      [
+        "sympy__sympy-20590",
+        "stock"
+      ],
+      [
+        "sympy__sympy-14976",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "stock"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "shell"
+      ],
+      [
+        "sympy__sympy-18211",
+        "multi"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "shell"
+      ],
+      [
+        "sympy__sympy-24661",
+        "multi"
+      ],
+      [
+        "sympy__sympy-21379",
+        "stock"
+      ],
+      [
+        "django__django-12965",
+        "multi"
+      ],
+      [
+        "sympy__sympy-20154",
+        "stock"
+      ],
+      [
+        "sympy__sympy-20801",
+        "shell"
+      ],
+      [
+        "django__django-12325",
+        "stock"
+      ],
+      [
+        "sympy__sympy-17318",
+        "multi"
+      ],
+      [
+        "django__django-12155",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "shell"
+      ],
+      [
+        "django__django-15103",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "multi"
+      ],
+      [
+        "sympy__sympy-14531",
+        "multi"
+      ],
+      [
+        "django__django-16032",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "multi"
+      ],
+      [
+        "sympy__sympy-23262",
+        "shell"
+      ],
+      [
+        "django__django-13837",
+        "stock"
+      ],
+      [
+        "sympy__sympy-12489",
+        "multi"
+      ],
+      [
+        "django__django-13121",
+        "stock"
+      ],
+      [
+        "django__django-14007",
+        "shell"
+      ],
+      [
+        "django__django-12262",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "shell"
+      ],
+      [
+        "sympy__sympy-20438",
+        "stock"
+      ],
+      [
+        "django__django-11400",
+        "stock"
+      ],
+      [
+        "sympy__sympy-21930",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "shell"
+      ],
+      [
+        "django__django-11999",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "shell"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "stock"
+      ],
+      [
+        "sympy__sympy-24213",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "multi"
+      ],
+      [
+        "django__django-15957",
+        "stock"
+      ],
+      [
+        "sympy__sympy-19783",
+        "multi"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "stock"
+      ],
+      [
+        "django__django-12708",
+        "shell"
+      ],
+      [
+        "django__django-13449",
+        "shell"
+      ],
+      [
+        "sympy__sympy-17630",
+        "stock"
+      ],
+      [
+        "sympy__sympy-21612",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "shell"
+      ],
+      [
+        "django__django-13128",
+        "stock"
+      ],
+      [
+        "django__django-14053",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "shell"
+      ],
+      [
+        "sympy__sympy-14976",
+        "stock"
+      ],
+      [
+        "sympy__sympy-20590",
+        "multi"
+      ],
+      [
+        "sympy__sympy-18211",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "shell"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "multi"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "multi"
+      ],
+      [
+        "sympy__sympy-21379",
+        "shell"
+      ],
+      [
+        "sympy__sympy-24661",
+        "stock"
+      ],
+      [
+        "sympy__sympy-20154",
+        "shell"
+      ],
+      [
+        "sympy__sympy-20801",
+        "multi"
+      ],
+      [
+        "django__django-12965",
+        "stock"
+      ],
+      [
+        "sympy__sympy-17318",
+        "shell"
+      ],
+      [
+        "django__django-12325",
+        "multi"
+      ],
+      [
+        "django__django-12155",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "stock"
+      ],
+      [
+        "django__django-15103",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "multi"
+      ],
+      [
+        "sympy__sympy-14531",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "stock"
+      ],
+      [
+        "django__django-16032",
+        "multi"
+      ],
+      [
+        "sympy__sympy-23262",
+        "stock"
+      ],
+      [
+        "django__django-13837",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "shell"
+      ],
+      [
+        "django__django-13121",
+        "multi"
+      ],
+      [
+        "django__django-14007",
+        "stock"
+      ],
+      [
+        "sympy__sympy-12489",
+        "shell"
+      ],
+      [
+        "sympy__sympy-20438",
+        "multi"
+      ],
+      [
+        "django__django-12262",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "stock"
+      ],
+      [
+        "sympy__sympy-21930",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "stock"
+      ],
+      [
+        "django__django-11400",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "stock"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "multi"
+      ],
+      [
+        "django__django-11999",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "stock"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "multi"
+      ],
+      [
+        "sympy__sympy-24213",
+        "multi"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "shell"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "stock"
+      ],
+      [
+        "django__django-15957",
+        "multi"
+      ]
+    ],
+    "panel": "low",
+    "effort": "low",
+    "seed": 184427,
+    "cohorts": {
+      "django__django-11400": "original",
+      "django__django-11999": "original",
+      "django__django-12155": "original",
+      "django__django-12262": "original",
+      "django__django-12325": "original",
+      "django__django-12708": "original",
+      "django__django-12965": "original",
+      "django__django-13121": "original",
+      "django__django-13128": "original",
+      "django__django-13449": "original",
+      "django__django-13837": "original",
+      "django__django-14007": "original",
+      "django__django-14053": "original",
+      "django__django-15103": "original",
+      "django__django-16032": "original",
+      "pytest-dev__pytest-5840": "original",
+      "pytest-dev__pytest-7205": "original",
+      "pytest-dev__pytest-10051": "original",
+      "sphinx-doc__sphinx-7748": "original",
+      "sphinx-doc__sphinx-7757": "original",
+      "sphinx-doc__sphinx-8548": "original",
+      "sphinx-doc__sphinx-8551": "original",
+      "sphinx-doc__sphinx-8593": "original",
+      "sphinx-doc__sphinx-8638": "original",
+      "sphinx-doc__sphinx-9229": "original",
+      "sphinx-doc__sphinx-9658": "original",
+      "sphinx-doc__sphinx-10673": "original",
+      "sympy__sympy-12489": "original",
+      "sympy__sympy-14531": "original",
+      "sympy__sympy-17318": "original",
+      "sympy__sympy-17630": "original",
+      "sympy__sympy-19783": "original",
+      "sympy__sympy-20154": "original",
+      "sympy__sympy-20438": "original",
+      "sympy__sympy-20590": "original",
+      "sympy__sympy-21930": "original",
+      "django__django-15957": "fresh",
+      "pytest-dev__pytest-6202": "fresh",
+      "sphinx-doc__sphinx-10449": "fresh",
+      "sphinx-doc__sphinx-10466": "fresh",
+      "sphinx-doc__sphinx-8035": "fresh",
+      "sphinx-doc__sphinx-8459": "fresh",
+      "sphinx-doc__sphinx-9602": "fresh",
+      "sphinx-doc__sphinx-9673": "fresh",
+      "sympy__sympy-14976": "fresh",
+      "sympy__sympy-18211": "fresh",
+      "sympy__sympy-20801": "fresh",
+      "sympy__sympy-21379": "fresh",
+      "sympy__sympy-21612": "fresh",
+      "sympy__sympy-23262": "fresh",
+      "sympy__sympy-24213": "fresh",
+      "sympy__sympy-24661": "fresh"
+    },
+    "controls": {
+      "original": "f592fd43829a65815c22063d91537c0986ff04a3bbdd7b5af0b83c3baed9ecb2",
+      "fresh": "1ad8006c65a1afa411f49ceebd411ccaf601b063cd59bc678f514037920cca1c"
+    },
+    "hashes": {
+      "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+      "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+      "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+      "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+      "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+      "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+      "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+      "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+      "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+      "boundary_run.py": "02a26c77fe403f3d8cfaa8db428a494946610ee7c585e019265af36945d6e7b7",
+      "repair_effort.py": "c2441c24082d6fc7fa8269e0a18621cf412f9d64873350d6ce3b014787a84f39",
+      "boundary_cases.json": "69d98a53bdbbf1de9871dcd9542fe64d4bebbb3b8733e5b5694f04e60d9efc46",
+      "boundary_grade.py": "5da76259bbc2303aba54a649f719ffe77b19ff9763b8d0f4aab5b46dd877b53e",
+      "boundary_route.py": "1ceedc46da89e76205f8f3b34c2656bfe40411fbf8d6e3bf772d67a57ab29f77",
+      "focus_run.py": "e78bc9ba5b07fe674940cba4de9a669c54509f5fddc01a066ff3266d36c0ead5",
+      "bundle_run.py": "3cb8d59a7301203eabdc5cf1ebda9ae5f5dd5cf8147bd430c97edaeb51c825c7"
+    },
+    "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+    "prompt": "compact-both",
+    "extra": {
+      "stock": "",
+      "multi": "When you already need several independent read-only checks, issue them as separate Bash calls in the same response. Wait for results before any dependent step. Do not add speculative checks.",
+      "shell": "When you already need several independent read-only checks, combine them in one Bash call with clearly separated output. Wait for results before any dependent step. Do not add speculative checks."
+    },
+    "timeout": 900
+  },
+  "csv": "dfb2b490d07bc979dc24bef4df0c8b4912d7de845b3e3eab8d0bf224a5f0e833",
+  "frozen": "61af860c498fbca3bd80f26ff83135d1cef217a638585247c8f8239748ea14ab",
+  "grader": "4752c689a98532ab20229d987859cb20bc533097dd60d39579a65d8f5d629390",
+  "base_grader": "0ecfda4c980c7be6c4d5d35d887a26c8ce636a7b6e70e0e71090683e49e6e9b4",
+  "turns": "f7d000e8694251325d7ff0063643b0e0ff36f222bf5dc2f901e3653fc2e72e00",
+  "trace": "895a925360f1cbdd19c1938a97ce4ed1af9c028664aab326bb31fcbaeb6db6e6"
+}

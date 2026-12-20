@@ -1,0 +1,70 @@
+{
+  "tasks": 249,
+  "commits": 244,
+  "draws": 10000,
+  "seed": 20261218,
+  "shared": [
+    [
+      "pytest-dev__pytest-7499",
+      "pytest-dev__pytest-7500"
+    ],
+    [
+      "sphinx-doc__sphinx-7350",
+      "sphinx-doc__sphinx-7351"
+    ],
+    [
+      "sympy__sympy-12214",
+      "sympy__sympy-13429"
+    ],
+    [
+      "sympy__sympy-16331",
+      "sympy__sympy-16334"
+    ],
+    [
+      "sympy__sympy-21286",
+      "sympy__sympy-21313"
+    ]
+  ],
+  "commit_bootstrap_ci95_pp": [
+    -2.28494623655914,
+    2.0082345511076563
+  ],
+  "commit_flip_p": 1.0,
+  "gains_by_round": {
+    "1": -1,
+    "2": -3,
+    "3": 3
+  },
+  "pairs": {
+    "gained": 30,
+    "lost": 31,
+    "tied": 686
+  },
+  "issues_missing_prices": [
+    "sphinx-doc__sphinx-10353",
+    "sphinx-doc__sphinx-7923"
+  ],
+  "fully_priced_issues_only": {
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -0.13495276653171517,
+      "ci95": [
+        -2.2941970310391357,
+        2.0242914979757054
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 1.0
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 6.789714463881924,
+      "ci95": [
+        0.3040667631182938,
+        13.90153335703197
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  }
+}

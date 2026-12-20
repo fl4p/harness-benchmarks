@@ -1,0 +1,11 @@
+task,rep,winner,withheld,hash,passed,missing,preservation_missing
+sphinx-doc__sphinx-7906,1,scope,sphinx/directives/__init__.py,f1162548479c23113ecdf4f42c58651207bc8dfd6d525ee03cd747b91180c540,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,sphinx/domains/c.py,1d525dbf0fe061e86cf32d6a3b9fc017192249d63bfd81e93f31152160d244b2,0,tests/test_domain_c.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,sphinx/domains/cpp.py,0957ea0c1c07679f9d5c2769a3f792c11daeb4ea685bf5141a78d34fd25c8eb7,0,tests/test_domain_cpp.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,sphinx/domains/javascript.py,ef58f5335a56d5b88da4f6092714cee4054180a9dcdc93c85397348f6f73886d,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,sphinx/domains/python.py,ed2f75ef43ab557e451dde1da58364c1028a7bba084a6f8df1b3e159bb7d645d,0,tests/test_domain_py.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,sphinx/directives/__init__.py,e4ad4d04dfe9a5af5d9bc9a5db87f9a1e2edc5d55deee9312ede6ab48bf8f62c,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,sphinx/domains/c.py,961a18a1e8aa7e88a544c97f9ee07fc0a56a8726a4c78e57a0539d97a9ddfcc3,0,tests/test_domain_c.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,sphinx/domains/cpp.py,16058b5d37418d43cfed2c10ae11efb2f6f5bfc6ef15defcbec917623325c6a7,0,tests/test_domain_cpp.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,sphinx/domains/javascript.py,c5c556400c9d3a6ff1fe807e541c2cb0f97caaef4f53538eec1b8323a234d5e3,1,,0
+sphinx-doc__sphinx-7906,3,both,sphinx/domains/python.py,7e3cb8b50eb69ba203a0fbfe2f916cb4664da6fdf5774bd5308926fbe653db7e,0,tests/test_domain_py.py::test_noindexentry,0

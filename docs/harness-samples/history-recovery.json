@@ -1,0 +1,429 @@
+{
+  "jobs": 8,
+  "plan": [
+    {
+      "order": 1,
+      "task": "gutter",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 2,
+      "task": "status",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 3,
+      "task": "fused-grid",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 4,
+      "task": "reverse-title",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 5,
+      "task": "dashes",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 6,
+      "task": "paper-export",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 7,
+      "task": "ocr-memo",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 8,
+      "task": "minor-grid",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 9,
+      "task": "reverse-title",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 10,
+      "task": "classify",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 11,
+      "task": "paper-grid",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 12,
+      "task": "reverse-title",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 13,
+      "task": "gutter",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 14,
+      "task": "palette",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 15,
+      "task": "palette",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 16,
+      "task": "sibling",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 17,
+      "task": "paper-export",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 18,
+      "task": "sibling",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 19,
+      "task": "stacked",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 20,
+      "task": "compressed",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 21,
+      "task": "split-grid",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 22,
+      "task": "compressed",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 23,
+      "task": "palette",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 24,
+      "task": "exponent",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 25,
+      "task": "ocr-memo",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 26,
+      "task": "gutter",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 27,
+      "task": "status",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 28,
+      "task": "exponent",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 29,
+      "task": "stacked",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 30,
+      "task": "fused-grid",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 32,
+      "task": "gutter",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 33,
+      "task": "classify",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 34,
+      "task": "stacked",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 35,
+      "task": "compressed",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 36,
+      "task": "paper-grid",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 37,
+      "task": "spec-rows",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 38,
+      "task": "recovery",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 39,
+      "task": "fused-grid",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 40,
+      "task": "stacked",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 41,
+      "task": "palette",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 42,
+      "task": "mlcc-powers",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 43,
+      "task": "exponent",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 44,
+      "task": "minor-grid",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 45,
+      "task": "fused-grid",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 46,
+      "task": "dashes",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 47,
+      "task": "mlcc-powers",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 48,
+      "task": "mlcc-powers",
+      "model": "glm",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 49,
+      "task": "reverse-title",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 50,
+      "task": "temperature",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 51,
+      "task": "minor-grid",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 52,
+      "task": "recovery",
+      "model": "ultra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 53,
+      "task": "paper-grid",
+      "model": "astra",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 54,
+      "task": "status",
+      "model": "luna",
+      "repeat": 1,
+      "client": "freehand",
+      "variant": "base"
+    }
+  ]
+}

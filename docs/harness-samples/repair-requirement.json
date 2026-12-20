@@ -1,0 +1,141 @@
+{
+  "plan": {
+    "seed": 181236,
+    "schedule": [
+      [
+        "django__django-12325",
+        "standard"
+      ],
+      [
+        "sympy__sympy-14531",
+        "evidence"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "standard"
+      ],
+      [
+        "django__django-13121",
+        "evidence"
+      ],
+      [
+        "sympy__sympy-17318",
+        "standard"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "evidence"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "standard"
+      ],
+      [
+        "django__django-13837",
+        "evidence"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "standard"
+      ],
+      [
+        "django__django-11999",
+        "evidence"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "standard"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "evidence"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "standard"
+      ],
+      [
+        "django__django-12325",
+        "evidence"
+      ],
+      [
+        "sympy__sympy-14531",
+        "standard"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "evidence"
+      ],
+      [
+        "django__django-13121",
+        "standard"
+      ],
+      [
+        "sympy__sympy-17318",
+        "evidence"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "standard"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "evidence"
+      ],
+      [
+        "django__django-13837",
+        "standard"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "evidence"
+      ],
+      [
+        "django__django-11999",
+        "standard"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "evidence"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "standard"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "evidence"
+      ]
+    ],
+    "reviewer": {
+      "role": "reviewer",
+      "harness": "pi-minimal",
+      "prompt": "native",
+      "provider": "fireworks",
+      "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "effort": "high",
+      "matched": [],
+      "web": "offline"
+    },
+    "previous": "ed269263809be6696eed57b1a056b22597c3d3c43f26f3d8ffa8122087c9ee3f",
+    "inputs": {
+      "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+      "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+      "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+      "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+      "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+      "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+      "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+      "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+      "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d"
+    },
+    "decisions": "0955b8bbd1fd989a6c123804b42dccd35e33d30499b253c434115eebe71ab994",
+    "runner": "f6efe7205b04f68e54b0aec7e5bafc40c6de3f5af6b2817ede401dafada7996d"
+  },
+  "csv": "76f7f9bb3927b0f290741e0f1038302dc1dd9266cb1fec16c944e4b9155c4857",
+  "frozen": "19a96713ed97045daacbbdf0b63286fb0b32096bfe26b52b1e73c51034f769be",
+  "baseline": "c9cc7e2ba294ccb7ace315a6ee61c8a2c2ed6ee41966450a22008d579879749d",
+  "report": "3367d11ee74cb1a10c475428edbdb04f64ace09ebc74ec50c993f3d479a57062",
+  "stats": "0d62d8b64442de878623d502f3e25dad2fe4aaae2788e7fc10b69d2ba7ef6aa5",
+  "paired": "c195b889e9047b8020edc0d294e69e87a5a1f47ac5083d2ae31b4c4b5f428079"
+}

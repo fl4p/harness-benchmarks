@@ -1,0 +1,17 @@
+{
+  "csv": "66e1b1a54c09672eb9d27418f025b45617aca7f93d129880ef2fab42b47b9c38",
+  "inputs": {
+    "repair-effort.csv": "60b1f99056f53ea23bc7cb607091a584de9998d902f4a048fee284764be256a4",
+    "repair-boundary.csv": "c9cc7e2ba294ccb7ace315a6ee61c8a2c2ed6ee41966450a22008d579879749d",
+    "triage-high.json": "99b59056f38f4baeb4a6ab6c8aba77728fc5448b050cc37c67c280e10c680f69",
+    "triage-dsdig.csv": "033341330c89a91636263bffb2220a5d6edbf8ed89c9b2d931d4d4971a99bc3d",
+    "triage-dsdig.json": "276ae67c68aa3e538398d2a03105ee43f384968f0be5dab861ab2a376da6d1a6",
+    "worker-replay.csv": "b09552b500993fe90915f8900e0983638f7508357895b87f9dd8262315112f3b",
+    "worker-recovery.csv": "d299982ef28279cf00176fe5c52cee84490f081f5ae91aa5d5d1778642141b6e",
+    "revision-fresh.csv": "2735b25691b24dda43daebfe120cb680b89baf768323327435d876be91b706d1",
+    "revision-followup.csv": "854115f848a823426731741604e98d12e758113abfdd55daa9400c576a2fec49",
+    "revision-manual.csv": "24dcea886d15b08dd1777ba7c6e6a1e2440f7e7396b5b2ab487b2d1ba5467612",
+    "triage_data.py": "6111ddb5a12fb9b127f6f1838ffbda7473a7137edef7885f4b593575f5ea02a1",
+    "triage_rules.py": "df9f57eafdc48f55940d375fded64e3b2da8dbf2fae8dcb8ba88dbceedce57d7"
+  }
+}

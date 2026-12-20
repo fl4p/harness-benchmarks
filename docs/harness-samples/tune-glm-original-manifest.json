@@ -1,0 +1,4112 @@
+{
+  "seed": 6104,
+  "jobs": 16,
+  "timeout": 180,
+  "plan": [
+    {
+      "order": 1,
+      "repeat": 1,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 2,
+      "repeat": 1,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 3,
+      "repeat": 1,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 4,
+      "repeat": 1,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 5,
+      "repeat": 1,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 6,
+      "repeat": 1,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 7,
+      "repeat": 1,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 8,
+      "repeat": 1,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 9,
+      "repeat": 1,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 10,
+      "repeat": 1,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 11,
+      "repeat": 1,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 12,
+      "repeat": 1,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 13,
+      "repeat": 1,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 14,
+      "repeat": 1,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 15,
+      "repeat": 1,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 16,
+      "repeat": 1,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 17,
+      "repeat": 1,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 18,
+      "repeat": 1,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 19,
+      "repeat": 1,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 20,
+      "repeat": 1,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 21,
+      "repeat": 1,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 22,
+      "repeat": 1,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 23,
+      "repeat": 1,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 24,
+      "repeat": 1,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 25,
+      "repeat": 1,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 26,
+      "repeat": 1,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 27,
+      "repeat": 1,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 28,
+      "repeat": 1,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 29,
+      "repeat": 1,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 30,
+      "repeat": 1,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 31,
+      "repeat": 1,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 32,
+      "repeat": 1,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 33,
+      "repeat": 1,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 34,
+      "repeat": 1,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 35,
+      "repeat": 1,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 36,
+      "repeat": 1,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 37,
+      "repeat": 1,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 38,
+      "repeat": 1,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 39,
+      "repeat": 1,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 40,
+      "repeat": 1,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 41,
+      "repeat": 1,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 42,
+      "repeat": 1,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 43,
+      "repeat": 1,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 44,
+      "repeat": 1,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 45,
+      "repeat": 1,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 46,
+      "repeat": 1,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 47,
+      "repeat": 1,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 48,
+      "repeat": 1,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 49,
+      "repeat": 1,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 50,
+      "repeat": 1,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 51,
+      "repeat": 1,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 52,
+      "repeat": 1,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 53,
+      "repeat": 1,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 54,
+      "repeat": 1,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 55,
+      "repeat": 1,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 56,
+      "repeat": 1,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 57,
+      "repeat": 1,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 58,
+      "repeat": 1,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 59,
+      "repeat": 1,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 60,
+      "repeat": 1,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 61,
+      "repeat": 1,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 62,
+      "repeat": 1,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 63,
+      "repeat": 1,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 64,
+      "repeat": 1,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 65,
+      "repeat": 1,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 66,
+      "repeat": 1,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 67,
+      "repeat": 1,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 68,
+      "repeat": 1,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 69,
+      "repeat": 1,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 70,
+      "repeat": 1,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 71,
+      "repeat": 1,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 72,
+      "repeat": 1,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 73,
+      "repeat": 1,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 74,
+      "repeat": 1,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 75,
+      "repeat": 1,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 76,
+      "repeat": 1,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 77,
+      "repeat": 1,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 78,
+      "repeat": 1,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 79,
+      "repeat": 1,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 80,
+      "repeat": 1,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 81,
+      "repeat": 1,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 82,
+      "repeat": 1,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 83,
+      "repeat": 1,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 84,
+      "repeat": 1,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 85,
+      "repeat": 1,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 86,
+      "repeat": 1,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 87,
+      "repeat": 1,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 88,
+      "repeat": 1,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 89,
+      "repeat": 1,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 90,
+      "repeat": 1,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 91,
+      "repeat": 1,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 92,
+      "repeat": 1,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 93,
+      "repeat": 1,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 94,
+      "repeat": 1,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 95,
+      "repeat": 1,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 96,
+      "repeat": 1,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 97,
+      "repeat": 1,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 98,
+      "repeat": 1,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 99,
+      "repeat": 1,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 100,
+      "repeat": 1,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 101,
+      "repeat": 1,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 102,
+      "repeat": 1,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 103,
+      "repeat": 1,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 104,
+      "repeat": 1,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 105,
+      "repeat": 1,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 106,
+      "repeat": 1,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 107,
+      "repeat": 1,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 108,
+      "repeat": 1,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 109,
+      "repeat": 1,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 110,
+      "repeat": 1,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 111,
+      "repeat": 1,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 112,
+      "repeat": 1,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 113,
+      "repeat": 1,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 114,
+      "repeat": 1,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 115,
+      "repeat": 1,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 116,
+      "repeat": 1,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 117,
+      "repeat": 1,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 118,
+      "repeat": 1,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 119,
+      "repeat": 1,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 120,
+      "repeat": 1,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 121,
+      "repeat": 1,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 122,
+      "repeat": 1,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 123,
+      "repeat": 1,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 124,
+      "repeat": 1,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 125,
+      "repeat": 1,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 126,
+      "repeat": 1,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 127,
+      "repeat": 1,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 128,
+      "repeat": 1,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 129,
+      "repeat": 1,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 130,
+      "repeat": 1,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 131,
+      "repeat": 1,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 132,
+      "repeat": 1,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 133,
+      "repeat": 1,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 134,
+      "repeat": 1,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 135,
+      "repeat": 1,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 136,
+      "repeat": 1,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 137,
+      "repeat": 1,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 138,
+      "repeat": 1,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 139,
+      "repeat": 1,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 140,
+      "repeat": 1,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 141,
+      "repeat": 1,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 142,
+      "repeat": 1,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 143,
+      "repeat": 1,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 144,
+      "repeat": 1,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 145,
+      "repeat": 1,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 146,
+      "repeat": 1,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 147,
+      "repeat": 1,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 148,
+      "repeat": 1,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 149,
+      "repeat": 1,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 150,
+      "repeat": 1,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 151,
+      "repeat": 2,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 152,
+      "repeat": 2,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 153,
+      "repeat": 2,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 154,
+      "repeat": 2,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 155,
+      "repeat": 2,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 156,
+      "repeat": 2,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 157,
+      "repeat": 2,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 158,
+      "repeat": 2,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 159,
+      "repeat": 2,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 160,
+      "repeat": 2,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 161,
+      "repeat": 2,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 162,
+      "repeat": 2,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 163,
+      "repeat": 2,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 164,
+      "repeat": 2,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 165,
+      "repeat": 2,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 166,
+      "repeat": 2,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 167,
+      "repeat": 2,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 168,
+      "repeat": 2,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 169,
+      "repeat": 2,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 170,
+      "repeat": 2,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 171,
+      "repeat": 2,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 172,
+      "repeat": 2,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 173,
+      "repeat": 2,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 174,
+      "repeat": 2,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 175,
+      "repeat": 2,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 176,
+      "repeat": 2,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 177,
+      "repeat": 2,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 178,
+      "repeat": 2,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 179,
+      "repeat": 2,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 180,
+      "repeat": 2,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 181,
+      "repeat": 2,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 182,
+      "repeat": 2,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 183,
+      "repeat": 2,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 184,
+      "repeat": 2,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 185,
+      "repeat": 2,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 186,
+      "repeat": 2,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 187,
+      "repeat": 2,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 188,
+      "repeat": 2,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 189,
+      "repeat": 2,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 190,
+      "repeat": 2,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 191,
+      "repeat": 2,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 192,
+      "repeat": 2,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 193,
+      "repeat": 2,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 194,
+      "repeat": 2,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 195,
+      "repeat": 2,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 196,
+      "repeat": 2,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 197,
+      "repeat": 2,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 198,
+      "repeat": 2,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 199,
+      "repeat": 2,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 200,
+      "repeat": 2,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 201,
+      "repeat": 2,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 202,
+      "repeat": 2,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 203,
+      "repeat": 2,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 204,
+      "repeat": 2,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 205,
+      "repeat": 2,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 206,
+      "repeat": 2,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 207,
+      "repeat": 2,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 208,
+      "repeat": 2,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 209,
+      "repeat": 2,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 210,
+      "repeat": 2,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 211,
+      "repeat": 2,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 212,
+      "repeat": 2,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 213,
+      "repeat": 2,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 214,
+      "repeat": 2,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 215,
+      "repeat": 2,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 216,
+      "repeat": 2,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 217,
+      "repeat": 2,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 218,
+      "repeat": 2,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 219,
+      "repeat": 2,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 220,
+      "repeat": 2,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 221,
+      "repeat": 2,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 222,
+      "repeat": 2,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 223,
+      "repeat": 2,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 224,
+      "repeat": 2,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 225,
+      "repeat": 2,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 226,
+      "repeat": 2,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 227,
+      "repeat": 2,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 228,
+      "repeat": 2,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 229,
+      "repeat": 2,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 230,
+      "repeat": 2,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 231,
+      "repeat": 2,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 232,
+      "repeat": 2,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 233,
+      "repeat": 2,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 234,
+      "repeat": 2,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 235,
+      "repeat": 2,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 236,
+      "repeat": 2,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 237,
+      "repeat": 2,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 238,
+      "repeat": 2,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 239,
+      "repeat": 2,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 240,
+      "repeat": 2,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 241,
+      "repeat": 2,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 242,
+      "repeat": 2,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 243,
+      "repeat": 2,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 244,
+      "repeat": 2,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 245,
+      "repeat": 2,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 246,
+      "repeat": 2,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 247,
+      "repeat": 2,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 248,
+      "repeat": 2,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 249,
+      "repeat": 2,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 250,
+      "repeat": 2,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 251,
+      "repeat": 2,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 252,
+      "repeat": 2,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 253,
+      "repeat": 2,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 254,
+      "repeat": 2,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 255,
+      "repeat": 2,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 256,
+      "repeat": 2,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 257,
+      "repeat": 2,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 258,
+      "repeat": 2,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 259,
+      "repeat": 2,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 260,
+      "repeat": 2,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 261,
+      "repeat": 2,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 262,
+      "repeat": 2,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 263,
+      "repeat": 2,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 264,
+      "repeat": 2,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 265,
+      "repeat": 2,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 266,
+      "repeat": 2,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 267,
+      "repeat": 2,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 268,
+      "repeat": 2,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 269,
+      "repeat": 2,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 270,
+      "repeat": 2,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 271,
+      "repeat": 2,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 272,
+      "repeat": 2,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 273,
+      "repeat": 2,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 274,
+      "repeat": 2,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 275,
+      "repeat": 2,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 276,
+      "repeat": 2,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 277,
+      "repeat": 2,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 278,
+      "repeat": 2,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 279,
+      "repeat": 2,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 280,
+      "repeat": 2,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 281,
+      "repeat": 2,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 282,
+      "repeat": 2,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 283,
+      "repeat": 2,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 284,
+      "repeat": 2,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 285,
+      "repeat": 2,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 286,
+      "repeat": 2,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 287,
+      "repeat": 2,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 288,
+      "repeat": 2,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 289,
+      "repeat": 2,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 290,
+      "repeat": 2,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 291,
+      "repeat": 2,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 292,
+      "repeat": 2,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 293,
+      "repeat": 2,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 294,
+      "repeat": 2,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 295,
+      "repeat": 2,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 296,
+      "repeat": 2,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 297,
+      "repeat": 2,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 298,
+      "repeat": 2,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 299,
+      "repeat": 2,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 300,
+      "repeat": 2,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 301,
+      "repeat": 3,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 302,
+      "repeat": 3,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 303,
+      "repeat": 3,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 304,
+      "repeat": 3,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 305,
+      "repeat": 3,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 306,
+      "repeat": 3,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 307,
+      "repeat": 3,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 308,
+      "repeat": 3,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 309,
+      "repeat": 3,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 310,
+      "repeat": 3,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 311,
+      "repeat": 3,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 312,
+      "repeat": 3,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 313,
+      "repeat": 3,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 314,
+      "repeat": 3,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 315,
+      "repeat": 3,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 316,
+      "repeat": 3,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 317,
+      "repeat": 3,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 318,
+      "repeat": 3,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 319,
+      "repeat": 3,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 320,
+      "repeat": 3,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 321,
+      "repeat": 3,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 322,
+      "repeat": 3,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 323,
+      "repeat": 3,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 324,
+      "repeat": 3,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 325,
+      "repeat": 3,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 326,
+      "repeat": 3,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 327,
+      "repeat": 3,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 328,
+      "repeat": 3,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 329,
+      "repeat": 3,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 330,
+      "repeat": 3,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 331,
+      "repeat": 3,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 332,
+      "repeat": 3,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 333,
+      "repeat": 3,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 334,
+      "repeat": 3,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 335,
+      "repeat": 3,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 336,
+      "repeat": 3,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 337,
+      "repeat": 3,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 338,
+      "repeat": 3,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 339,
+      "repeat": 3,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 340,
+      "repeat": 3,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 341,
+      "repeat": 3,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 342,
+      "repeat": 3,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 343,
+      "repeat": 3,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 344,
+      "repeat": 3,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 345,
+      "repeat": 3,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 346,
+      "repeat": 3,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 347,
+      "repeat": 3,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 348,
+      "repeat": 3,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 349,
+      "repeat": 3,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 350,
+      "repeat": 3,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 351,
+      "repeat": 3,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 352,
+      "repeat": 3,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 353,
+      "repeat": 3,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 354,
+      "repeat": 3,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 355,
+      "repeat": 3,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 356,
+      "repeat": 3,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 357,
+      "repeat": 3,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 358,
+      "repeat": 3,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 359,
+      "repeat": 3,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 360,
+      "repeat": 3,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 361,
+      "repeat": 3,
+      "task": "tariff-step",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 362,
+      "repeat": 3,
+      "task": "inject-store",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 363,
+      "repeat": 3,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 364,
+      "repeat": 3,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 365,
+      "repeat": 3,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 366,
+      "repeat": 3,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 367,
+      "repeat": 3,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 368,
+      "repeat": 3,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 369,
+      "repeat": 3,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 370,
+      "repeat": 3,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 371,
+      "repeat": 3,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 372,
+      "repeat": 3,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 373,
+      "repeat": 3,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 374,
+      "repeat": 3,
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 375,
+      "repeat": 3,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 376,
+      "repeat": 3,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 377,
+      "repeat": 3,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 378,
+      "repeat": 3,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 379,
+      "repeat": 3,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 380,
+      "repeat": 3,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 381,
+      "repeat": 3,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 382,
+      "repeat": 3,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 383,
+      "repeat": 3,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 384,
+      "repeat": 3,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 385,
+      "repeat": 3,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 386,
+      "repeat": 3,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 387,
+      "repeat": 3,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 388,
+      "repeat": 3,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 389,
+      "repeat": 3,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 390,
+      "repeat": 3,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 391,
+      "repeat": 3,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 392,
+      "repeat": 3,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 393,
+      "repeat": 3,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 394,
+      "repeat": 3,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 395,
+      "repeat": 3,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 396,
+      "repeat": 3,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 397,
+      "repeat": 3,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 398,
+      "repeat": 3,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 399,
+      "repeat": 3,
+      "task": "retry-errors",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 400,
+      "repeat": 3,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 401,
+      "repeat": 3,
+      "task": "csv-comments",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 402,
+      "repeat": 3,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 403,
+      "repeat": 3,
+      "task": "utf8-stream",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 404,
+      "repeat": 3,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 405,
+      "repeat": 3,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 406,
+      "repeat": 3,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 407,
+      "repeat": 3,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 408,
+      "repeat": 3,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 409,
+      "repeat": 3,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 410,
+      "repeat": 3,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 411,
+      "repeat": 3,
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 412,
+      "repeat": 3,
+      "task": "meter-rollover",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 413,
+      "repeat": 3,
+      "task": "cursor",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 414,
+      "repeat": 3,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 415,
+      "repeat": 3,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 416,
+      "repeat": 3,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 417,
+      "repeat": 3,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 418,
+      "repeat": 3,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 419,
+      "repeat": 3,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 420,
+      "repeat": 3,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 421,
+      "repeat": 3,
+      "task": "lazy-export",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 422,
+      "repeat": 3,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 423,
+      "repeat": 3,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 424,
+      "repeat": 3,
+      "task": "cache-ttl",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 425,
+      "repeat": 3,
+      "task": "settings-fallback",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 426,
+      "repeat": 3,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 427,
+      "repeat": 3,
+      "task": "weighted-round",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 428,
+      "repeat": 3,
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 429,
+      "repeat": 3,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 430,
+      "repeat": 3,
+      "task": "iso-week",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 431,
+      "repeat": 3,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 432,
+      "repeat": 3,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 433,
+      "repeat": 3,
+      "task": "version-rank",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 434,
+      "repeat": 3,
+      "task": "shared-labels",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 435,
+      "repeat": 3,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 436,
+      "repeat": 3,
+      "task": "interval-union",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 437,
+      "repeat": 3,
+      "task": "typed-points",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 438,
+      "repeat": 3,
+      "task": "shared-lines",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 439,
+      "repeat": 3,
+      "task": "ndjson-feed",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 440,
+      "repeat": 3,
+      "task": "ticket-order",
+      "group": "locate",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 441,
+      "repeat": 3,
+      "task": "domain-errors",
+      "group": "refactor",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "batch"
+    },
+    {
+      "order": 442,
+      "repeat": 3,
+      "task": "dotted-config",
+      "group": "fix",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 443,
+      "repeat": 3,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "quiet"
+    },
+    {
+      "order": 444,
+      "repeat": 3,
+      "task": "split-bill",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 445,
+      "repeat": 3,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 446,
+      "repeat": 3,
+      "task": "cycle-walk",
+      "group": "tests",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 447,
+      "repeat": 3,
+      "task": "nested-render",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "low"
+    },
+    {
+      "order": 448,
+      "repeat": 3,
+      "task": "matrix-axes",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    },
+    {
+      "order": 449,
+      "repeat": 3,
+      "task": "graph-layers",
+      "group": "feature",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "base"
+    },
+    {
+      "order": 450,
+      "repeat": 3,
+      "task": "late-capture",
+      "group": "diagnose",
+      "model": "glm",
+      "client": "freehand",
+      "variant": "brief"
+    }
+  ],
+  "hashes": {
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "run.py": "cd1d50ef1637f739c3b5cd210819c62a021b2dbfea28052b41a7294408dc8256",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "paired_tasks.py": "baea0839f1e448a684d68302d727fdea431c34c44b4984fc3fc006ccb3b77f78",
+    "paired_tests.py": "27a6e22255689174d638791bd262189ef11445b7fbb59c7f769c9ba9ea43c80d",
+    "paired_extra.py": "d1996230cc1e5b6aaeb1624d9d3ab0825f2df765ddd717f68bc75e627c946019",
+    "tune.py": "cbe487e3bad06eaab4549594c9d07e9830aa0ea114d6c0ccdb2aabada22587d3",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "astra-coding.md": "1f20b85a6d81c5039b710d76a7a2249acae37c162812abb41265ea9a16da1874"
+  },
+  "fixtures": "0b02372aa0a844462f9ec929f81bb485bc6571efffba44b3c5ab62c51d728dd5",
+  "versions": {
+    "pi": "1.10.0",
+    "freehand": "freehand 0.1.3",
+    "codex": "codex-cli 0.177.4",
+    "/opt/homebrew/bin/python3": "Python 3.15.0"
+  },
+  "sample": "original",
+  "settings": {
+    "base": {
+      "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.",
+      "status_line": true,
+      "effort": "high"
+    },
+    "quiet": {
+      "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.",
+      "status_line": false,
+      "effort": "high"
+    },
+    "batch": {
+      "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.\n\nFor a straightforward change, aim for two Bash calls. First inspect the relevant source and tests together, then edit and run tests in one call. Use additional calls whenever needed for correctness.",
+      "status_line": true,
+      "effort": "high"
+    },
+    "brief": {
+      "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.\n\nSkip progress updates. Unless asked for detail, finish with one short sentence naming the change and test outcome. State any unresolved issues.",
+      "status_line": true,
+      "effort": "high"
+    },
+    "low": {
+      "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.",
+      "status_line": true,
+      "effort": "low"
+    }
+  },
+  "installed": {
+    "runtime/agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+    "runtime/providers.py": "1e76c8e359d3fa04a79ae2b5aebe2a8a402df46b77c7f059462e7398a3d2b968",
+    "session.py": "d600d48c8fee7e9124eac8d248060305be1d149cead324b40085a3781e8b5f96",
+    "cli.py": "5e20ee26ad89e85e8ad5ca49759736359540ab19ada5fd02386e42aa620328f9"
+  },
+  "project": "fhbench-1cb58e9219f3"
+}

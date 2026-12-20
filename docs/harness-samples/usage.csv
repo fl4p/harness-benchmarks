@@ -1,0 +1,70 @@
+batch,task,client,model,grade,inputs,cached,cache_write,output
+fh-py.Eb5rJDlF,expiry,freehand,astra,pass,10652,4575,0,1114
+fh-py.Eb5rJDlF,expiry,freehand-rules,astra,pass,10466,4275,0,1105
+fh-py.Eb5rJDlF,expiry,freehand,ultra,pass,50940,38732,0,7621
+fh-py.Eb5rJDlF,expiry,freehand-rules,ultra,pass,21718,5242,0,6872
+fh-py.Eb5rJDlF,expiry,freehand,opus,pass,10681,6487,4184,2436
+fh-py.Eb5rJDlF,expiry,freehand-rules,opus,pass,8217,4316,3893,2293
+fh-py.Eb5rJDlF,repair,freehand,astra,pass,6651,1503,0,755
+fh-py.Eb5rJDlF,repair,freehand-rules,astra,pass,8383,3775,0,740
+fh-py.Eb5rJDlF,repair,freehand,ultra,pass,9012,3264,0,1792
+fh-py.Eb5rJDlF,repair,freehand-rules,ultra,pass,10866,5066,0,1260
+fh-py.Eb5rJDlF,repair,freehand,opus,pass,17362,12443,4907,1798
+fh-py.Eb5rJDlF,repair,freehand-rules,opus,pass,15842,11399,4431,1709
+astra-coding.o7AD3QaI,expiry,claude,astra,pass,72189,49307,,1308
+astra-coding.o7AD3QaI,expiry,codex,astra,pass,133855,122577,0,1459
+astra-coding.o7AD3QaI,expiry,pi,astra,pass,9687,7015,0,947
+astra-coding.o7AD3QaI,expiry,pi-full,astra,setup error,,,,
+astra-coding.o7AD3QaI,repair,claude,astra,pass,161566,126927,,1404
+astra-coding.o7AD3QaI,repair,codex,astra,pass,116377,104852,0,1258
+astra-coding.o7AD3QaI,repair,pi,astra,pass,9970,7268,0,752
+astra-coding.o7AD3QaI,repair,pi-full,astra,setup error,,,,
+worker-bench.8p_x1rci,expiry,freehand,astra,pass,8880,3144,0,1110
+worker-bench.8p_x1rci,expiry,pi-full,astra,setup error,,,,
+worker-bench.8p_x1rci,repair,freehand,astra,pass,6511,1488,0,718
+worker-bench.8p_x1rci,repair,pi-full,astra,setup error,,,,
+worker-bench.fbov0a_i,expiry,pi-full,astra,pass,95586,80965,0,1232
+worker-bench.fbov0a_i,repair,pi-full,astra,pass,85995,70732,0,1073
+worker-bench.sih15hij,expiry,claude,astra,pass,71632,48951,,1224
+worker-bench.sih15hij,expiry,codex,astra,pass,93809,83479,0,1125
+worker-bench.sih15hij,expiry,pi,astra,pass,10013,7206,0,1052
+worker-bench.sih15hij,repair,claude,astra,interrupted,,,,
+worker-bench.sih15hij,repair,codex,astra,pass,118213,106531,0,1200
+worker-bench.sih15hij,repair,pi,astra,pass,13767,10254,0,882
+worker-bench.2qxqvt54,repair,claude,astra,interrupted,,,,
+fh-code.0YhJe3EN,parser,freehand,ultra,pass,26599,13990,0,3515
+fh-code.0YhJe3EN,parser,freehand-rules,ultra,pass,53351,34682,0,5419
+fh-code.0YhJe3EN,parser,freehand,opus,pass,11702,7700,3992,2121
+fh-code.0YhJe3EN,parser,freehand-rules,opus,pass,15812,11132,4668,2120
+fh-code.0YhJe3EN,queue,freehand,ultra,pass,65622,48864,0,9099
+fh-code.0YhJe3EN,queue,freehand-rules,ultra,pass,207454,163830,0,17052
+fh-code.0YhJe3EN,queue,freehand,opus,pass,15526,9574,5942,4059
+fh-code.0YhJe3EN,queue,freehand-rules,opus,pass,15881,9942,5929,3864
+fh-run.direct,proxy,freehand,direct,ungraded,3469378,3329626,0,45164
+fh-run.direct2,proxy,freehand,direct,ungraded,8714258,8472314,0,45082
+fh-run.opus,proxy,freehand,opus,ungraded,451047,410532,40481,7355
+fh-run.opus2,proxy,freehand,opus,ungraded,349485,298264,51197,5879
+fh-run.ultra,proxy,freehand,ultra,ungraded,4748805,4595036,0,32442
+fh-run.ultra2,proxy,freehand,ultra,ungraded,12239230,11995510,0,54011
+fh-ab.astraC1,proxy,freehand,astra,ungraded,31669,22037,0,1583
+fh-ab.astraT1,proxy,freehand-rules,astra,ungraded,42461,31202,0,2498
+fh-ab.opusC1,proxy,freehand,opus,ungraded,452409,405607,46770,8257
+fh-ab.opusT1,proxy,freehand-rules,opus,ungraded,399353,346874,52453,6776
+fh-ab.fableC3,proxy,freehand,fable,ungraded,521288,470870,50386,8832
+fh-ab.fableT3,proxy,freehand-rules,fable,ungraded,479366,430519,48811,10386
+fh-ab.kimiC3,proxy,freehand,kimi,ungraded,2412837,2312136,0,18756
+fh-ab.kimiT3,proxy,freehand-rules,kimi,ungraded,494660,439031,0,7435
+fh-ab.directC3,proxy,freehand,direct,ungraded,10876939,10506286,0,55667
+fh-ab.directT3,proxy,freehand-rules,direct,ungraded,4059985,3830832,0,38140
+fh-ab.ultraC1,proxy,freehand,ultra,ungraded,5759772,5549490,0,37650
+fh-ab.ultraT1,proxy,freehand-rules,ultra,ungraded,1497350,1328196,0,25154
+fh-ab.ultraC2,proxy,freehand,ultra,ungraded,4767975,4571664,0,43288
+fh-ab.ultraT2,proxy,freehand-rules,ultra,ungraded,2867148,2720792,0,32453
+Pi configured 1,proxy,pi-full,astra,ungraded,165010,144450,,1665
+Pi configured 2,proxy,pi-full,astra,ungraded,249756,225039,,2568
+"Pi four tools, setup",proxy,pi,astra,ungraded,55046,44608,,741
+"Pi four tools, clean",proxy,pi,astra,ungraded,43510,33793,,638
+Claude Code 1,proxy,claude,astra,ungraded,145327,111736,,1098
+Claude Code 2,proxy,claude,astra,ungraded,301633,250457,,2028
+"Codex, default Bash lookup",proxy,codex,astra,ungraded,413467,392210,,2545
+"Codex, /bin first",proxy,codex,astra,ungraded,375478,357978,,2321

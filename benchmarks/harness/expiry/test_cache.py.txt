@@ -1,0 +1,18 @@
+from cache import LRUCache
+
+def test_read_refreshes_recency():
+    c = LRUCache(2)
+    c.put("a", 1)
+    c.put("b", 2)
+    assert c.get("a") == 1
+    c.put("c", 3)
+    assert c.get("b", 9) == 9
+    assert c.get("a") == 1
+
+def test_overwrite():
+    c = LRUCache(2)
+    c.put("a", 1)
+    c.put("b", 2)
+    c.put("a", 10)
+    c.put("c", 3)
+    assert c.get("a") == 10 and c.get("b") is None

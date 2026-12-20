@@ -1,0 +1,1047 @@
+{
+  "jobs": [
+    {
+      "patch": "recovery-1",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 1,
+      "id": "08d3cd55bc"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 2,
+      "id": "17362732d3"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 3,
+      "id": "8098ca4fb4"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 4,
+      "id": "af2d00f6a8"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 5,
+      "id": "fa46ae4f8f"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 6,
+      "id": "3d594ed076"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 7,
+      "id": "0fd2585941"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 8,
+      "id": "da60057a94"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 9,
+      "id": "6a302d401a"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 10,
+      "id": "bb3e772dfe"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 11,
+      "id": "03c9f576f5"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 12,
+      "id": "5780af7efa"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 13,
+      "id": "3d770d5c21"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 14,
+      "id": "45b4cdda26"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 15,
+      "id": "30c838e02a"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 16,
+      "id": "f353266b04"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 17,
+      "id": "446263acea"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 18,
+      "id": "4b229f74a5"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 19,
+      "id": "777174f3d8"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 20,
+      "id": "44a909e0d4"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 21,
+      "id": "70d28ec45b"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 22,
+      "id": "5fdf2e3051"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 23,
+      "id": "078b9d4a64"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 24,
+      "id": "737d8ec93e"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 25,
+      "id": "42280c183a"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 26,
+      "id": "eaeb114eb5"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 27,
+      "id": "2982fb7f2d"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 28,
+      "id": "a4599e6b9f"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 29,
+      "id": "264bf3f207"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 30,
+      "id": "f7b9f02778"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 31,
+      "id": "089043c774"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 32,
+      "id": "e1987d9179"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 33,
+      "id": "0b22482b23"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 34,
+      "id": "7db0abad06"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 35,
+      "id": "c590fe494e"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 36,
+      "id": "1b005bfa50"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 37,
+      "id": "c80b8d86c4"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 38,
+      "id": "9264b2bf3e"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 39,
+      "id": "496bae21e9"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 40,
+      "id": "8ededc0fb4"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 41,
+      "id": "32be07035a"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 42,
+      "id": "7c780f6512"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 43,
+      "id": "c6eabc131f"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 44,
+      "id": "00c04539a8"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 45,
+      "id": "594478898a"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 46,
+      "id": "e39e015dac"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 47,
+      "id": "5c69b621d1"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 48,
+      "id": "e7d01fff3c"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 49,
+      "id": "2310733017"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 50,
+      "id": "08a69aeff0"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 51,
+      "id": "602a9831ba"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 52,
+      "id": "6e25a3c340"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 53,
+      "id": "96abf4f82f"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 54,
+      "id": "5fb8e48a6e"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 55,
+      "id": "2d4b31f38b"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 56,
+      "id": "6aef6d53c3"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 57,
+      "id": "906dff5b01"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 58,
+      "id": "efa0046f8d"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 59,
+      "id": "17fe7bd049"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 60,
+      "id": "81c707d254"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 61,
+      "id": "8b05da9fdb"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 62,
+      "id": "5b4a301464"
+    },
+    {
+      "patch": "ownership-0",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 63,
+      "id": "be8b896b4e"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 64,
+      "id": "245ab355f0"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 65,
+      "id": "8e6921c883"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 66,
+      "id": "b5d6a30a85"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 67,
+      "id": "1cb0101b82"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 68,
+      "id": "dfb5d9f387"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 69,
+      "id": "923b6eeb1f"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 70,
+      "id": "9c763977ef"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 71,
+      "id": "12648421e1"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 72,
+      "id": "fa5bebca4a"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 73,
+      "id": "3215e3d0b8"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 74,
+      "id": "6d3fb6e4b4"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 75,
+      "id": "9f1333f9e0"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 76,
+      "id": "6cc30fecb8"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 77,
+      "id": "9ff0395105"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 78,
+      "id": "db1d4776b9"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 79,
+      "id": "40179d25f9"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 80,
+      "id": "f1cc1114d1"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 81,
+      "id": "e3377dddef"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 82,
+      "id": "33b32f8329"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 83,
+      "id": "b01bcfff50"
+    },
+    {
+      "patch": "origin-1",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 84,
+      "id": "6ea53c5b78"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 85,
+      "id": "04284731af"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 86,
+      "id": "8ae76e3905"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 87,
+      "id": "3cba03e227"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 88,
+      "id": "435e790f04"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 89,
+      "id": "ce4d9aafbd"
+    },
+    {
+      "patch": "uncertainty-0",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 90,
+      "id": "ed19facf8b"
+    },
+    {
+      "patch": "uncertainty-1",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 91,
+      "id": "557ecfd236"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 92,
+      "id": "d7ed089f30"
+    },
+    {
+      "patch": "registration-0",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 93,
+      "id": "87d508cf69"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 94,
+      "id": "f912c2f4b9"
+    },
+    {
+      "patch": "recovery-0",
+      "slot": "s3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 95,
+      "id": "cda9216926"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "g4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 96,
+      "id": "178380f75e"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 97,
+      "id": "16c4d38c2a"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 98,
+      "id": "0cab3eb4e5"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 99,
+      "id": "3c23398de9"
+    },
+    {
+      "patch": "registration-1",
+      "slot": "g3",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 100,
+      "id": "d70a2326b3"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 101,
+      "id": "bdadf7adb4"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "s4",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 102,
+      "id": "fcc90a4ce7"
+    },
+    {
+      "patch": "ownership-1",
+      "slot": "g2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 103,
+      "id": "ba1970d61d"
+    },
+    {
+      "patch": "integrals-0",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 104,
+      "id": "e2663b98e5"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "g1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 105,
+      "id": "b2f6acc130"
+    },
+    {
+      "patch": "integrals-1",
+      "slot": "s1",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 106,
+      "id": "fc7ffa794b"
+    },
+    {
+      "patch": "origin-0",
+      "slot": "astra",
+      "model": "astra",
+      "client": "freehand",
+      "order": 107,
+      "id": "9f4f61a94a"
+    },
+    {
+      "patch": "recovery-1",
+      "slot": "s2",
+      "model": "ultra",
+      "client": "freehand",
+      "order": 108,
+      "id": "20fab085d6"
+    }
+  ],
+  "fixtures": {
+    "registration-0": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9baf8a748a80b44d190653527733794e6498c05b",
+      "lines": 513,
+      "sha256": "a47ed5e9800e422ff716793ff017efb8f725a114be1ca198c8c6fa75c2720c8c",
+      "failures": {
+        "test_compressed_registration_is_refused": [
+          "AssertionError: RuntimeError not raised"
+        ]
+      }
+    },
+    "registration-1": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9c46a16c825a76e019f986fcaea255ece761a37c",
+      "lines": 774,
+      "sha256": "0cf959bb1e53774d274c059cadff90b0e670d30ed8b326191c5fda3faa241871",
+      "failures": {
+        "test_compressed_registration_is_refused": []
+      }
+    },
+    "recovery-0": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "lines": 484,
+      "sha256": "743fc1d276e9d72fd42e0e21a7a77d3964c69d1e1b096ee0bf68bedc3acbfcde",
+      "failures": {
+        "test_fill_in_does_not_refill_an_occupied_label_row": [
+          "AssertionError: Lists differ: [(10.0, 0.0), (9.5, 0.0), (0.0, 100.0), (0.5, 100.0)] != [(10.0, 0.0), (0.0, 100.0)]"
+        ],
+        "test_decimal_loss_repairs_out_of_range_reads": [
+          "AssertionError: (4.5, 0.0) not found in [(2.7, 40.0), (0.9, 80.0), (0.0, 100.0)]"
+        ],
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch": [
+          "AssertionError: Lists differ: [4, 1] != [2, 2, 1]"
+        ],
+        "test_sibling_recovery_does_not_bind_a_disjoint_column": [
+          "AssertionError: (92.0, 174.6, 308.0, 275.4) is not None"
+        ]
+      }
+    },
+    "recovery-1": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "lines": 511,
+      "sha256": "8008a42ca8bd99f0a913d86d2a6039fdb29c973d3021e1778c8a219d402d8169",
+      "failures": {
+        "test_fill_in_does_not_refill_an_occupied_label_row": [],
+        "test_decimal_loss_repairs_out_of_range_reads": [],
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch": [],
+        "test_sibling_recovery_does_not_bind_a_disjoint_column": []
+      }
+    },
+    "ownership-0": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "lines": 101,
+      "sha256": "93ee081ad4f6ffa78edaabe9fbad54f4d092e72412966bec60f1fa3b525e60a7",
+      "failures": {
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks": [
+          "AssertionError: Lists differ: [10.0, 0.0] != [10.0, 8.0, 6.0, 4.0, 2.0, 0.0]"
+        ],
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre": [
+          "AssertionError: 92.0 not greater than 300.0"
+        ]
+      }
+    },
+    "ownership-1": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "13d15695b3be0d025d10556a108cb935b0d97e61",
+      "lines": 123,
+      "sha256": "03f68c5009a9ebae244f54e1ef18097a7c46c6bc61c5bd7afb7ddeb99ad22bb6",
+      "failures": {
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks": [],
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre": []
+      }
+    },
+    "origin-0": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "807eee250b7159e4f8f81c2ea9c8e0052553d110",
+      "lines": 521,
+      "sha256": "a45486f7a6e46929879f8a270855013cf93eba7171a7bc0c168da33eb205f7d4",
+      "failures": {
+        "test_known_bad_missing_initial_charge_is_caught_absolutely": [
+          "AssertionError: 2.0 != 0.0"
+        ]
+      }
+    },
+    "origin-1": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "lines": 654,
+      "sha256": "5441b536089d7d15e08051d25c6fe1a56a72922c6405cb818b6c0031bb3be568",
+      "failures": {
+        "test_known_bad_missing_initial_charge_is_caught_absolutely": []
+      }
+    },
+    "uncertainty-0": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "lines": 433,
+      "sha256": "7a9bc34d4d547f37be5f5829337d0da0e0afb0bfe766f14b20c7717f92b9d0f6",
+      "failures": {
+        "test_horizontal_error_bound_covers_the_true_slope": [
+          "AssertionError: 85.2595155719343 not greater than or equal to 94.11764705882342"
+        ]
+      }
+    },
+    "uncertainty-1": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "lines": 577,
+      "sha256": "fabb83057a5e7c815a35e5b2cddf7aceb2daf6d0018efd03bc339cd08070a801",
+      "failures": {
+        "test_horizontal_error_bound_covers_the_true_slope": []
+      }
+    },
+    "integrals-0": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "lines": 394,
+      "sha256": "4925e9a0c3d5b447fef560300041d095f1cb9bfeb09fa87c21cabd4f6365f055",
+      "failures": {
+        "test_known_bad_curves_that_misstate_consumed_q_or_e": [
+          "AssertionError: 'pass' != 'rejected'"
+        ]
+      }
+    },
+    "integrals-1": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "f850e207b6ce62f86a3010aea8282a522479f973",
+      "lines": 522,
+      "sha256": "13be62ea38a419873c1912149465c73c5369618fc7296d8fe696b164e2e6f04e",
+      "failures": {
+        "test_known_bad_curves_that_misstate_consumed_q_or_e": []
+      }
+    }
+  },
+  "prompts": {
+    "astra": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+    "g1": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+    "g2": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+    "g3": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+    "g4": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+    "s1": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.\nLimit your review to this scope. Algorithmic correctness, numerical results and invariants.",
+    "s2": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.\nLimit your review to this scope. Follow callers and data flow across functions, including ownership and integration.",
+    "s3": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.\nLimit your review to this scope. Boundary conditions, ambiguous inputs and exceptional cases.",
+    "s4": "Perform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.\nLimit your review to this scope. Regression testing. Derive concrete missing test cases from the production contract and trace them statically. Report actual failures only, never test omissions alone."
+  },
+  "models": [
+    "gpt-6.3-astra",
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast"
+  ],
+  "timeout": 240,
+  "hashes": {
+    "ensemble_run.py": "fa61348c7f50f2de44ad94071600359592f7503635b915bebdb7393719768c25",
+    "run.py": "7ab0ed0c152fcd75ae2bf5454b1c46314e5e28ac44f3d80e4290e24d33fedb4f",
+    "patch_models.py": "df9092fb0eaeb03be0bd5c1111cbc740d5a5988a5737f63999184efde251c364",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "patch-grading.md": "369fcfcd2f14bc511c550effb1283ff57b3706c257984a23ec8c7ad16c724ca1",
+    "ensemble_score.py": "0d3bd74e2226839e161f79f3ae3cb7c79aa4fed732bdb0c0759a1a656e547c46",
+    "ensemble_summary.py": "11bf3849ee7d79b978cee0afb0570059fa8e43f943628641b68500e4a1296628",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "patch_models_score.py": "1a9696abd5b252480e34194ca64bbf2a9c6abad37ac6a657ab99d1f35ad57ede",
+    "patch_review.py": "6bb84bc5f1b035e0b3709d97f8b1c649bdb0f0a38a2e3fa375956a2b09584c0d",
+    "patch_cases.py": "3f6eb505dbe8d427e447da5722d7cafcf30d699b7168ddc02a74cd8672a60605"
+  },
+  "effort": {
+    "astra": "medium",
+    "ultra": "max"
+  },
+  "freehand": "0.1.3",
+  "concurrency": 10,
+  "pilots": [
+    1,
+    15
+  ],
+  "seed": 1218,
+  "csv_sha256": "c59c22803bf1679b135fde15e094d4d4288605cabb89806026b518da74170492"
+}

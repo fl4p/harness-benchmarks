@@ -1,0 +1,161 @@
+{
+  "fixtures": {
+    "registration-0": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9baf8a748a80b44d190653527733794e6498c05b",
+      "lines": 513,
+      "sha256": "a47ed5e9800e422ff716793ff017efb8f725a114be1ca198c8c6fa75c2720c8c",
+      "failures": {
+        "test_compressed_registration_is_refused": [
+          "AssertionError: RuntimeError not raised"
+        ]
+      }
+    },
+    "registration-1": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9c46a16c825a76e019f986fcaea255ece761a37c",
+      "lines": 774,
+      "sha256": "0cf959bb1e53774d274c059cadff90b0e670d30ed8b326191c5fda3faa241871",
+      "failures": {
+        "test_compressed_registration_is_refused": []
+      }
+    },
+    "recovery-0": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "lines": 484,
+      "sha256": "743fc1d276e9d72fd42e0e21a7a77d3964c69d1e1b096ee0bf68bedc3acbfcde",
+      "failures": {
+        "test_fill_in_does_not_refill_an_occupied_label_row": [
+          "AssertionError: Lists differ: [(10.0, 0.0), (9.5, 0.0), (0.0, 100.0), (0.5, 100.0)] != [(10.0, 0.0), (0.0, 100.0)]"
+        ],
+        "test_decimal_loss_repairs_out_of_range_reads": [
+          "AssertionError: (4.5, 0.0) not found in [(2.7, 40.0), (0.9, 80.0), (0.0, 100.0)]"
+        ],
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch": [
+          "AssertionError: Lists differ: [4, 1] != [2, 2, 1]"
+        ],
+        "test_sibling_recovery_does_not_bind_a_disjoint_column": [
+          "AssertionError: (92.0, 174.6, 308.0, 275.4) is not None"
+        ]
+      }
+    },
+    "recovery-1": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "lines": 511,
+      "sha256": "8008a42ca8bd99f0a913d86d2a6039fdb29c973d3021e1778c8a219d402d8169",
+      "failures": {
+        "test_fill_in_does_not_refill_an_occupied_label_row": [],
+        "test_decimal_loss_repairs_out_of_range_reads": [],
+        "test_stroke_merge_refuses_a_junction_with_a_single_segment_branch": [],
+        "test_sibling_recovery_does_not_bind_a_disjoint_column": []
+      }
+    },
+    "ownership-0": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "lines": 101,
+      "sha256": "93ee081ad4f6ffa78edaabe9fbad54f4d092e72412966bec60f1fa3b525e60a7",
+      "failures": {
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks": [
+          "AssertionError: Lists differ: [10.0, 0.0] != [10.0, 8.0, 6.0, 4.0, 2.0, 0.0]"
+        ],
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre": [
+          "AssertionError: 92.0 not greater than 300.0"
+        ]
+      }
+    },
+    "ownership-1": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "13d15695b3be0d025d10556a108cb935b0d97e61",
+      "lines": 123,
+      "sha256": "03f68c5009a9ebae244f54e1ef18097a7c46c6bc61c5bd7afb7ddeb99ad22bb6",
+      "failures": {
+        "test_fill_in_recovers_every_missing_row_between_two_read_ticks": [],
+        "test_sibling_recovery_binds_the_grid_over_the_caption_centre": []
+      }
+    },
+    "origin-0": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "807eee250b7159e4f8f81c2ea9c8e0052553d110",
+      "lines": 521,
+      "sha256": "a45486f7a6e46929879f8a270855013cf93eba7171a7bc0c168da33eb205f7d4",
+      "failures": {
+        "test_known_bad_missing_initial_charge_is_caught_absolutely": [
+          "AssertionError: 2.0 != 0.0"
+        ]
+      }
+    },
+    "origin-1": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "lines": 654,
+      "sha256": "5441b536089d7d15e08051d25c6fe1a56a72922c6405cb818b6c0031bb3be568",
+      "failures": {
+        "test_known_bad_missing_initial_charge_is_caught_absolutely": []
+      }
+    },
+    "uncertainty-0": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "lines": 433,
+      "sha256": "7a9bc34d4d547f37be5f5829337d0da0e0afb0bfe766f14b20c7717f92b9d0f6",
+      "failures": {
+        "test_horizontal_error_bound_covers_the_true_slope": [
+          "AssertionError: 85.2595155719343 not greater than or equal to 94.11764705882342"
+        ]
+      }
+    },
+    "uncertainty-1": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "lines": 577,
+      "sha256": "fabb83057a5e7c815a35e5b2cddf7aceb2daf6d0018efd03bc339cd08070a801",
+      "failures": {
+        "test_horizontal_error_bound_covers_the_true_slope": []
+      }
+    },
+    "integrals-0": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "lines": 394,
+      "sha256": "4925e9a0c3d5b447fef560300041d095f1cb9bfeb09fa87c21cabd4f6365f055",
+      "failures": {
+        "test_known_bad_curves_that_misstate_consumed_q_or_e": [
+          "AssertionError: 'pass' != 'rejected'"
+        ]
+      }
+    },
+    "integrals-1": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "f850e207b6ce62f86a3010aea8282a522479f973",
+      "lines": 522,
+      "sha256": "13be62ea38a419873c1912149465c73c5369618fc7296d8fe696b164e2e6f04e",
+      "failures": {
+        "test_known_bad_curves_that_misstate_consumed_q_or_e": []
+      }
+    }
+  },
+  "seed": 1219,
+  "concurrency": 6,
+  "timeout": 240,
+  "sha256": {
+    "patch_strategies.py": "621c3d51e91e3c44140ab0aca0de58edc86f95eea70c7ca208389dde3448ffb1",
+    "patch_cases.py": "3f6eb505dbe8d427e447da5722d7cafcf30d699b7168ddc02a74cd8672a60605",
+    "patch_models.py": "df9092fb0eaeb03be0bd5c1111cbc740d5a5988a5737f63999184efde251c364",
+    "patch_models_score.py": "1a9696abd5b252480e34194ca64bbf2a9c6abad37ac6a657ab99d1f35ad57ede",
+    "patch_review.py": "6bb84bc5f1b035e0b3709d97f8b1c649bdb0f0a38a2e3fa375956a2b09584c0d",
+    "patch_score.py": "afdd24e692bb9fc07615ceca28c67e03194818e608b9e136411d700acc3077e8",
+    "patch-grading.md": "369fcfcd2f14bc511c550effb1283ff57b3706c257984a23ec8c7ad16c724ca1",
+    "paired_export.py": "2c55b7df037f28383b911e44d5774a698d0cc65233ac21471a7fe9b07ff7f27f",
+    "run.py": "87ebfafcf3e93d5682e90fe33679d39825fce93a1c8451a10d45ab248e8f763b",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df"
+  },
+  "astra_sha256": "8db4587d5be8445a2b8c499026f4e5c6612ca5255a8d5acca839b335e54143da",
+  "runtime": "3.11.15 2.4.6 1.17.1 5.0.0 1.28.0",
+  "freehand": "freehand 0.1.3",
+  "scores_sha256": "8e3758f797fe0a5d6e3de03314703b16561d4db327b20b634a551a415f34c9ad",
+  "scorer_sha256": "6a6299d0de12be9a6b3390bd90328e7d6e67decd1ca789ad5457a908440f5e28"
+}

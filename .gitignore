@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Local link to the launcher checkout that the runners import. Not part of this repository.
+/skills

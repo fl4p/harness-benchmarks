@@ -1,0 +1,84 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "tasks": 36,
+  "reps": [
+    "1"
+  ],
+  "raw_totals": {
+    "required": {
+      "trials": 36,
+      "passes": 29,
+      "pass_rate": 0.8055555555555556,
+      "observed_usd": 0.5546847360000001,
+      "worker_s": 4203.268999999999,
+      "requests": 655.0,
+      "tools": 850.0,
+      "observed_usd_per_pass": 0.01912705986206897,
+      "worker_s_per_pass": 144.94031034482757
+    },
+    "short": {
+      "trials": 36,
+      "passes": 30,
+      "pass_rate": 0.8333333333333334,
+      "observed_usd": 0.61294104,
+      "worker_s": 4980.29,
+      "requests": 712.0,
+      "tools": 902.0,
+      "observed_usd_per_pass": 0.020431368000000002,
+      "worker_s_per_pass": 166.00966666666667
+    }
+  },
+  "comparisons": {
+    "short_vs_required": {
+      "role": "exploratory",
+      "left": "short",
+      "right": "required",
+      "observed_usd_per_pass": {
+        "pct_change": 6.819177371414087,
+        "pct_change_ci95": [
+          -13.581831602039586,
+          32.087236566291054
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": 14.536574588334329,
+        "pct_change_ci95": [
+          -7.172768945739325,
+          39.86647770551419
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": 8.702290076335872,
+        "pct_change_ci95": [
+          -5.724365503777264,
+          25.0
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": 6.117647058823539,
+        "pct_change_ci95": [
+          -9.11012445976903,
+          24.43164706223479
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 2.777777777777779,
+        "difference_pp_ci95": [
+          0.0,
+          8.333333333333337
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  }
+}

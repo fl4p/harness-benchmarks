@@ -1,0 +1,33 @@
+index,task,selected,direct_targets,note
+0,sphinx-doc__sphinx-7380,1,tests/test_domain_cpp.py::test_class_definitions,Class template parameter pack parses. Extra expression cases
+1,pydata__xarray-6394,1,xarray/tests/test_groupby.py::test_groupby_dataarray_map_dataset_func,Groupby maps DataArray to Dataset means
+2,sympy__sympy-20565,0,,Target expects unevaluated membership contrary to requested True
+3,sympy__sympy-20169,1,test_lens_makers_formula_thick_lens,Thick lens at d=1. Extra thin-lens representation
+4,sympy__sympy-23141,0,,No omitted-degree regression in named target
+5,sympy__sympy-15011,1,test_curly_matrix_symbol,Curly matrix name evaluates with and without dummification
+6,pytest-dev__pytest-9798,0,,NumPy absence not guaranteed
+7,pydata__xarray-6386,0,,Mirror of index 1
+8,sympy__sympy-14038,1,test_issue_14036,Infinite product must be nonzero
+9,sphinx-doc__sphinx-7395,1,tests/test_domain_py.py::test_pyfunction,Builtin pair index. Extra registration details
+10,pylint-dev__pylint-4703,1,tests/test_func.py::test_functionality[func_noerror_cycle],TYPE_CHECKING cycle fixture
+11,sphinx-doc__sphinx-7760,1,tests/test_ext_coverage.py::test_show_missing_items_quiet,Missing coverage warning. Extra formatting and config spelling
+12,pylint-dev__pylint-6059,0,,Test-only solution and unclear ordering
+13,sphinx-doc__sphinx-8020,0,,Parser unit case without reported build warning
+14,sphinx-doc__sphinx-9015,0,,Type rendering without the reported class link
+15,pytest-dev__pytest-5555,1,testing/test_stepwise.py::test_xfail_handling,Strict XPASS interrupts stepwise
+16,sphinx-doc__sphinx-9982,1,tests/test_util_logging.py::test_colored_logs,WARNING versus ERROR colors. Extra CRITICAL label
+17,pytest-dev__pytest-8250,1,testing/test_faulthandler.py::test_get_stderr_fileno_invalid_fd,Invalid Twisted-style descriptor falls back to 2
+18,astropy__astropy-12962,1,astropy/nddata/tests/test_ccddata.py::test_to_hdu_as_imagehdu,CCDData to ImageHDU. Extra writer layout
+19,sympy__sympy-21271,0,,Orientation instead of space-fixed simplification
+20,sphinx-doc__sphinx-9180,1,tests/test_ext_autodoc_automodule.py::test_automodule_special_members,Special member appears
+21,astropy__astropy-13734,1,astropy/io/ascii/tests/test_fixedwidth.py::test_fixed_width_header_rows,Fixed width units round trip. Extra metadata and two-line format
+22,sympy__sympy-17022,0,,Printer proxy for lambdify
+23,pytest-dev__pytest-5692,1,testing/test_junitxml.py::TestPython::test_hostname_in_xml|testing/test_junitxml.py::TestPython::test_timestamp_in_xml,XML hostname and timestamp range
+24,sphinx-doc__sphinx-9128,1,tests/test_domain_py.py::test_canonical_definition_overrides|tests/test_domain_py.py::test_canonical_definition_skip,Alias warning in both orders. Extra registry details
+25,astropy__astropy-14371,1,astropy/coordinates/tests/test_matrix_utilities.py::test_is_O3,O3 tolerance. Extra rotation API
+26,sympy__sympy-17720,0,,Factorization proxy for square root
+27,sympy__sympy-18351,0,,Overlapping NumPy printer target with 22
+28,sphinx-doc__sphinx-7923,0,,Source mapping proxy for generated translation catalog
+29,pytest-dev__pytest-10552,1,testing/test_collection.py::Test_genitems::test_classmethod_is_discovered,Class method collected. Other decorator cases unclear
+30,mwaskom__seaborn-3276,1,tests/test_matrix.py::TestHeatmap::test_explicit_none_norm,Explicit None and omitted norm give same face colors
+31,sympy__sympy-14627,1,test_binomial,Equal arguments simplify. Extra adjacent arguments

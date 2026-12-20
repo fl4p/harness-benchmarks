@@ -1,0 +1,36 @@
+{
+  "stock": {
+    "task": "django__django-15957",
+    "excluded": true,
+    "run_id": "b621024539ced0f23df4b6cd",
+    "error": null,
+    "attempted": 49,
+    "metered": 49,
+    "tools": 68,
+    "metered_input": 3142596,
+    "metered_cached": 2831858,
+    "metered_output": 51314,
+    "metered_usd": 0.085894674,
+    "estimated_usd": 0.085894674,
+    "client_seconds": 305.085,
+    "elapsed_seconds": 305.098,
+    "trace_sha256": "6ffe76a8b8ac5611b40bab9945f9ea6fbd3550fb26a3effe48699fa36080731b"
+  },
+  "short": {
+    "task": "django__django-15957",
+    "excluded": true,
+    "run_id": "9ade8b724f0b165375f767c1",
+    "error": "ConnectionResetError",
+    "attempted": 57,
+    "metered": 56,
+    "tools": 61,
+    "metered_input": 2193275,
+    "metered_cached": 1946070,
+    "metered_output": 39636,
+    "metered_usd": 0.06670056,
+    "estimated_usd": null,
+    "client_seconds": 292.292,
+    "elapsed_seconds": 1211.16,
+    "trace_sha256": "80c8bc4b03fe8932fb6b75822201bb51b103b41508c7ae21875aac5bfe54205a"
+  }
+}

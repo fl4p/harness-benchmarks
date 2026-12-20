@@ -1,0 +1,162 @@
+[
+  {
+    "panel": "effort",
+    "task": "pytest-dev__pytest-5631",
+    "arm": "stock",
+    "effort": "high",
+    "run_id": "e7f01cee050a089b1bdb382c",
+    "error": "Incomplete stream or missing model identity",
+    "attempted": 12,
+    "metered": 11,
+    "tools": 14,
+    "client_seconds": 40.116,
+    "metered_input": 51120,
+    "metered_cached": 42194,
+    "metered_output": 3810,
+    "metered_usd": 0.003751482,
+    "estimated_usd": null,
+    "trace_sha256": "068f2b11b82832d6a687beed685040741dbf0988fb4582520d268359412db630",
+    "patch_sha256": "acb4240056e8bb4fbb52b3cfdd020bfe9710b688a8fdef4ba7eed91023f8f31a",
+    "prompt_sha256": "426331c13d6acf60ec1628c493acf1844b78382bb0560cdc672055b31fd52ebb",
+    "worker_sha256": "46e1d565bef05eb1805c64a516e729a14cb948c15eeabe50628c20bf1aee229b",
+    "status": "done",
+    "missing": [
+      [
+        4,
+        "StreamInterrupted",
+        2.539
+      ]
+    ],
+    "patch_passed": true,
+    "test_edits": false,
+    "held_out_grade": "6d9f63cf724eed112d747bb8e58f5480fadab0382ed87fd1d8707b760746a0ec"
+  },
+  {
+    "panel": "effort3",
+    "task": "django__django-15930",
+    "arm": "stock",
+    "effort": "high",
+    "run_id": "cd3266dbad55507eb242f868",
+    "error": "ConnectionResetError",
+    "attempted": 21,
+    "metered": 20,
+    "tools": 30,
+    "client_seconds": 547.077,
+    "metered_input": 427938,
+    "metered_cached": 384436,
+    "metered_output": 10947,
+    "metered_usd": 0.014246808,
+    "estimated_usd": null,
+    "trace_sha256": "84452740a695bdb2b30f36f546e81be4e4a28c77616fc1fbc28bfe6e087a8a81",
+    "patch_sha256": "688fe8755dba85561449b9f73723b6438cb33f9857574e6eaf07cf26eccb7e2a",
+    "prompt_sha256": "4ea14281364e0c506e162cbfad865e5275b2379ee4f20a447c39c32c54478b81",
+    "worker_sha256": "5b60d3e732d48e0af77a9d00051066d3f5187ccbaa1ffc135ed1d05d10518513",
+    "status": "done",
+    "missing": [
+      [
+        17,
+        "TimeoutError",
+        300.028
+      ]
+    ],
+    "patch_passed": true,
+    "test_edits": false,
+    "held_out_grade": "620f4a112662e7d3971857d5ff739c8a18ee6e38a6478fbb996297d15a09239c"
+  },
+  {
+    "panel": "effort3",
+    "task": "pylint-dev__pylint-4970",
+    "arm": "stock",
+    "effort": "high",
+    "run_id": "a12daa9dfca8190a23513cf1",
+    "error": "Provider HTTP 504",
+    "attempted": 27,
+    "metered": 26,
+    "tools": 45,
+    "client_seconds": 669.442,
+    "metered_input": 850691,
+    "metered_cached": 789650,
+    "metered_output": 20368,
+    "metered_usd": 0.0237459,
+    "estimated_usd": null,
+    "trace_sha256": "92423b27b9f114d19f0c0a01830631c03974b4d1b91adde3ca93f267722131c3",
+    "patch_sha256": "41321055f14c9a4316824e898175c3693ee72b6b01089fc3f108059de532ac5c",
+    "prompt_sha256": "281c92b9db0a254640199ace91eb7e202041d950f85a6f711558c77c09059fb1",
+    "worker_sha256": "0f0dc872f182d122d002b002eea0cf7b868e8d26d5e301ba66128128ad6d81e7",
+    "status": "done",
+    "missing": [
+      [
+        20,
+        "TimeoutError",
+        300.048
+      ]
+    ],
+    "patch_passed": false,
+    "test_edits": false,
+    "held_out_grade": "909c9de0183aa33045da69cf50f5fc3cc8bad85bcbe4343dbab4778f050dc0e9"
+  },
+  {
+    "panel": "effort3",
+    "task": "sphinx-doc__sphinx-9320",
+    "arm": "stock",
+    "effort": "high",
+    "run_id": "4d05bac7a8b321cd78e0f721",
+    "error": "Provider HTTP 504",
+    "attempted": 10,
+    "metered": 9,
+    "tools": 8,
+    "client_seconds": 601.069,
+    "metered_input": 48280,
+    "metered_cached": 37844,
+    "metered_output": 1813,
+    "metered_usd": 0.002766732,
+    "estimated_usd": null,
+    "trace_sha256": "566be657240d4f6b2a92ef9e0b56a49b7953cfd22914329a624eb53bd98a6639",
+    "patch_sha256": "10e5db09f6ba4ed73f1b2076ed7e7b7f968c209f1406d29aea67843a55e4eec3",
+    "prompt_sha256": "b5550fc8b680ee19b1e35677592672f6ae999e4c7022f08fee89887c19745ff6",
+    "worker_sha256": "a8943d93a61fd59d570a6e517f13dfba4e58a65b0ce7da4e0b1dbc84edaf4574",
+    "status": "done",
+    "missing": [
+      [
+        1,
+        "TimeoutError",
+        300.027
+      ]
+    ],
+    "patch_passed": true,
+    "test_edits": false,
+    "held_out_grade": "9c894a70e78505addf7ce683f3df8e5134e2face06b71aff2edf8ff81dc62ed8"
+  },
+  {
+    "panel": "effort3",
+    "task": "sympy__sympy-12419",
+    "arm": "stock",
+    "effort": "low",
+    "run_id": "d18ad08c5bf8e9e2694ec1cb",
+    "error": "Incomplete stream or missing model identity",
+    "attempted": 40,
+    "metered": 39,
+    "tools": 38,
+    "client_seconds": 169.196,
+    "metered_input": 1134611,
+    "metered_cached": 1069598,
+    "metered_output": 26024,
+    "metered_usd": 0.028575144,
+    "estimated_usd": null,
+    "trace_sha256": "ddf2d6bcfabcf75ff55ca4fc505d541a4b430784af5921cb2ec07b4bff2f711f",
+    "patch_sha256": "5308efd65e6edb2b3a1971c3400b6179f1d4246c8858e3ae66e7d86c5fef1dd4",
+    "prompt_sha256": "5ff50687bd699f9efe0c779fedd91ddb12c0ca82d9c5820b919fde5a47c36dab",
+    "worker_sha256": "2f3eca34b3f514cf836f0226afd26f8f44c4e766835ef02ce46fa1d771a0e27e",
+    "status": "done",
+    "missing": [
+      [
+        16,
+        "StreamInterrupted",
+        3.439
+      ]
+    ],
+    "patch_passed": true,
+    "test_edits": false,
+    "held_out_grade": "7f8fce6d99370485ef49bc1a975d664fa852642e456114fc085bd3e13271bc32"
+  }
+]

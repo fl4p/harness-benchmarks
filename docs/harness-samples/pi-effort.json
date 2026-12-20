@@ -1,0 +1,152 @@
+{
+  "low_only": 2,
+  "high_only": 2,
+  "paired_p": 1.0,
+  "pass_diff_pp": 0.0,
+  "pass_interval": [
+    -6.666666666666667,
+    6.666666666666667
+  ],
+  "low": {
+    "passed": 33,
+    "unmetered": 0,
+    "attempt_usd_lower_bound": 0.9973473,
+    "interrupted_usd_lower_bound": 0.03605916,
+    "retried": 3
+  },
+  "high": {
+    "passed": 33,
+    "unmetered": 3,
+    "attempt_usd_lower_bound": 1.28316978,
+    "interrupted_usd_lower_bound": 0.060744624,
+    "retried": 2
+  },
+  "saving_pct": null,
+  "saving_interval": null,
+  "fully_metered": {
+    "pairs": 59,
+    "low_only": 2,
+    "high_only": 2,
+    "paired_p": 1.0,
+    "pass_diff_pp": 0.0,
+    "pass_interval": [
+      -6.779661016949152,
+      6.779661016949152
+    ],
+    "low": {
+      "passed": 33.0,
+      "unmetered": 0,
+      "estimated_usd": 0.9392916840000001,
+      "requests": 1125.0,
+      "tools": 1459.0,
+      "input": 37679151.0,
+      "cached": 35278378.0,
+      "output": 788901.0,
+      "reasoning": 581883.0,
+      "seconds": 4796.563999999999,
+      "per_pass": 0.028463384363636365
+    },
+    "high": {
+      "passed": 33.0,
+      "unmetered": 0,
+      "estimated_usd": 1.22085276,
+      "requests": 1335.0,
+      "tools": 1714.0,
+      "input": 50025433.0,
+      "cached": 46975970.0,
+      "output": 1037509.0,
+      "reasoning": 789109.0,
+      "seconds": 7130.7350000000015,
+      "per_pass": 0.03699553818181819
+    },
+    "saving_pct": 23.062656302632277,
+    "saving_interval": [
+      4.216966675460231,
+      37.98905282153249
+    ]
+  },
+  "no_retries": {
+    "pairs": 55,
+    "low_only": 2,
+    "high_only": 2,
+    "paired_p": 1.0,
+    "pass_diff_pp": 0.0,
+    "pass_interval": [
+      -7.2727272727272725,
+      7.2727272727272725
+    ],
+    "low": {
+      "passed": 30.0,
+      "unmetered": 0,
+      "estimated_usd": 0.869385246,
+      "requests": 1037.0,
+      "tools": 1338.0,
+      "input": 35339487.0,
+      "cached": 33127332.0,
+      "output": 730300.0,
+      "reasoning": 539637.0,
+      "seconds": 4466.6399999999985,
+      "per_pass": 0.0289795082
+    },
+    "high": {
+      "passed": 30.0,
+      "unmetered": 0,
+      "estimated_usd": 1.11938757,
+      "requests": 1223.0,
+      "tools": 1564.0,
+      "input": 46690450.0,
+      "cached": 43944390.0,
+      "output": 959409.0,
+      "reasoning": 731626.0,
+      "seconds": 6635.758000000001,
+      "per_pass": 0.037312919
+    },
+    "saving_pct": 22.333848498960908,
+    "saving_interval": [
+      1.6479296514474333,
+      38.65566729302704
+    ]
+  },
+  "completed_no_retries": {
+    "pairs": 54,
+    "low_only": 2,
+    "high_only": 2,
+    "paired_p": 1.0,
+    "pass_diff_pp": 0.0,
+    "pass_interval": [
+      -7.407407407407407,
+      7.407407407407407
+    ],
+    "low": {
+      "passed": 30.0,
+      "unmetered": 0,
+      "estimated_usd": 0.845438964,
+      "requests": 1014.0,
+      "tools": 1305.0,
+      "input": 34644873.0,
+      "cached": 32488638.0,
+      "output": 707563.0,
+      "reasoning": 521967.0,
+      "seconds": 4320.716999999999,
+      "per_pass": 0.028181298799999997
+    },
+    "high": {
+      "passed": 30.0,
+      "unmetered": 0,
+      "estimated_usd": 1.1135390520000001,
+      "requests": 1213.0,
+      "tools": 1548.0,
+      "input": 46586222.0,
+      "cached": 43858384.0,
+      "output": 954647.0,
+      "reasoning": 728191.0,
+      "seconds": 5735.705000000001,
+      "per_pass": 0.037117968400000007
+    },
+    "saving_pct": 24.07639745714102,
+    "saving_interval": [
+      3.752972620755975,
+      39.96801523569513
+    ]
+  }
+}

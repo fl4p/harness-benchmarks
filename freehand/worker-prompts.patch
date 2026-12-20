@@ -1,0 +1,78 @@
+--- a/session.py
++++ b/session.py
+@@ -1043,16 +1043,29 @@
+     return list(found.values())
+ 
+ 
+-def context_block(cwd: Path, max_chars: int = 40000, project: bool = True) -> str:
++def context_block(cwd: Path, max_chars: int = 40000, project: bool = True, *, model: str | None = None) -> str:
+     """Environment and instructions, sent once at the start of a session as part of the first message: the person's
+     own AGENTS.md, the project's, where the skills are, and which MCP servers there are. *project* is False in a
+     folder the person does not trust, whose AGENTS.md and skills are then left out.
+     Nothing is added for what is not there, so a session without these files starts as it always did."""
+     parts = [f"<environment>\n{environment(cwd)}\n</environment>"]
++    # Optional per-model guidance, kept separate from universal and project instructions.
++    profiles = auth.home() / "worker-prompts.json"
++    files = []
++    if profiles.is_file():
++        choices = json.loads(profiles.read_text(encoding="utf-8"))
++        if not isinstance(choices, dict) or not all(isinstance(v, str) for v in choices.values()):
++            raise ValueError(f"{profiles} must map model IDs to text")
++        selected = choices.get(model, choices.get("*", ""))
++        if selected.strip():
++            files.append((profiles, "user_instructions", selected))
+     mine = user_file()
+-    for f, tag in ([(mine, "user_instructions")] if mine else []) + [
+-            (f, "project_instructions") for f in (project_files(cwd) if project else [])]:
+-        text = f.read_text(encoding="utf-8", errors="replace")
++    if mine:
++        files.append((mine, "user_instructions", None))
++    if project:
++        files.extend((f, "project_instructions", None) for f in project_files(cwd))
++    for f, tag, content in files:
++        text = f.read_text(encoding="utf-8", errors="replace") if content is None else content
+         if len(text) > max_chars:
+             text = text[:max_chars] + f"\n…[truncated; full file: {f}]"
+         parts.append(f'<{tag} path="{f}">\n{text.strip()}\n</{tag}>')
+--- a/cli.py
++++ b/cli.py
+@@ -503,7 +503,7 @@
+         work.mkdir()
+         (work / "check_token.txt").write_text("ok\n", encoding="utf-8")
+         shutil.copyfile(PROMPT, sdir / "prompt.md")
+-        (sdir / "task.md").write_text(sess.context_block(work, project=False) + CHECK_TASK + "\n", encoding="utf-8")
++        (sdir / "task.md").write_text(sess.context_block(work, project=False, model=run_cfg.get("model")) + CHECK_TASK + "\n", encoding="utf-8")
+         (sdir / "config.json").write_text(json.dumps({**run_cfg, "workdir": str(work)}), encoding="utf-8")
+         agent = runtime.Agent(sdir)
+         agent.log_to_stderr = False
+@@ -604,7 +604,7 @@
+         # a slash command that is a message (yours, a trusted project's, a skill, /init, /review) is sent as the
+         # text it stands for, as the terminal sends it
+         task = usercommands.expand(cwd, task.strip(), project=trusted, taken=ui.COMMANDS) or task.strip()
+-        (d / "task.md").write_text(session.context_block(cwd, project=trusted)
++        (d / "task.md").write_text(session.context_block(cwd, project=trusted, model=agent.cfg.get("model"))
+                                    + task + "\n", encoding="utf-8")
+         rc, summary = ui.run_headless(d, console=console, json_out=json_out)
+     if summary:
+--- a/control.py
++++ b/control.py
+@@ -680,7 +680,7 @@
+             parts.append(image_part(data))
+         if self.fresh:
+             trusted = self.agent.cfg.get("project_instructions", True) is not False
+-            text = session.context_block(self.cwd, project=trusted) + text
++            text = session.context_block(self.cwd, project=trusted, model=self.agent.cfg.get("model")) + text
+             self.fresh = False
+         t0 = time.time()
+         try:
+--- a/ui.py
++++ b/ui.py
+@@ -1940,7 +1940,7 @@
+             export.store_image(self.dir, data)
+             parts.append(image_part(data))
+         if self.fresh:
+-            text = session.context_block(self.cwd, project=self.trusted()) + text
++            text = session.context_block(self.cwd, project=self.trusted(), model=self.agent.cfg.get("model")) + text
+             self.fresh = False
+         t0 = time.time()
+         try:

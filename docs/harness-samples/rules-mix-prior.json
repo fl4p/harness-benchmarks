@@ -1,0 +1,605 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "design": {
+    "arms": [
+      "plain",
+      "both"
+    ],
+    "reps": [
+      "1",
+      "2",
+      "3"
+    ],
+    "issues": 76,
+    "trials": 456,
+    "issues_per_repo": {
+      "astropy": 9,
+      "matplotlib": 2,
+      "mwaskom": 2,
+      "pallets": 1,
+      "pydata": 10,
+      "pylint-dev": 3,
+      "scikit-learn": 2,
+      "sphinx-doc": 10,
+      "sympy": 37
+    }
+  },
+  "repos": {
+    "astropy": {
+      "issues": 9,
+      "plain": {
+        "trials": 27,
+        "passes": 24,
+        "pass_rate": 0.8888888888888888,
+        "observed_usd": 0.304509366,
+        "total_usd": 0.304509366,
+        "spend_per_attempt": 0.011278124666666667,
+        "cost_per_pass": 0.01268789025,
+        "observed_usd_per_pass": 0.01268789025,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 27,
+        "passes": 23,
+        "pass_rate": 0.8518518518518519,
+        "observed_usd": 0.293305212,
+        "total_usd": 0.293305212,
+        "spend_per_attempt": 0.010863155999999999,
+        "cost_per_pass": 0.01275240052173913,
+        "observed_usd_per_pass": 0.01275240052173913,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 1.0050843970485266,
+        "total_cost_per_pass_ratio": 1.0050843970485266,
+        "ratio": 1.0050843970485266,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": -0.03703703703703698,
+        "pass_difference_pp": -3.703703703703698,
+        "difference_pp": -3.703703703703698
+      }
+    },
+    "matplotlib": {
+      "issues": 2,
+      "plain": {
+        "trials": 6,
+        "passes": 6,
+        "pass_rate": 1.0,
+        "observed_usd": 0.086930298,
+        "total_usd": 0.086930298,
+        "spend_per_attempt": 0.014488383,
+        "cost_per_pass": 0.014488383,
+        "observed_usd_per_pass": 0.014488383,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 6,
+        "passes": 6,
+        "pass_rate": 1.0,
+        "observed_usd": 0.050629968,
+        "total_usd": 0.050629968,
+        "spend_per_attempt": 0.008438328,
+        "cost_per_pass": 0.008438328,
+        "observed_usd_per_pass": 0.008438328,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 0.5824202742293602,
+        "total_cost_per_pass_ratio": 0.5824202742293602,
+        "ratio": 0.5824202742293602,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.0,
+        "pass_difference_pp": 0.0,
+        "difference_pp": 0.0
+      }
+    },
+    "mwaskom": {
+      "issues": 2,
+      "plain": {
+        "trials": 6,
+        "passes": 4,
+        "pass_rate": 0.6666666666666666,
+        "observed_usd": 0.189427146,
+        "total_usd": 0.189427146,
+        "spend_per_attempt": 0.031571191,
+        "cost_per_pass": 0.0473567865,
+        "observed_usd_per_pass": 0.0473567865,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 6,
+        "passes": 2,
+        "pass_rate": 0.3333333333333333,
+        "observed_usd": 0.138428178,
+        "total_usd": 0.138428178,
+        "spend_per_attempt": 0.023071363,
+        "cost_per_pass": 0.069214089,
+        "observed_usd_per_pass": 0.069214089,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 1.4615453056553998,
+        "total_cost_per_pass_ratio": 1.4615453056553998,
+        "ratio": 1.4615453056553998,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": -0.3333333333333333,
+        "pass_difference_pp": -33.33333333333333,
+        "difference_pp": -33.33333333333333
+      }
+    },
+    "pallets": {
+      "issues": 1,
+      "plain": {
+        "trials": 3,
+        "passes": 3,
+        "pass_rate": 1.0,
+        "observed_usd": 0.006324474,
+        "total_usd": 0.006324474,
+        "spend_per_attempt": 0.002108158,
+        "cost_per_pass": 0.002108158,
+        "observed_usd_per_pass": 0.002108158,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 3,
+        "passes": 3,
+        "pass_rate": 1.0,
+        "observed_usd": 0.0039693,
+        "total_usd": 0.0039693,
+        "spend_per_attempt": 0.0013231,
+        "cost_per_pass": 0.0013231,
+        "observed_usd_per_pass": 0.0013231,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 0.6276095055493942,
+        "total_cost_per_pass_ratio": 0.6276095055493942,
+        "ratio": 0.6276095055493942,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.0,
+        "pass_difference_pp": 0.0,
+        "difference_pp": 0.0
+      }
+    },
+    "pydata": {
+      "issues": 10,
+      "plain": {
+        "trials": 30,
+        "passes": 26,
+        "pass_rate": 0.8666666666666667,
+        "observed_usd": 0.26791506,
+        "total_usd": 0.26791506,
+        "spend_per_attempt": 0.008930502,
+        "cost_per_pass": 0.010304425384615384,
+        "observed_usd_per_pass": 0.010304425384615384,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "observed_usd": 0.360208974,
+        "total_usd": 0.360208974,
+        "spend_per_attempt": 0.0120069658,
+        "cost_per_pass": 0.013341073111111112,
+        "observed_usd_per_pass": 0.013341073111111112,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 1.2946935528330843,
+        "total_cost_per_pass_ratio": 1.2946935528330843,
+        "ratio": 1.2946935528330843,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.033333333333333326,
+        "pass_difference_pp": 3.3333333333333326,
+        "difference_pp": 3.3333333333333326
+      }
+    },
+    "pylint-dev": {
+      "issues": 3,
+      "plain": {
+        "trials": 9,
+        "passes": 6,
+        "pass_rate": 0.6666666666666666,
+        "observed_usd": 0.08544648,
+        "total_usd": 0.08544648,
+        "spend_per_attempt": 0.009494053333333334,
+        "cost_per_pass": 0.014241080000000001,
+        "observed_usd_per_pass": 0.014241080000000001,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 9,
+        "passes": 6,
+        "pass_rate": 0.6666666666666666,
+        "observed_usd": 0.07964295,
+        "total_usd": 0.07964295,
+        "spend_per_attempt": 0.008849216666666666,
+        "cost_per_pass": 0.013273825000000001,
+        "observed_usd_per_pass": 0.013273825000000001,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 0.9320799405663054,
+        "total_cost_per_pass_ratio": 0.9320799405663054,
+        "ratio": 0.9320799405663054,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.0,
+        "pass_difference_pp": 0.0,
+        "difference_pp": 0.0
+      }
+    },
+    "scikit-learn": {
+      "issues": 2,
+      "plain": {
+        "trials": 6,
+        "passes": 3,
+        "pass_rate": 0.5,
+        "observed_usd": 0.049598736,
+        "total_usd": 0.049598736,
+        "spend_per_attempt": 0.008266456,
+        "cost_per_pass": 0.016532912,
+        "observed_usd_per_pass": 0.016532912,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 6,
+        "passes": 3,
+        "pass_rate": 0.5,
+        "observed_usd": 0.036541104,
+        "total_usd": 0.036541104,
+        "spend_per_attempt": 0.006090183999999999,
+        "cost_per_pass": 0.012180367999999999,
+        "observed_usd_per_pass": 0.012180367999999999,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 0.7367345813006202,
+        "total_cost_per_pass_ratio": 0.7367345813006202,
+        "ratio": 0.7367345813006202,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.0,
+        "pass_difference_pp": 0.0,
+        "difference_pp": 0.0
+      }
+    },
+    "sphinx-doc": {
+      "issues": 10,
+      "plain": {
+        "trials": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "observed_usd": 0.360040758,
+        "total_usd": 0.360040758,
+        "spend_per_attempt": 0.012001358600000001,
+        "cost_per_pass": 0.013334842888888889,
+        "observed_usd_per_pass": 0.013334842888888889,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 30,
+        "passes": 28,
+        "pass_rate": 0.9333333333333333,
+        "observed_usd": 0.396435636,
+        "total_usd": 0.396435636,
+        "spend_per_attempt": 0.013214521199999999,
+        "cost_per_pass": 0.01415841557142857,
+        "observed_usd_per_pass": 0.01415841557142857,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 1.0617609588205883,
+        "total_cost_per_pass_ratio": 1.0617609588205883,
+        "ratio": 1.0617609588205883,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.033333333333333326,
+        "pass_difference_pp": 3.3333333333333326,
+        "difference_pp": 3.3333333333333326
+      }
+    },
+    "sympy": {
+      "issues": 37,
+      "plain": {
+        "trials": 111,
+        "passes": 97,
+        "pass_rate": 0.8738738738738738,
+        "observed_usd": 1.791584178,
+        "total_usd": 1.791584178,
+        "spend_per_attempt": 0.016140398,
+        "cost_per_pass": 0.01846993997938144,
+        "observed_usd_per_pass": 0.01846993997938144,
+        "cost_per_pass_reason": null
+      },
+      "both": {
+        "trials": 111,
+        "passes": 100,
+        "pass_rate": 0.9009009009009009,
+        "observed_usd": 1.729770192,
+        "total_usd": 1.729770192,
+        "spend_per_attempt": 0.015583515243243242,
+        "cost_per_pass": 0.01729770192,
+        "observed_usd_per_pass": 0.01729770192,
+        "cost_per_pass_reason": null
+      },
+      "both_vs_plain": {
+        "cost_per_pass_ratio": 0.9365326546437049,
+        "total_cost_per_pass_ratio": 0.9365326546437049,
+        "ratio": 0.9365326546437049,
+        "cost_per_pass_ratio_reason": null,
+        "pass_difference": 0.027027027027027084,
+        "pass_difference_pp": 2.7027027027027084,
+        "difference_pp": 2.7027027027027084
+      }
+    }
+  },
+  "overall": {
+    "issues": 76,
+    "plain": {
+      "trials": 228,
+      "passes": 196,
+      "pass_rate": 0.8596491228070176,
+      "observed_usd": 3.141776496,
+      "total_usd": 3.141776496,
+      "spend_per_attempt": 0.01377972147368421,
+      "cost_per_pass": 0.016029471918367347,
+      "observed_usd_per_pass": 0.016029471918367347,
+      "cost_per_pass_reason": null
+    },
+    "both": {
+      "trials": 228,
+      "passes": 198,
+      "pass_rate": 0.868421052631579,
+      "observed_usd": 3.088931514,
+      "total_usd": 3.088931514,
+      "spend_per_attempt": 0.013547945236842105,
+      "cost_per_pass": 0.015600664212121211,
+      "observed_usd_per_pass": 0.015600664212121211,
+      "cost_per_pass_reason": null
+    },
+    "both_vs_plain": {
+      "cost_per_pass_ratio": 0.9732487939446847,
+      "total_cost_per_pass_ratio": 0.9732487939446847,
+      "ratio": 0.9732487939446847,
+      "cost_per_pass_ratio_reason": null,
+      "pass_difference": 0.00877192982456143,
+      "pass_difference_pp": 0.8771929824561431,
+      "difference_pp": 0.8771929824561431,
+      "cost_per_pass_pct_change": -2.6751206055315335,
+      "cost_per_pass_ratio_ci95": [
+        0.8932752911530734,
+        1.0651419363333101
+      ],
+      "ratio_ci95": [
+        0.8932752911530734,
+        1.0651419363333101
+      ],
+      "cost_per_pass_pct_change_ci95": [
+        -10.672470884692665,
+        6.514193633331011
+      ],
+      "pass_difference_ci95": [
+        -0.013157894736842105,
+        0.03508771929824561
+      ],
+      "pass_difference_pp_ci95": [
+        -1.3157894736842104,
+        3.508771929824561
+      ],
+      "difference_pp_ci95": [
+        -1.3157894736842104,
+        3.508771929824561
+      ],
+      "bootstrap_draws": 10000,
+      "bootstrap_valid_draws": 10000,
+      "bootstrap_undefined_draws": 0,
+      "zero_pass_draws": {
+        "plain": 0,
+        "both": 0,
+        "either": 0
+      }
+    }
+  },
+  "comparison": {
+    "both_vs_plain": {
+      "cost_per_pass_ratio": 0.9732487939446847,
+      "total_cost_per_pass_ratio": 0.9732487939446847,
+      "ratio": 0.9732487939446847,
+      "cost_per_pass_ratio_reason": null,
+      "pass_difference": 0.00877192982456143,
+      "pass_difference_pp": 0.8771929824561431,
+      "difference_pp": 0.8771929824561431,
+      "cost_per_pass_pct_change": -2.6751206055315335,
+      "cost_per_pass_ratio_ci95": [
+        0.8932752911530734,
+        1.0651419363333101
+      ],
+      "ratio_ci95": [
+        0.8932752911530734,
+        1.0651419363333101
+      ],
+      "cost_per_pass_pct_change_ci95": [
+        -10.672470884692665,
+        6.514193633331011
+      ],
+      "pass_difference_ci95": [
+        -0.013157894736842105,
+        0.03508771929824561
+      ],
+      "pass_difference_pp_ci95": [
+        -1.3157894736842104,
+        3.508771929824561
+      ],
+      "difference_pp_ci95": [
+        -1.3157894736842104,
+        3.508771929824561
+      ],
+      "bootstrap_draws": 10000,
+      "bootstrap_valid_draws": 10000,
+      "bootstrap_undefined_draws": 0,
+      "zero_pass_draws": {
+        "plain": 0,
+        "both": 0,
+        "either": 0
+      }
+    }
+  },
+  "sensitivity": {
+    "name": "equal_repo_weight",
+    "method": "average per-arm per-attempt spend and pass rates equally over repos before division",
+    "repos": 9,
+    "plain": {
+      "mean_spend_per_attempt": 0.012697624955555556,
+      "spend_per_attempt": 0.012697624955555556,
+      "mean_pass_rate": 0.8180847514180847,
+      "pass_rate": 0.8180847514180847,
+      "passes": 196,
+      "cost_per_pass": 0.015521160776490744,
+      "cost_per_pass_reason": null
+    },
+    "both": {
+      "mean_spend_per_attempt": 0.011048927767767768,
+      "spend_per_attempt": 0.011048927767767768,
+      "mean_pass_rate": 0.7873428984540095,
+      "pass_rate": 0.7873428984540095,
+      "passes": 198,
+      "cost_per_pass": 0.014033184003390311,
+      "cost_per_pass_reason": null
+    },
+    "both_vs_plain": {
+      "cost_per_pass_ratio": 0.9041323780786931,
+      "total_cost_per_pass_ratio": 0.9041323780786931,
+      "ratio": 0.9041323780786931,
+      "cost_per_pass_ratio_reason": null,
+      "pass_difference": -0.030741852964075167,
+      "pass_difference_pp": -3.0741852964075167,
+      "difference_pp": -3.0741852964075167,
+      "cost_per_pass_pct_change": -9.586762192130694,
+      "cost_per_pass_ratio_ci95": [
+        0.7544469535093419,
+        1.055475977491
+      ],
+      "ratio_ci95": [
+        0.7544469535093419,
+        1.055475977491
+      ],
+      "cost_per_pass_pct_change_ci95": [
+        -24.55530464906581,
+        5.547597749100008
+      ],
+      "pass_difference_ci95": [
+        -0.043384217550884334,
+        -0.017628739850962027
+      ],
+      "pass_difference_pp_ci95": [
+        -4.338421755088433,
+        -1.7628739850962027
+      ],
+      "difference_pp_ci95": [
+        -4.338421755088433,
+        -1.7628739850962027
+      ],
+      "bootstrap_draws": 10000,
+      "bootstrap_valid_draws": 10000,
+      "bootstrap_undefined_draws": 0,
+      "zero_pass_draws": {
+        "plain": 0,
+        "both": 0,
+        "either": 0
+      }
+    }
+  },
+  "equal_repo_weight": {
+    "name": "equal_repo_weight",
+    "method": "average per-arm per-attempt spend and pass rates equally over repos before division",
+    "repos": 9,
+    "plain": {
+      "mean_spend_per_attempt": 0.012697624955555556,
+      "spend_per_attempt": 0.012697624955555556,
+      "mean_pass_rate": 0.8180847514180847,
+      "pass_rate": 0.8180847514180847,
+      "passes": 196,
+      "cost_per_pass": 0.015521160776490744,
+      "cost_per_pass_reason": null
+    },
+    "both": {
+      "mean_spend_per_attempt": 0.011048927767767768,
+      "spend_per_attempt": 0.011048927767767768,
+      "mean_pass_rate": 0.7873428984540095,
+      "pass_rate": 0.7873428984540095,
+      "passes": 198,
+      "cost_per_pass": 0.014033184003390311,
+      "cost_per_pass_reason": null
+    },
+    "both_vs_plain": {
+      "cost_per_pass_ratio": 0.9041323780786931,
+      "total_cost_per_pass_ratio": 0.9041323780786931,
+      "ratio": 0.9041323780786931,
+      "cost_per_pass_ratio_reason": null,
+      "pass_difference": -0.030741852964075167,
+      "pass_difference_pp": -3.0741852964075167,
+      "difference_pp": -3.0741852964075167,
+      "cost_per_pass_pct_change": -9.586762192130694,
+      "cost_per_pass_ratio_ci95": [
+        0.7544469535093419,
+        1.055475977491
+      ],
+      "ratio_ci95": [
+        0.7544469535093419,
+        1.055475977491
+      ],
+      "cost_per_pass_pct_change_ci95": [
+        -24.55530464906581,
+        5.547597749100008
+      ],
+      "pass_difference_ci95": [
+        -0.043384217550884334,
+        -0.017628739850962027
+      ],
+      "pass_difference_pp_ci95": [
+        -4.338421755088433,
+        -1.7628739850962027
+      ],
+      "difference_pp_ci95": [
+        -4.338421755088433,
+        -1.7628739850962027
+      ],
+      "bootstrap_draws": 10000,
+      "bootstrap_valid_draws": 10000,
+      "bootstrap_undefined_draws": 0,
+      "zero_pass_draws": {
+        "plain": 0,
+        "both": 0,
+        "either": 0
+      }
+    }
+  },
+  "bootstrap": {
+    "seed": 20261218,
+    "draws": 10000,
+    "resample": "whole issues within each repo, keeping both arms and all three rounds",
+    "zero_pass_draws": {
+      "plain": 0,
+      "both": 0,
+      "either": 0
+    },
+    "overall": {
+      "valid_cost_ratio_draws": 10000,
+      "undefined_cost_ratio_draws": 0,
+      "zero_pass_draws": {
+        "plain": 0,
+        "both": 0,
+        "either": 0
+      }
+    },
+    "sensitivity": {
+      "valid_cost_ratio_draws": 10000,
+      "undefined_cost_ratio_draws": 0,
+      "zero_pass_draws": {
+        "plain": 0,
+        "both": 0,
+        "either": 0
+      }
+    }
+  }
+}

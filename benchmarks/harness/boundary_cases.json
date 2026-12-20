@@ -1,0 +1,303 @@
+{
+  "data": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "tasks": [
+    {
+      "id": "pytest-dev__pytest-6202",
+      "base_commit": "3a668ea6ff24b0c8f00498c3144c63bac561d925",
+      "runtime": "pytest-dev__pytest-5787"
+    },
+    {
+      "id": "sphinx-doc__sphinx-10466",
+      "base_commit": "cab2d93076d0cca7c53fac885f927dde3e2a5fec",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sympy__sympy-24213",
+      "base_commit": "e8c22f6eac7314be8d92590bfff92ced79ee03e2",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sphinx-doc__sphinx-9602",
+      "base_commit": "6c38f68dae221e8cfc70c137974b8b88bd3baaab",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8035",
+      "base_commit": "5e6da19f0e44a0ae83944fb6ce18f18f781e1a6e",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sympy__sympy-14976",
+      "base_commit": "9cbea134220b0b951587e11b63e2c832c7246cbc",
+      "runtime": "sympy__sympy-13091"
+    },
+    {
+      "id": "sphinx-doc__sphinx-9673",
+      "base_commit": "5fb51fb1467dc5eea7505402c3c5d9b378d3b441",
+      "runtime": "sphinx-doc__sphinx-9461"
+    },
+    {
+      "id": "sympy__sympy-21612",
+      "base_commit": "b4777fdcef467b7132c055f8ac2c9a5059e6a145",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "django__django-15957",
+      "base_commit": "f387d024fc75569d2a4a338bfda76cc2f328f627",
+      "runtime": "django__django-16263"
+    },
+    {
+      "id": "sympy__sympy-20801",
+      "base_commit": "e11d3fed782146eebbffdc9ced0364b223b84b6c",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-24661",
+      "base_commit": "a36caf5c74fe654cedc488e8a8a05fad388f8406",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-23262",
+      "base_commit": "fdc707f73a65a429935c01532cd3970d3355eab6",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sympy__sympy-21379",
+      "base_commit": "624217179aaf8d094e6ff75b7493ad1ee47599b0",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8459",
+      "base_commit": "68aa4fb29e7dfe521749e1e14f750d7afabb3481",
+      "runtime": "sphinx-doc__sphinx-7590"
+    },
+    {
+      "id": "sympy__sympy-18211",
+      "base_commit": "b4f1aa3540fe68d078d76e78ba59d022dd6df39f",
+      "runtime": "sympy__sympy-16597"
+    },
+    {
+      "id": "sphinx-doc__sphinx-10449",
+      "base_commit": "36367765fe780f962bba861bf368a765380bbc68",
+      "runtime": "sphinx-doc__sphinx-9461"
+    }
+  ],
+  "screened": [
+    {
+      "id": "django__django-14011",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": true
+    },
+    {
+      "id": "pytest-dev__pytest-6197",
+      "runtime": "pytest-dev__pytest-5787",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-11445",
+      "runtime": "sphinx-doc__sphinx-9461",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "django__django-16560",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "pytest-dev__pytest-7236",
+      "runtime": "pytest-dev__pytest-5787",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-7985",
+      "runtime": "sphinx-doc__sphinx-7590",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sympy__sympy-22080",
+      "runtime": "sympy__sympy-16597",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "django__django-10554",
+      "runtime": "django__django-11885",
+      "base": false,
+      "gold": true
+    },
+    {
+      "id": "pytest-dev__pytest-6202",
+      "runtime": "pytest-dev__pytest-5787",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sphinx-doc__sphinx-10466",
+      "runtime": "sphinx-doc__sphinx-9461",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sympy__sympy-24213",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "django__django-15629",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "pytest-dev__pytest-10081",
+      "runtime": "pytest-dev__pytest-10356",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-9602",
+      "runtime": "sphinx-doc__sphinx-9461",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sympy__sympy-13974",
+      "runtime": "sympy__sympy-13091",
+      "base": true,
+      "gold": false
+    },
+    {
+      "id": "django__django-14631",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-8035",
+      "runtime": "sphinx-doc__sphinx-7590",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sympy__sympy-14976",
+      "runtime": "sympy__sympy-13091",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sphinx-doc__sphinx-9673",
+      "runtime": "sphinx-doc__sphinx-9461",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sympy__sympy-21612",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "django__django-15957",
+      "runtime": "django__django-16263",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sphinx-doc__sphinx-8265",
+      "runtime": "sphinx-doc__sphinx-7590",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sympy__sympy-20801",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "django__django-15268",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sympy__sympy-24661",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "django__django-15503",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": true
+    },
+    {
+      "id": "sympy__sympy-23262",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "django__django-16256",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sympy__sympy-21379",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "django__django-12406",
+      "runtime": "django__django-11885",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "django__django-14170",
+      "runtime": "django__django-16263",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-7462",
+      "runtime": "sphinx-doc__sphinx-7590",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-8621",
+      "runtime": "sphinx-doc__sphinx-9461",
+      "base": false,
+      "gold": false
+    },
+    {
+      "id": "sphinx-doc__sphinx-8459",
+      "runtime": "sphinx-doc__sphinx-7590",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sympy__sympy-18211",
+      "runtime": "sympy__sympy-16597",
+      "base": true,
+      "gold": true
+    },
+    {
+      "id": "sphinx-doc__sphinx-10449",
+      "runtime": "sphinx-doc__sphinx-9461",
+      "base": true,
+      "gold": true
+    }
+  ]
+}

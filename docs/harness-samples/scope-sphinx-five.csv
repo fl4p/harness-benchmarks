@@ -1,0 +1,5 @@
+task,rep,winner,variant,hash,passed,missing,preservation_missing
+sphinx-doc__sphinx-7906,1,scope,winner_without,f9c72290e8251ddaaac8c1f6c6abca94c5c7c7ef03e170e5d8691c43073bda90,0,tests/test_domain_c.py::test_noindexentry|tests/test_domain_cpp.py::test_noindexentry|tests/test_domain_js.py::test_noindexentry|tests/test_domain_py.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,loser_replace_five,ec5378285ab42208d6258d197116b89bb420057eb4eeb5f7d001bf10d391dc5d,1,,0
+sphinx-doc__sphinx-7906,3,both,winner_without,74bb0849ee8324080dd2390b4937ac8632048e6c5732d73caef1224451fbd9f4,0,tests/test_domain_c.py::test_noindexentry|tests/test_domain_cpp.py::test_noindexentry|tests/test_domain_js.py::test_noindexentry|tests/test_domain_py.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,loser_replace_five,d5879389b1329d3260db2e046e5ecdf19c8c0cce39ad04b50ec3dce3bb7f597e,1,,0

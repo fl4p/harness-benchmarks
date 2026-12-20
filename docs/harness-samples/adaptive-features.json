@@ -1,0 +1,99 @@
+{
+  "plan": {
+    "panel": "features",
+    "seed": 191227,
+    "inputs": {
+      "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+      "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+      "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+      "swebench_container_runtime.py": "74ad78ce286727f2cbe9a5213859cb7ddd519d69f2950f8aa1a346e27fa258ac",
+      "swebench_bench.py": "7a6bb1030018e1ea442577294cd1dfd782d03fe1083dfa2ae625eb4ebcd67a10",
+      "effort_catalog.json": "8bb00dc0001227112dc4d4cab3ba96ea61479ce224691d41dd5e2657e42bb48b",
+      "boundary_cases.json": "69d98a53bdbbf1de9871dcd9542fe64d4bebbb3b8733e5b5694f04e60d9efc46",
+      "adaptive_controls.py": "6776247202f36dad9a27a029a25e297421030f7c0699d472bacd647f481c9e8a",
+      "adaptive_run.py": "7396bef2eb925559f7d032dc9a2c4e9ece5e00c8aceca9505032aa491a380544",
+      "adaptive_worker.py": "271483743f32ad61a6a28647578f0a5d736110566998e5c9483cfbbf23c3d7d7",
+      "adaptive_memory.py": "1610133578554362b42a6cd2f7bf006ddd5e9ab2a884fb15c361a623d907bb4a",
+      "adaptive_features.py": "e1d56ea32529dd1b1b2b88d2cb426b6969edd995f2213170a4096551f2b5f2e8",
+      "repair_effort.py": "c2441c24082d6fc7fa8269e0a18621cf412f9d64873350d6ce3b014787a84f39",
+      "compact-both.md": "8ac6b86f7951a2584682d5e9f04642b28bb426cb79befda7e165ecf436bede5c",
+      "memory.json": "253cdd1f2c452f6fa5cceacadccc357c6f688ce55a6c1ef48131343410d08b2b",
+      "memory.py": "e4da9fed71f377219c25bc3f294343e657cc50fc11ef9ee35dd4002894776ced",
+      "routing.py": "ca29dd2c9cb38c8260c092d2a50da73653dedac03b4d24a2b5265095595fff00",
+      "runtime.py": "b0266600cfff0522de79c92c397dc754d9cca5bb4052d0d3e82e6716ec53982a",
+      "telemetry.py": "d91a4dfd5e2cd36a9bd20db4c53a33776916a317fdfed64bb4062fc4c0be0cb0",
+      "delegate.py": "36793c332e417b40c44ae9625bce376090802e259daf5e0d10cf70411e52b390",
+      "freehand_client.py": "ee23c50662556773bbff1a037d01d618c914f23dc7724f5c07d9c1bd7874decb"
+    },
+    "screened": {
+      "go-reader_header_maps": "c243c184c4f378924a0c0c0c6fa97ff4433e2d0afea4b796e822f51ed8374f57",
+      "ts-parent-path-platforms": "d1420856dd4ede5325c657be44f1db5c71e7218b6a32bbc9c11ae2459f2995db",
+      "ts-workspace-relative-path": "b8f051f74256a8f198d63f87f9a550427bde2ea60782cd9241b5aa1e9bfc6547",
+      "go-writer_force_quote": "573c68909124568e4283df68435016d6d1ef5ed360d94bd4d6501d4157ef5b0d",
+      "go-reader_writer_escape": "736cce0e4501e9e035596f687a63a994aac48988004fb3b041894acef35e668a",
+      "ts-resolve-explorer-entry-path": "74ed86b0e53d7a6454fddd77b49c205614ba84bcac7c52db866fd08d44148fcc"
+    },
+    "tasks": [
+      "go-reader_header_maps",
+      "ts-parent-path-platforms",
+      "ts-workspace-relative-path",
+      "go-writer_force_quote",
+      "go-reader_writer_escape",
+      "ts-resolve-explorer-entry-path"
+    ],
+    "schedule": [
+      [
+        "go-reader_header_maps",
+        "high"
+      ],
+      [
+        "ts-parent-path-platforms",
+        "low"
+      ],
+      [
+        "ts-workspace-relative-path",
+        "high"
+      ],
+      [
+        "go-writer_force_quote",
+        "low"
+      ],
+      [
+        "go-reader_header_maps",
+        "low"
+      ],
+      [
+        "ts-parent-path-platforms",
+        "high"
+      ],
+      [
+        "ts-workspace-relative-path",
+        "low"
+      ],
+      [
+        "go-writer_force_quote",
+        "high"
+      ],
+      [
+        "go-reader_writer_escape",
+        "high"
+      ],
+      [
+        "ts-resolve-explorer-entry-path",
+        "low"
+      ],
+      [
+        "go-reader_writer_escape",
+        "low"
+      ],
+      [
+        "ts-resolve-explorer-entry-path",
+        "high"
+      ]
+    ]
+  },
+  "table": "c6d27d03d2012773a989a1107eccec1ec4de55dd3ede2239050752f20caf466e",
+  "frozen": "7596c7107589dcc3746363e47efe3458f3b11b5de53177260f2f5ecdd443824b",
+  "export": "4309036a3d78cdb9903e8d9ee97b32d7c11e1458571f3b0175dc921dfcb35da9",
+  "trace": "895a925360f1cbdd19c1938a97ce4ed1af9c028664aab326bb31fcbaeb6db6e6"
+}

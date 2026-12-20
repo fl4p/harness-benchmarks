@@ -1,0 +1,26 @@
+{
+  "flagged": [
+    "astropy__astropy-12825",
+    "mwaskom__seaborn-3202",
+    "mwaskom__seaborn-3216",
+    "pydata__xarray-3364",
+    "pytest-dev__pytest-11148",
+    "pytest-dev__pytest-9279",
+    "pytest-dev__pytest-9646",
+    "sphinx-doc__sphinx-10097",
+    "sphinx-doc__sphinx-10819",
+    "sphinx-doc__sphinx-7350",
+    "sphinx-doc__sphinx-7557",
+    "sphinx-doc__sphinx-7906",
+    "sphinx-doc__sphinx-8202",
+    "sphinx-doc__sphinx-8951",
+    "sympy__sympy-23191"
+  ],
+  "tasks": 37,
+  "passed": 10,
+  "gains": 0,
+  "losses": 0,
+  "requests": 1414,
+  "usd": 1.277814972,
+  "cost_per_pass": 0.1277814972
+}

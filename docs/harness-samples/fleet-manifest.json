@@ -1,0 +1,4596 @@
+{
+  "plan": [
+    {
+      "order": 1,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 2,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 3,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 4,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 5,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 6,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 7,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 8,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 9,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 10,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 11,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 12,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 13,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 14,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 15,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 16,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 17,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 18,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 19,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 20,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 21,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 22,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 23,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 24,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 25,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 26,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 27,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 28,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 29,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 30,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 31,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 32,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 33,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 34,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 35,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 36,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 37,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 38,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 39,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 40,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 41,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 42,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 43,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 44,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 45,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 8
+    },
+    {
+      "order": 46,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 47,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 48,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 49,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 50,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 51,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 52,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 53,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 54,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 55,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 56,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 57,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 58,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 59,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 60,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 61,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 62,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 63,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 64,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 65,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 66,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 67,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 68,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 69,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 70,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 71,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 72,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 73,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 74,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 75,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 76,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 77,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 78,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 79,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 80,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 81,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 82,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 83,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 84,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 85,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 86,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 87,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 88,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 89,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 90,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 16
+    },
+    {
+      "order": 91,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 92,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 93,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 94,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 95,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 96,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 97,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 98,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 99,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 100,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 101,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 102,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 103,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 104,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 105,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 106,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 107,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 108,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 109,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 110,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 111,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 112,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 113,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 114,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 115,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 116,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 117,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 118,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 119,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 120,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 121,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 122,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 123,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 124,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 125,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 126,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 127,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 128,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 129,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 130,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 131,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 132,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 133,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 134,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 135,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 1
+    },
+    {
+      "order": 136,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 137,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 138,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 139,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 140,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 141,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 142,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 143,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 144,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 145,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 146,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 147,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 148,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 149,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 150,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 151,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 152,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 153,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 154,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 155,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 156,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 157,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 158,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 159,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 160,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 161,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 162,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 163,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 164,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 165,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 166,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 167,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 168,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 169,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 170,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 171,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 172,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 173,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 174,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 175,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 176,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 177,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 178,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 179,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 180,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 4
+    },
+    {
+      "order": 181,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 182,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 183,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 184,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 185,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 186,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 187,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 188,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 189,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 190,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 191,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 192,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 193,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 194,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 195,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 196,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 197,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 198,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 199,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 200,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 201,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 202,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 203,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 204,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 205,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 206,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 207,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 208,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 209,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 210,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 211,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 212,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 213,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 214,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 215,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 216,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 217,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 218,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 219,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 220,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 221,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 222,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 223,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 224,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 225,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 1,
+      "width": 32
+    },
+    {
+      "order": 226,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 227,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 228,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 229,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 230,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 231,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 232,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 233,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 234,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 235,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 236,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 237,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 238,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 239,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 240,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 241,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 242,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 243,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 244,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 245,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 246,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 247,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 248,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 249,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 250,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 251,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 252,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 253,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 254,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 255,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 256,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 257,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 258,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 259,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 260,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 261,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 262,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 263,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 264,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 265,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 266,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 267,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 268,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 269,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 270,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 32
+    },
+    {
+      "order": 271,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 272,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 273,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 274,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 275,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 276,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 277,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 278,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 279,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 280,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 281,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 282,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 283,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 284,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 285,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 286,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 287,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 288,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 289,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 290,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 291,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 292,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 293,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 294,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 295,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 296,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 297,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 298,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 299,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 300,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 301,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 302,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 303,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 304,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 305,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 306,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 307,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 308,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 309,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 310,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 311,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 312,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 313,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 314,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 315,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 4
+    },
+    {
+      "order": 316,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 317,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 318,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 319,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 320,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 321,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 322,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 323,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 324,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 325,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 326,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 327,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 328,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 329,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 330,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 331,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 332,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 333,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 334,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 335,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 336,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 337,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 338,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 339,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 340,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 341,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 342,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 343,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 344,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 345,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 346,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 347,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 348,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 349,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 350,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 351,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 352,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 353,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 354,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 355,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 356,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 357,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 358,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 359,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 360,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 1
+    },
+    {
+      "order": 361,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 362,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 363,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 364,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 365,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 366,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 367,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 368,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 369,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 370,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 371,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 372,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 373,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 374,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 375,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 376,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 377,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 378,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 379,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 380,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 381,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 382,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 383,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 384,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 385,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 386,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 387,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 388,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 389,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 390,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 391,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 392,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 393,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 394,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 395,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 396,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 397,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 398,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 399,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 400,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 401,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 402,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 403,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 404,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 405,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 16
+    },
+    {
+      "order": 406,
+      "model": "direct",
+      "client": "freehand",
+      "task": "settings-fallback",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 407,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-rollback",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 408,
+      "model": "direct",
+      "client": "freehand",
+      "task": "pointer-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 409,
+      "model": "direct",
+      "client": "freehand",
+      "task": "inject-store",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 410,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cache-ttl",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 411,
+      "model": "direct",
+      "client": "freehand",
+      "task": "event-unsubscribe",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 412,
+      "model": "direct",
+      "client": "freehand",
+      "task": "weighted-round",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 413,
+      "model": "direct",
+      "client": "freehand",
+      "task": "catalog-rename",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 414,
+      "model": "direct",
+      "client": "freehand",
+      "task": "bucket-zone",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 415,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cycle-walk",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 416,
+      "model": "direct",
+      "client": "freehand",
+      "task": "tariff-step",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 417,
+      "model": "direct",
+      "client": "freehand",
+      "task": "skipped-retry",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 418,
+      "model": "direct",
+      "client": "freehand",
+      "task": "dotted-config",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 419,
+      "model": "direct",
+      "client": "freehand",
+      "task": "nested-render",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 420,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ledger-replay",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 421,
+      "model": "direct",
+      "client": "freehand",
+      "task": "domain-errors",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 422,
+      "model": "direct",
+      "client": "freehand",
+      "task": "watermark",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 423,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ndjson-feed",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 424,
+      "model": "direct",
+      "client": "freehand",
+      "task": "cursor",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 425,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rebuild-plan",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 426,
+      "model": "direct",
+      "client": "freehand",
+      "task": "matrix-axes",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 427,
+      "model": "direct",
+      "client": "freehand",
+      "task": "rollup-zones",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 428,
+      "model": "direct",
+      "client": "freehand",
+      "task": "ticket-order",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 429,
+      "model": "direct",
+      "client": "freehand",
+      "task": "frame-decoder",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 430,
+      "model": "direct",
+      "client": "freehand",
+      "task": "schema-upgrade",
+      "group": "integration",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 431,
+      "model": "direct",
+      "client": "freehand",
+      "task": "meter-rollover",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 432,
+      "model": "direct",
+      "client": "freehand",
+      "task": "session-blocks",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 433,
+      "model": "direct",
+      "client": "freehand",
+      "task": "range-list",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 434,
+      "model": "direct",
+      "client": "freehand",
+      "task": "stock-bundle",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 435,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-labels",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 436,
+      "model": "direct",
+      "client": "freehand",
+      "task": "late-capture",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 437,
+      "model": "direct",
+      "client": "freehand",
+      "task": "shared-lines",
+      "group": "diagnose",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 438,
+      "model": "direct",
+      "client": "freehand",
+      "task": "version-rank",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 439,
+      "model": "direct",
+      "client": "freehand",
+      "task": "lazy-export",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 440,
+      "model": "direct",
+      "client": "freehand",
+      "task": "csv-comments",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 441,
+      "model": "direct",
+      "client": "freehand",
+      "task": "retry-errors",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 442,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf16-edit",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 443,
+      "model": "direct",
+      "client": "freehand",
+      "task": "iso-week",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 444,
+      "model": "direct",
+      "client": "freehand",
+      "task": "typed-points",
+      "group": "refactor",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 445,
+      "model": "direct",
+      "client": "freehand",
+      "task": "interval-union",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 446,
+      "model": "direct",
+      "client": "freehand",
+      "task": "utf8-stream",
+      "group": "locate",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 447,
+      "model": "direct",
+      "client": "freehand",
+      "task": "glob-router",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 448,
+      "model": "direct",
+      "client": "freehand",
+      "task": "graph-layers",
+      "group": "feature",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 449,
+      "model": "direct",
+      "client": "freehand",
+      "task": "split-bill",
+      "group": "tests",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    },
+    {
+      "order": 450,
+      "model": "direct",
+      "client": "freehand",
+      "task": "merge-tombstones",
+      "group": "fix",
+      "variant": "base",
+      "repeat": 2,
+      "width": 8
+    }
+  ],
+  "seed": 9106,
+  "models": {
+    "direct": "accounts/fireworks/models/deepseek-v4p1-flash-1214"
+  },
+  "profile": {
+    "text": "When source and test paths are known, read the relevant parts together. Skip the directory listing. If paths are unknown, start with one scoped file listing.",
+    "status_line": true,
+    "effort": "high"
+  },
+  "timeout": 180,
+  "runtime": {
+    "freehand": "freehand 0.1.3",
+    "installed": {
+      "runtime/agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+      "runtime/providers.py": "1e76c8e359d3fa04a79ae2b5aebe2a8a402df46b77c7f059462e7398a3d2b968",
+      "session.py": "d600d48c8fee7e9124eac8d248060305be1d149cead324b40085a3781e8b5f96",
+      "cli.py": "5e20ee26ad89e85e8ad5ca49759736359540ab19ada5fd02386e42aa620328f9"
+    },
+    "python": "3.11.15 (main, May 10 2026, 19:23:07) [Clang 22.1.3 ] 9.1.1 2.4.6 1.17.1 5.0.0 1.28.0 12.3.0"
+  },
+  "fixtures": "796ae472fa647ca5607bfc60d2647d4313889bb149232321de2f794f89b65752",
+  "hashes": {
+    "history_run.py": "9df8bda5846ef24f5c8c16e9c4ed3e34385142cd1f70d1a074f8dede17d2ad39",
+    "history_fixtures.py": "a7a68d2515ee46878d6a91464c3c395bd8940f567919f293bea065e4eb4b3069",
+    "history_cases.py": "3c3f75208339c63b226560cc6d4e3ab6b598231b97824e6670f088fafc650ef6",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "run.py": "87ebfafcf3e93d5682e90fe33679d39825fce93a1c8451a10d45ab248e8f763b",
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "tune.py": "444031999730b1115d3e41c371fc7fece3a30477adee0e1f8f0fd797f520674a",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "effort_run.py": "aaba28617d304444f7c5bf13e344e7630b08666cd9b363072c794e1a01d6dc02",
+    "fleet_run.py": "493300efdb3a6b50b1c73bdee9e3a9afdf17590ac3bffd9f29367dce6e67d432",
+    "paired_tasks.py": "baea0839f1e448a684d68302d727fdea431c34c44b4984fc3fc006ccb3b77f78",
+    "paired_tests.py": "27a6e22255689174d638791bd262189ef11445b7fbb59c7f769c9ba9ea43c80d",
+    "paired_extra.py": "d1996230cc1e5b6aaeb1624d9d3ab0825f2df765ddd717f68bc75e627c946019",
+    "tune_tasks.py": "50dd1196c874d9a1d272cbc898427c0125069cccc98b51b36ecddda6d3aebe87"
+  },
+  "project": "fhbench-96746e671454",
+  "windows": [
+    {
+      "width": 8,
+      "repeat": 1,
+      "elapsed": 67.35318641690537
+    },
+    {
+      "width": 16,
+      "repeat": 1,
+      "elapsed": 46.01164304208942
+    },
+    {
+      "width": 1,
+      "repeat": 1,
+      "elapsed": 533.1907002499793
+    },
+    {
+      "width": 4,
+      "repeat": 1,
+      "elapsed": 125.37344412505627
+    },
+    {
+      "width": 32,
+      "repeat": 1,
+      "elapsed": 33.22756837494671
+    },
+    {
+      "width": 32,
+      "repeat": 2,
+      "elapsed": 39.28386158286594
+    },
+    {
+      "width": 4,
+      "repeat": 2,
+      "elapsed": 134.5746536660008
+    },
+    {
+      "width": 1,
+      "repeat": 2,
+      "elapsed": 503.20371620799415
+    },
+    {
+      "width": 16,
+      "repeat": 2,
+      "elapsed": 51.95713687501848
+    },
+    {
+      "width": 8,
+      "repeat": 2,
+      "elapsed": 81.61777729098685
+    }
+  ]
+}

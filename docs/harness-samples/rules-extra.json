@@ -1,0 +1,97 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "tasks": 9,
+  "reps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "raw_totals": {
+    "plain": {
+      "trials": 27,
+      "passes": 23,
+      "pass_rate": 0.8518518518518519,
+      "observed_usd": 0.317608854,
+      "worker_s": 2203.954,
+      "requests": 442.0,
+      "tools": 530.0,
+      "observed_usd_per_pass": 0.013809080608695653,
+      "worker_s_per_pass": 95.82408695652175,
+      "labels": 530,
+      "multi": 107,
+      "tool_turns": 415,
+      "extra": 115,
+      "unmetered": 0
+    },
+    "both": {
+      "trials": 27,
+      "passes": 24,
+      "pass_rate": 0.8888888888888888,
+      "observed_usd": 0.391248678,
+      "worker_s": 2540.381,
+      "requests": 476.0,
+      "tools": 535.0,
+      "observed_usd_per_pass": 0.01630202825,
+      "worker_s_per_pass": 105.84920833333332,
+      "labels": 535,
+      "multi": 85,
+      "tool_turns": 449,
+      "extra": 86,
+      "unmetered": 0
+    }
+  },
+  "comparisons": {
+    "both_vs_plain": {
+      "role": "primary",
+      "left": "both",
+      "right": "plain",
+      "observed_usd_per_pass": {
+        "pct_change": 18.05295886052345,
+        "pct_change_ci95": [
+          -18.955627848103873,
+          65.78017298847112
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": 10.462005634721327,
+        "pct_change_ci95": [
+          -14.737412397662592,
+          43.739735446535406
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": 7.692307692307687,
+        "pct_change_ci95": [
+          -14.331699867968599,
+          35.802724211815125
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": 0.9433962264151052,
+        "pct_change_ci95": [
+          -25.295533073929956,
+          32.969432314410476
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 3.703703703703698,
+        "difference_pp_ci95": [
+          0.0,
+          11.111111111111116
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  },
+  "cost_swap_p": 0.4375
+}

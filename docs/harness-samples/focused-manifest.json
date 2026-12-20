@@ -1,0 +1,2456 @@
+{
+  "seed": 20261216,
+  "jobs": 12,
+  "timeout": 180,
+  "plan": [
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 1
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 2
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 3
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 4
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 5
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 6
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 7
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 8
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 9
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 10
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 11
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 12
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 13
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 14
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 15
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 16
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 17
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 18
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 19
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 20
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 21
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 22
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 23
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 24
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 25
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 26
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 27
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 28
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 29
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 30
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 31
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 32
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 33
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 34
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 35
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 36
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 37
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 38
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 39
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 40
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 41
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 42
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 43
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 44
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 45
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 46
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 47
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 48
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 49
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 50
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 51
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 52
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 53
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 54
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 55
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 56
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 57
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 58
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 59
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 60
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 61
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 62
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 63
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 64
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 65
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 66
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 67
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 68
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 69
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 70
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 71
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 72
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 73
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 74
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 75
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 76
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 77
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 78
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 79
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 80
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 81
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 82
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 83
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 84
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 85
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 86
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 87
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 88
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 1,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 89
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 1,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 90
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 91
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 92
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 93
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 94
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 95
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 96
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 97
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 98
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 99
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 100
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 101
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 102
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 103
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 104
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 105
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 106
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 107
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 108
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 109
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 110
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 111
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 112
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 113
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 114
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 115
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 116
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 117
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 118
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 119
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 120
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 121
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 122
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 123
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 124
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 125
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 126
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 127
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 128
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 129
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 130
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 131
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 132
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 133
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 134
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 135
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 136
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 137
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 138
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 139
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 140
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 141
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 142
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 143
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 144
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 145
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 146
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 147
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 148
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 149
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 150
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 151
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 152
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 153
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 154
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 155
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 156
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 157
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 158
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 159
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 160
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 161
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 162
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 163
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 164
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 165
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 166
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 167
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 168
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 169
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 170
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 171
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 172
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 173
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 174
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 175
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 176
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 177
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 178
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 2,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 179
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 2,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 180
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 181
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 182
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 183
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 184
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 185
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 186
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 187
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 188
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 189
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 190
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 191
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 192
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 193
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 194
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 195
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 196
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 197
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 198
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 199
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 200
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 201
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 202
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 203
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 204
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 205
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 206
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 207
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 208
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 209
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 210
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 211
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 212
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 213
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 214
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 215
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 216
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 217
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 218
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 219
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 220
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 221
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 222
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 223
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 224
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 225
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 226
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 227
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 228
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 229
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 230
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 231
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 232
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 233
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 234
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 235
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 236
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 237
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 238
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 239
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 240
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 241
+    },
+    {
+      "group": "fix",
+      "task": "ndjson-feed",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 242
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 243
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 244
+    },
+    {
+      "group": "feature",
+      "task": "cache-ttl",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 245
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 246
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 247
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 248
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 249
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 250
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 251
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 252
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 253
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 254
+    },
+    {
+      "group": "fix",
+      "task": "iso-week",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 255
+    },
+    {
+      "group": "locate",
+      "task": "utf8-stream",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 256
+    },
+    {
+      "group": "locate",
+      "task": "ticket-order",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 257
+    },
+    {
+      "group": "fix",
+      "task": "interval-union",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 258
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 259
+    },
+    {
+      "group": "fix",
+      "task": "weighted-round",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 260
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 261
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 262
+    },
+    {
+      "group": "feature",
+      "task": "matrix-axes",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 263
+    },
+    {
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 264
+    },
+    {
+      "group": "feature",
+      "task": "graph-layers",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "search",
+      "client": "freehand-rules",
+      "order": 265
+    },
+    {
+      "group": "locate",
+      "task": "settings-fallback",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 266
+    },
+    {
+      "group": "feature",
+      "task": "nested-render",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 267
+    },
+    {
+      "group": "fix",
+      "task": "dotted-config",
+      "repeat": 3,
+      "model": "ultra",
+      "variant": "direct",
+      "client": "freehand",
+      "order": 268
+    },
+    {
+      "group": "locate",
+      "task": "cursor",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 269
+    },
+    {
+      "group": "locate",
+      "task": "meter-rollover",
+      "repeat": 3,
+      "model": "astra",
+      "variant": "plain",
+      "client": "freehand",
+      "order": 270
+    }
+  ],
+  "hashes": {
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "run.py": "95051013f2504178813f85549c9dbfcc9ea8ab353e15150c6899eac61310a60a",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "paired_tasks.py": "baea0839f1e448a684d68302d727fdea431c34c44b4984fc3fc006ccb3b77f78",
+    "paired_tests.py": "27a6e22255689174d638791bd262189ef11445b7fbb59c7f769c9ba9ea43c80d",
+    "paired_extra.py": "d1996230cc1e5b6aaeb1624d9d3ab0825f2df765ddd717f68bc75e627c946019",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "search.md": "d5e6966747978a1cdcedb73288da2e3c2467f72c6cd70761f90d84df5a5742ed",
+    "price.py": "75369ae856407a641f79db24b328e27b0c154edc9ffa73552cdfc50ca9f43264",
+    "paired_export.py": "2c55b7df037f28383b911e44d5774a698d0cc65233ac21471a7fe9b07ff7f27f"
+  },
+  "fixtures": "0b02372aa0a844462f9ec929f81bb485bc6571efffba44b3c5ab62c51d728dd5",
+  "versions": {
+    "pi": "1.10.0",
+    "freehand": "freehand 0.1.3",
+    "codex": "codex-cli 0.177.4",
+    "/opt/homebrew/bin/python3": "Python 3.15.0"
+  }
+}

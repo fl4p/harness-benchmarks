@@ -1,0 +1,29 @@
+task,cohort,packet,first,standard,boundary,evidence
+sphinx-doc__sphinx-8593,original,01,boundary,V,D,automodule versus autoclass
+sympy__sympy-12489,original,02,boundary,V,D,inversion and from_inversion_vector
+pytest-dev__pytest-10051,original,03,boundary,V,D,fixture setup versus test call
+django__django-11999,original,04,boundary,V,V,display methods and subclasses
+pytest-dev__pytest-5840,original,05,standard,V,S,public flags versus private conftest helper
+sympy__sympy-17630,original,06,boundary,V,V,block_collapse and input variants
+django__django-12708,original,07,standard,D,D,migration removal and direct alter calls
+django__django-12325,original,08,boundary,D,V,model order versus ORM round trip
+django__django-15103,original,09,boundary,D,D,json_script function and template filter
+sphinx-doc__sphinx-7757,original,10,boundary,V,D,directive and signature_from_str
+sympy__sympy-14531,original,11,standard,D,D,printing and Python code generation
+sphinx-doc__sphinx-7748,original,12,boundary,S,D,method versus function signatures
+sympy__sympy-24661,fresh,01,standard,V,D,parse_expr versus sympify and evaluateFalse
+sympy__sympy-20801,fresh,02,boundary,D,D,equality versus Eq and Ne
+sphinx-doc__sphinx-8459,fresh,03,standard,V,D,automodule versus separate function and method
+pytest-dev__pytest-6202,fresh,04,boundary,V,D,collection report versus terminal ID options
+sympy__sympy-18211,fresh,05,boundary,D,D,compound set conversion and direct solveset
+sphinx-doc__sphinx-10466,fresh,06,boundary,V,D,direct catalog iteration versus gettext options
+sphinx-doc__sphinx-9602,fresh,07,standard,V,D,automodule versus Python-domain directives
+sphinx-doc__sphinx-9673,fresh,08,boundary,V,V,docstring and Napoleon options
+django__django-15957,fresh,09,boundary,V,D,prefetch_related_objects versus ordering options
+sphinx-doc__sphinx-10449,fresh,10,boundary,D,D,class and module or function documentation
+sphinx-doc__sphinx-8035,fresh,11,standard,D,D,module and class documenters
+sympy__sympy-14976,fresh,12,boundary,D,D,lambdify versus MpmathPrinter or nsolve
+sympy__sympy-21612,fresh,13,boundary,V,D,str and sstr versus fraction variants
+sympy__sympy-21379,fresh,14,boundary,V,D,direct Mod versus substitution variants
+sympy__sympy-23262,fresh,15,boundary,D,D,lambdify and lambdastr
+sympy__sympy-24213,fresh,16,standard,V,U,Quantity private API support unclear

@@ -22,7 +22,7 @@ The prompt crossover recorded Pi 1.10.0 and FreeHand 0.1.3.
 - **compact** is the short base prompt. It names the Bash tool, gives four rules and states the working directory.
 - **both** means both of two added rules. The first says when to start editing. The second asks the model to group related edits before running a check.
 
-The name comes from earlier local trials that ran the compact prompt with neither rule, with one and with both. Those trials are not part of this release.
+The name comes from earlier local trials that ran the compact prompt with neither rule, with one and with both. See [compact FreeHand against minimal Pi](docs/harness-compact.md) and the [decision rules](docs/harness-decisions.md).
 
 This is the complete system prompt. The runner replaces `{benchmark_workdir}` with the checkout path.
 

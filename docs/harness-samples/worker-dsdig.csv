@@ -1,0 +1,5 @@
+model,sample,variant,attempts,passed,invalid,public_passed,hidden_misses,all_three,cost_usd,wall_s,usd_per_pass,seconds_per_pass,median_s,tools,requests,inputs,cached,output,reasoning,model_s,tool_s,incomplete_usage
+astra,dsdig,base,12,12,0,12,0,4,0.6769184000,284.937,0.056409867,23.7447,22.04,24,36,79429,41836,8986,210,277.897,1.498,0
+ultra,dsdig,base,12,12,0,12,0,4,0.1085135700,74.486,0.009042798,6.2072,5.9385,39,51,199007,103826,48028,29113,66.164,2.517,0
+luna,dsdig,base,12,12,0,12,0,4,0.0101191900,242.049,0.000843266,20.1708,15.8495,37,49,118052,76289,10360,801,234.746,1.683,0
+glm,dsdig,base,12,12,0,12,0,4,0.0251874900,192.853,0.002098958,16.0711,13.4225,49,61,198821,144168,25329,9152,183.968,2.865,0

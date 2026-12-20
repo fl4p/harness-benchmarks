@@ -1,0 +1,1452 @@
+{
+  "cohorts": {
+    "original": {
+      "experiment": {
+        "cohort": "original",
+        "seed": 181212,
+        "rule": "Require a failing original and stable repeated results. Red/red routes one high-effort targeted revision. Unknown is never counted as a clear test and retains the initial patch. Grade the last submission. Compare one high-effort self-check on the same initial patch for the union of alarms. Never use hidden results or reference fixes to route.",
+        "route": {
+          "role": "worker",
+          "harness": "freehand",
+          "prompt": "compact-both",
+          "provider": "fireworks",
+          "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+          "effort": "low",
+          "matched": [],
+          "web": "offline"
+        },
+        "timeout": 900,
+        "schedule": [
+          [
+            "sympy__sympy-20438",
+            "standard"
+          ],
+          [
+            "sympy__sympy-19783",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-9658",
+            "standard"
+          ],
+          [
+            "django__django-14007",
+            "boundary"
+          ],
+          [
+            "django__django-13449",
+            "standard"
+          ],
+          [
+            "django__django-11400",
+            "boundary"
+          ],
+          [
+            "django__django-11999",
+            "standard"
+          ],
+          [
+            "pytest-dev__pytest-10051",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-17318",
+            "standard"
+          ],
+          [
+            "django__django-14053",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-17630",
+            "standard"
+          ],
+          [
+            "django__django-13837",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-20154",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-8551",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-7748",
+            "standard"
+          ],
+          [
+            "django__django-16032",
+            "boundary"
+          ],
+          [
+            "django__django-15103",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-9229",
+            "boundary"
+          ],
+          [
+            "django__django-12325",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-8593",
+            "boundary"
+          ],
+          [
+            "django__django-12262",
+            "standard"
+          ],
+          [
+            "sympy__sympy-21930",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-8548",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-8638",
+            "boundary"
+          ],
+          [
+            "pytest-dev__pytest-5840",
+            "standard"
+          ],
+          [
+            "django__django-12155",
+            "boundary"
+          ],
+          [
+            "django__django-13121",
+            "standard"
+          ],
+          [
+            "sympy__sympy-20590",
+            "boundary"
+          ],
+          [
+            "django__django-13128",
+            "standard"
+          ],
+          [
+            "sympy__sympy-14531",
+            "boundary"
+          ],
+          [
+            "pytest-dev__pytest-7205",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-7757",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-10673",
+            "standard"
+          ],
+          [
+            "django__django-12965",
+            "boundary"
+          ],
+          [
+            "django__django-12708",
+            "standard"
+          ],
+          [
+            "sympy__sympy-12489",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-20438",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-19783",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-9658",
+            "boundary"
+          ],
+          [
+            "django__django-14007",
+            "standard"
+          ],
+          [
+            "django__django-13449",
+            "boundary"
+          ],
+          [
+            "django__django-11400",
+            "standard"
+          ],
+          [
+            "django__django-11999",
+            "boundary"
+          ],
+          [
+            "pytest-dev__pytest-10051",
+            "standard"
+          ],
+          [
+            "sympy__sympy-17318",
+            "boundary"
+          ],
+          [
+            "django__django-14053",
+            "standard"
+          ],
+          [
+            "sympy__sympy-17630",
+            "boundary"
+          ],
+          [
+            "django__django-13837",
+            "standard"
+          ],
+          [
+            "sympy__sympy-20154",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-8551",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-7748",
+            "boundary"
+          ],
+          [
+            "django__django-16032",
+            "standard"
+          ],
+          [
+            "django__django-15103",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-9229",
+            "standard"
+          ],
+          [
+            "django__django-12325",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-8593",
+            "standard"
+          ],
+          [
+            "django__django-12262",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-21930",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-8548",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-8638",
+            "standard"
+          ],
+          [
+            "pytest-dev__pytest-5840",
+            "boundary"
+          ],
+          [
+            "django__django-12155",
+            "standard"
+          ],
+          [
+            "django__django-13121",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-20590",
+            "standard"
+          ],
+          [
+            "django__django-13128",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-14531",
+            "standard"
+          ],
+          [
+            "pytest-dev__pytest-7205",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-7757",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-10673",
+            "boundary"
+          ],
+          [
+            "django__django-12965",
+            "standard"
+          ],
+          [
+            "django__django-12708",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-12489",
+            "standard"
+          ]
+        ],
+        "hashes": {
+          "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+          "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+          "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+          "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+          "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+          "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+          "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+          "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+          "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+          "boundary_run.py": "02a26c77fe403f3d8cfaa8db428a494946610ee7c585e019265af36945d6e7b7",
+          "repair_effort.py": "c2441c24082d6fc7fa8269e0a18621cf412f9d64873350d6ce3b014787a84f39"
+        }
+      },
+      "frozen": "3ba1c031644eb3deaa7b64986b7b62507ea32a53d7f915e4da191ac5f8e29ba5",
+      "grades": {
+        "django__django-11400": "72b4df9e138f11a8af9a362d5d6771b17e2b903ae452dd336f8deb8bc8fe46ae",
+        "django__django-11999": "662fe0a7efe305b1bd298a5c2a8c6905facbf25edc45220a531f1d802348638f",
+        "django__django-12155": "5c2ab6f0b1143bbde330cdca1b9d51050fb3ef984d0a7bece3f63216551e50b0",
+        "django__django-12262": "fc2a5aceb094a90e9ec9abbbf9bf02695082e933e245c1b4cb73d38301a6d358",
+        "django__django-12325": "98c1f5ff201b31edfce4cbc6125127347a4004fb4c3326829890ff90a5bf4d79",
+        "django__django-12708": "9ad3bcb4ad482b392e9bcb0081193e86ed65416920986f03f8bffe652a776a2e",
+        "django__django-12965": "45b3d6444eb70d0cdf37c5c46e5d8e4da6589d6c9a13381d9adef97fbc266c9f",
+        "django__django-13121": "e153b46edcc28489963647fbeabad994c817dc0d193fa5bca2e2aa982ed2efae",
+        "django__django-13128": "c65ccce0bc77ff5895750a5cf8923b7b1173ad2eaac6b582783e079914266dab",
+        "django__django-13449": "6382a0f6e1318b4f46552666bd50b1eff2153991db0b295bd16d2a44b5d5167a",
+        "django__django-13837": "337c411e4c38b2be9ac35460a58e0122c0260b58fd40b5cdb2178c7e38dec4cb",
+        "django__django-14007": "d7a108afbe4ef6d52e69b3585f2f5e850f78158dfc1ddc0575d5269e33bf68c3",
+        "django__django-14053": "ee758ef93b36c591b6b60b50da9636f37dcabd78d10ca063b03d009174bf7568",
+        "django__django-15103": "2d2b85cb69f22233527fc3c663ff8403fd764fbc5ab4e9474e22ced1a1a3a487",
+        "django__django-16032": "1cbdce6fcc2bf3959385d3759b1d4549867b5b71f7a4803070f6c0b7764a42d6",
+        "pytest-dev__pytest-10051": "962d5561a13efbbb9bb4b791da90dc01ee07952a77d058208388804b72b87f28",
+        "pytest-dev__pytest-5840": "2d14eff3e38a855f3ab8eb220267c3c10e730ccdd208d8603b20fbfc94f0a324",
+        "pytest-dev__pytest-7205": "62e0caed61b3a46cf2f032e4688ff8b490699a00e3ba358ac21959920f9e1aea",
+        "sphinx-doc__sphinx-10673": "584edbb713548dd2e53736acceb4b6088342bec237bc3f61fb3a5f9a700c0350",
+        "sphinx-doc__sphinx-7748": "8bf17c2c106e214cf5c7de0e17ac7ea3fc29eed3251d7097307d118790dc8f56",
+        "sphinx-doc__sphinx-7757": "733571a5a85bbceaff7cc177680f66d106004942ddf66ca61a48083cbc0704b3",
+        "sphinx-doc__sphinx-8548": "2257ce251f634060f0ffa33db779bfd7bf7b07ab9fbc0512222b4137dc313efc",
+        "sphinx-doc__sphinx-8551": "a6d2d14571e96d825b91cbee8c0c899aff98b6ee756a055ec30da80159c4bfdc",
+        "sphinx-doc__sphinx-8593": "15814bd7320f9842c54f18a645cb5da4d241c10854bbb291b2ada6b47e5a5ae4",
+        "sphinx-doc__sphinx-8638": "44b2b1db3b19a3e0f5d1e0c76d7038041db0c304e1cb3a82f8eb653e9b0b475c",
+        "sphinx-doc__sphinx-9229": "c025a2d03f6fc48211dc43c3b9d1b3f23d779f658af2e1850817aaac2f3d57a0",
+        "sphinx-doc__sphinx-9658": "b3f2da745c5d1e7795e8a4c0204fbc58f330e94b218c4a79471d2b2a6b489664",
+        "sympy__sympy-12489": "d7b1c9370d1e93a8075a6532f284aa317dbfa99565be1e0b704d4fc01264c0c2",
+        "sympy__sympy-14531": "9e01989578c1a5b11f6f378612d41faeaba7714c9a56abbd3b2c7ce4aa4626ed",
+        "sympy__sympy-17318": "f2a95065c857ac8cbcf319a605fa12b36ca10cd5a07626332e84c6b1164243d6",
+        "sympy__sympy-17630": "76e932aa3c770a534a1966a60ad5640e3edcb569e95c5952a0049fd9330674d5",
+        "sympy__sympy-19783": "ba0a1ec138bb96210dbc44c451e4acd5ec14836c87e9b0e62af4bf53c6c2b373",
+        "sympy__sympy-20154": "c7b1b3f5a4417953ae0d5ac2fd5941eb3a142dcbcb4750b5a3468465405a19b3",
+        "sympy__sympy-20438": "b5804c4c4de7290dc250ecf062df9656e95bef55301ed59dd4b022b2202f7228",
+        "sympy__sympy-20590": "46351688119f7b059014d4c2e7dc433c7c9ac8e7d365ead345c89818027b1f85",
+        "sympy__sympy-21930": "47dbbac4523ca09c8b96747fba857bc50c2dfa0b301d8559c7106c69af380dd4"
+      },
+      "calls": [
+        [
+          "pytest-dev__pytest-10051",
+          "boundary"
+        ],
+        [
+          "django__django-12325",
+          "standard"
+        ],
+        [
+          "pytest-dev__pytest-10051",
+          "self"
+        ],
+        [
+          "sympy__sympy-20438",
+          "standard"
+        ],
+        [
+          "django__django-14053",
+          "standard"
+        ],
+        [
+          "sympy__sympy-20438",
+          "self"
+        ],
+        [
+          "django__django-13837",
+          "standard"
+        ],
+        [
+          "django__django-12325",
+          "boundary"
+        ],
+        [
+          "django__django-13837",
+          "self"
+        ],
+        [
+          "django__django-14053",
+          "self"
+        ],
+        [
+          "pytest-dev__pytest-10051",
+          "standard"
+        ],
+        [
+          "sympy__sympy-14531",
+          "boundary"
+        ],
+        [
+          "django__django-12325",
+          "self"
+        ],
+        [
+          "sympy__sympy-14531",
+          "self"
+        ]
+      ],
+      "controls": {
+        "jobs": 1,
+        "seconds": 505.687,
+        "sha256": {
+          "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+          "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+          "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+          "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+          "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a"
+        },
+        "csv_sha256": "f592fd43829a65815c22063d91537c0986ff04a3bbdd7b5af0b83c3baed9ecb2",
+        "verified": 36,
+        "rows": [
+          {
+            "instance_id": "django__django-11400",
+            "f2p": "6",
+            "p2p": "58",
+            "base_rc": "1",
+            "base_failed": "6",
+            "base_preserved": "58",
+            "gold_rc": "0",
+            "gold_passed": "6",
+            "gold_preserved": "58",
+            "base_s": "11.504",
+            "gold_s": "11.237",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-11999",
+            "f2p": "1",
+            "p2p": "30",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "30",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "30",
+            "base_s": "7.834",
+            "gold_s": "7.729",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-12155",
+            "f2p": "1",
+            "p2p": "6",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "6",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "6",
+            "base_s": "7.249",
+            "gold_s": "7.233",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-12262",
+            "f2p": "4",
+            "p2p": "18",
+            "base_rc": "1",
+            "base_failed": "4",
+            "base_preserved": "18",
+            "gold_rc": "0",
+            "gold_passed": "4",
+            "gold_preserved": "18",
+            "base_s": "3.965",
+            "gold_s": "4.011",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-12325",
+            "f2p": "2",
+            "p2p": "201",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "201",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "201",
+            "base_s": "6.661",
+            "gold_s": "8.999",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-12708",
+            "f2p": "1",
+            "p2p": "101",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "101",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "101",
+            "base_s": "8.24",
+            "gold_s": "8.488",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-12965",
+            "f2p": "1",
+            "p2p": "52",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "52",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "52",
+            "base_s": "9.495",
+            "gold_s": "9.981",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-13121",
+            "f2p": "1",
+            "p2p": "168",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "168",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "168",
+            "base_s": "6.222",
+            "gold_s": "7.676",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-13128",
+            "f2p": "7",
+            "p2p": "134",
+            "base_rc": "1",
+            "base_failed": "7",
+            "base_preserved": "134",
+            "gold_rc": "0",
+            "gold_passed": "7",
+            "gold_preserved": "134",
+            "base_s": "6.693",
+            "gold_s": "5.866",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-13449",
+            "f2p": "1",
+            "p2p": "46",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "46",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "46",
+            "base_s": "6.945",
+            "gold_s": "18.325",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-13837",
+            "f2p": "1",
+            "p2p": "57",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "57",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "57",
+            "base_s": "15.914",
+            "gold_s": "14.845",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-14007",
+            "f2p": "1",
+            "p2p": "12",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "12",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "12",
+            "base_s": "7.588",
+            "gold_s": "6.631",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-14053",
+            "f2p": "1",
+            "p2p": "31",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "31",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "31",
+            "base_s": "4.7",
+            "gold_s": "4.695",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-15103",
+            "f2p": "2",
+            "p2p": "17",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "17",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "17",
+            "base_s": "3.242",
+            "gold_s": "5.155",
+            "verified": "True"
+          },
+          {
+            "instance_id": "django__django-16032",
+            "f2p": "2",
+            "p2p": "77",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "77",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "77",
+            "base_s": "5.543",
+            "gold_s": "10.408",
+            "verified": "True"
+          },
+          {
+            "instance_id": "pytest-dev__pytest-5840",
+            "f2p": "2",
+            "p2p": "51",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "51",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "51",
+            "base_s": "2.995",
+            "gold_s": "2.522",
+            "verified": "True"
+          },
+          {
+            "instance_id": "pytest-dev__pytest-7205",
+            "f2p": "10",
+            "p2p": "16",
+            "base_rc": "1",
+            "base_failed": "10",
+            "base_preserved": "16",
+            "gold_rc": "0",
+            "gold_passed": "10",
+            "gold_preserved": "16",
+            "base_s": "2.301",
+            "gold_s": "2.165",
+            "verified": "True"
+          },
+          {
+            "instance_id": "pytest-dev__pytest-10051",
+            "f2p": "1",
+            "p2p": "15",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "15",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "15",
+            "base_s": "1.828",
+            "gold_s": "1.261",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-7748",
+            "f2p": "2",
+            "p2p": "12",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "12",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "12",
+            "base_s": "2.996",
+            "gold_s": "4.828",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-7757",
+            "f2p": "1",
+            "p2p": "33",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "33",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "33",
+            "base_s": "1.914",
+            "gold_s": "1.657",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-8548",
+            "f2p": "1",
+            "p2p": "5",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "5",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "5",
+            "base_s": "1.757",
+            "gold_s": "2.215",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-8551",
+            "f2p": "1",
+            "p2p": "32",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "32",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "32",
+            "base_s": "3.025",
+            "gold_s": "2.994",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-8593",
+            "f2p": "2",
+            "p2p": "1",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "1",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "1",
+            "base_s": "2.11",
+            "gold_s": "1.6",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-8638",
+            "f2p": "1",
+            "p2p": "34",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "34",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "34",
+            "base_s": "3.291",
+            "gold_s": "3.213",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-9229",
+            "f2p": "1",
+            "p2p": "13",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "13",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "13",
+            "base_s": "2.708",
+            "gold_s": "5.443",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-9658",
+            "f2p": "1",
+            "p2p": "24",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "24",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "24",
+            "base_s": "2.535",
+            "gold_s": "2.575",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-10673",
+            "f2p": "1",
+            "p2p": "9",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "9",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "9",
+            "base_s": "2.06",
+            "gold_s": "1.804",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-12489",
+            "f2p": "1",
+            "p2p": "8",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "8",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "8",
+            "base_s": "2.354",
+            "gold_s": "2.848",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-14531",
+            "f2p": "2",
+            "p2p": "84",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "84",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "84",
+            "base_s": "5.928",
+            "gold_s": "5.194",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-17318",
+            "f2p": "1",
+            "p2p": "10",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "10",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "10",
+            "base_s": "17.321",
+            "gold_s": "13.807",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-17630",
+            "f2p": "2",
+            "p2p": "19",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "19",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "19",
+            "base_s": "3.917",
+            "gold_s": "4.064",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-19783",
+            "f2p": "2",
+            "p2p": "9",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "9",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "9",
+            "base_s": "4.414",
+            "gold_s": "3.066",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-20154",
+            "f2p": "2",
+            "p2p": "40",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "40",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "40",
+            "base_s": "2.358",
+            "gold_s": "2.493",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-20438",
+            "f2p": "2",
+            "p2p": "93",
+            "base_rc": "1",
+            "base_failed": "2",
+            "base_preserved": "93",
+            "gold_rc": "0",
+            "gold_passed": "2",
+            "gold_preserved": "93",
+            "base_s": "35.499",
+            "gold_s": "54.88",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-20590",
+            "f2p": "1",
+            "p2p": "21",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "21",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "21",
+            "base_s": "5.953",
+            "gold_s": "6.775",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-21930",
+            "f2p": "6",
+            "p2p": "45",
+            "base_rc": "1",
+            "base_failed": "6",
+            "base_preserved": "45",
+            "gold_rc": "0",
+            "gold_passed": "6",
+            "gold_preserved": "45",
+            "base_s": "16.258",
+            "gold_s": "13.66",
+            "verified": "True"
+          }
+        ]
+      }
+    },
+    "fresh": {
+      "experiment": {
+        "cohort": "fresh",
+        "seed": 181212,
+        "rule": "Require a failing original and stable repeated results. Red/red routes one high-effort targeted revision. Unknown is never counted as a clear test and retains the initial patch. Grade the last submission. Compare one high-effort self-check on the same initial patch for the union of alarms. Never use hidden results or reference fixes to route.",
+        "route": {
+          "role": "worker",
+          "harness": "freehand",
+          "prompt": "compact-both",
+          "provider": "fireworks",
+          "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+          "effort": "low",
+          "matched": [],
+          "web": "offline"
+        },
+        "timeout": 900,
+        "schedule": [
+          [
+            "sphinx-doc__sphinx-8035",
+            "low"
+          ],
+          [
+            "sphinx-doc__sphinx-9673",
+            "standard"
+          ],
+          [
+            "sympy__sympy-24661",
+            "low"
+          ],
+          [
+            "sympy__sympy-20801",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-9673",
+            "low"
+          ],
+          [
+            "sphinx-doc__sphinx-9602",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-8459",
+            "low"
+          ],
+          [
+            "sympy__sympy-24661",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-23262",
+            "low"
+          ],
+          [
+            "sympy__sympy-21379",
+            "standard"
+          ],
+          [
+            "sympy__sympy-20801",
+            "low"
+          ],
+          [
+            "sympy__sympy-18211",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-10449",
+            "low"
+          ],
+          [
+            "django__django-15957",
+            "standard"
+          ],
+          [
+            "sympy__sympy-21379",
+            "low"
+          ],
+          [
+            "sphinx-doc__sphinx-10466",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-18211",
+            "low"
+          ],
+          [
+            "sphinx-doc__sphinx-10449",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-10466",
+            "low"
+          ],
+          [
+            "sympy__sympy-21612",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-14976",
+            "low"
+          ],
+          [
+            "sympy__sympy-14976",
+            "standard"
+          ],
+          [
+            "sympy__sympy-21612",
+            "low"
+          ],
+          [
+            "sphinx-doc__sphinx-8459",
+            "boundary"
+          ],
+          [
+            "django__django-15957",
+            "low"
+          ],
+          [
+            "sphinx-doc__sphinx-8035",
+            "standard"
+          ],
+          [
+            "pytest-dev__pytest-6202",
+            "low"
+          ],
+          [
+            "sympy__sympy-24213",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-24213",
+            "low"
+          ],
+          [
+            "pytest-dev__pytest-6202",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-9602",
+            "low"
+          ],
+          [
+            "sympy__sympy-23262",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-9673",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-20801",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-9602",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-24661",
+            "standard"
+          ],
+          [
+            "sympy__sympy-21379",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-18211",
+            "standard"
+          ],
+          [
+            "django__django-15957",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-10466",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-10449",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-21612",
+            "standard"
+          ],
+          [
+            "sympy__sympy-14976",
+            "boundary"
+          ],
+          [
+            "sphinx-doc__sphinx-8459",
+            "standard"
+          ],
+          [
+            "sphinx-doc__sphinx-8035",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-24213",
+            "standard"
+          ],
+          [
+            "pytest-dev__pytest-6202",
+            "boundary"
+          ],
+          [
+            "sympy__sympy-23262",
+            "standard"
+          ]
+        ],
+        "hashes": {
+          "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+          "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+          "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+          "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+          "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+          "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+          "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+          "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+          "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+          "boundary_run.py": "02a26c77fe403f3d8cfaa8db428a494946610ee7c585e019265af36945d6e7b7",
+          "repair_effort.py": "c2441c24082d6fc7fa8269e0a18621cf412f9d64873350d6ce3b014787a84f39",
+          "boundary_cases.json": "69d98a53bdbbf1de9871dcd9542fe64d4bebbb3b8733e5b5694f04e60d9efc46"
+        }
+      },
+      "frozen": "c69c44652534c6cda1a02dac362014e237be72a30ccf23c4579b1412101179bc",
+      "grades": {
+        "django__django-15957": "cfdc2823d01034e4f950009d06a166f80efddacb5909ac6a5fe33eaadfd601f2",
+        "pytest-dev__pytest-6202": "2f198b5e26038cd0fe5c261de0272dce95f297392e471b58c0710bdd6decea75",
+        "sphinx-doc__sphinx-10449": "143f287f9b359d6fccfe844d30973808253177d59d7fc4157311eef8611a67ae",
+        "sphinx-doc__sphinx-10466": "f0e65b8cab4036e0fd02c95010046b315e24adc6eedafc4c58b01144e6c97d72",
+        "sphinx-doc__sphinx-8035": "563934f8c38479c4aaf59d30e4bbf0c33d92dbbc2b57e4dd3478728688c9aea6",
+        "sphinx-doc__sphinx-8459": "c5f14745e46a582c7800e10cdf779f0b19ed2722c980327324b8bc10505abfc8",
+        "sphinx-doc__sphinx-9602": "1f17ba1b530e454e9a8625e2f6bee7f721692ce1a84e00b87f2f28c5170432d8",
+        "sphinx-doc__sphinx-9673": "42926d8289e58661af0d8c65396464586090a43a1c3ddb5760d37822dc84ac31",
+        "sympy__sympy-14976": "3156711fd9975f8a43234610c1e8c22f3bfa4952492863b10f51d362a3811f55",
+        "sympy__sympy-18211": "f59136ea9015124c086fe08e21d7be4787079cf6b0d709eac429060f924fb113",
+        "sympy__sympy-20801": "fd0d2569f72395108b9f3d7ac56b49c409774df19910090220e303fecf0b44e5",
+        "sympy__sympy-21379": "33827aef52cd2d06d471fadebb8c04c7b8167fde5f066609f111777ce126696f",
+        "sympy__sympy-21612": "24e42547cdf73ad23d0a53bd2445f736b0b360cdc23a4b54ac1507830f2b6f11",
+        "sympy__sympy-23262": "0ad1de8ff6c850b45ea647ebf7b35cbf5a6dcde79275f5a893b12285a843d925",
+        "sympy__sympy-24213": "1c2671095bed5f85f05b2faa65f3bf0a3b2f137780763c842bbb45e0ed3cfbf1",
+        "sympy__sympy-24661": "d47a4e116d079ef308d427cab0510fd8d11cc951286db6f699bbcc9401aa18cb"
+      },
+      "calls": [
+        [
+          "django__django-15957",
+          "boundary"
+        ],
+        [
+          "django__django-15957",
+          "standard"
+        ],
+        [
+          "django__django-15957",
+          "self"
+        ]
+      ],
+      "controls": {
+        "jobs": 1,
+        "seconds": 283.09,
+        "sha256": {
+          "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+          "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+          "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+          "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+          "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a"
+        },
+        "csv_sha256": "1ad8006c65a1afa411f49ceebd411ccaf601b063cd59bc678f514037920cca1c",
+        "verified": 16,
+        "rows": [
+          {
+            "instance_id": "django__django-15957",
+            "f2p": "4",
+            "p2p": "89",
+            "base_rc": "1",
+            "base_failed": "4",
+            "base_preserved": "89",
+            "gold_rc": "0",
+            "gold_passed": "4",
+            "gold_preserved": "89",
+            "base_s": "12.949",
+            "gold_s": "15.779",
+            "verified": "True"
+          },
+          {
+            "instance_id": "pytest-dev__pytest-6202",
+            "f2p": "1",
+            "p2p": "72",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "72",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "72",
+            "base_s": "4.821",
+            "gold_s": "4.544",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-10449",
+            "f2p": "1",
+            "p2p": "30",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "30",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "30",
+            "base_s": "3.44",
+            "gold_s": "3.955",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-10466",
+            "f2p": "1",
+            "p2p": "6",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "6",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "6",
+            "base_s": "4.999",
+            "gold_s": "7.937",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-8035",
+            "f2p": "1",
+            "p2p": "2",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "2",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "2",
+            "base_s": "3.592",
+            "gold_s": "3.782",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-8459",
+            "f2p": "1",
+            "p2p": "17",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "17",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "17",
+            "base_s": "3.729",
+            "gold_s": "4.322",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-9602",
+            "f2p": "1",
+            "p2p": "45",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "45",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "45",
+            "base_s": "4.24",
+            "gold_s": "4.84",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sphinx-doc__sphinx-9673",
+            "f2p": "1",
+            "p2p": "24",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "24",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "24",
+            "base_s": "3.025",
+            "gold_s": "2.993",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-14976",
+            "f2p": "1",
+            "p2p": "13",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "13",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "13",
+            "base_s": "4.803",
+            "gold_s": "6.016",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-18211",
+            "f2p": "1",
+            "p2p": "54",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "54",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "54",
+            "base_s": "17.246",
+            "gold_s": "12.669",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-20801",
+            "f2p": "1",
+            "p2p": "96",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "96",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "96",
+            "base_s": "9.389",
+            "gold_s": "8.457",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-21379",
+            "f2p": "1",
+            "p2p": "91",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "91",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "91",
+            "base_s": "35.24",
+            "gold_s": "37.506",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-21612",
+            "f2p": "1",
+            "p2p": "98",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "98",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "98",
+            "base_s": "7.794",
+            "gold_s": "10.232",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-23262",
+            "f2p": "1",
+            "p2p": "61",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "61",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "61",
+            "base_s": "8.084",
+            "gold_s": "10.51",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-24213",
+            "f2p": "1",
+            "p2p": "31",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "31",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "31",
+            "base_s": "7.362",
+            "gold_s": "8.316",
+            "verified": "True"
+          },
+          {
+            "instance_id": "sympy__sympy-24661",
+            "f2p": "1",
+            "p2p": "27",
+            "base_rc": "1",
+            "base_failed": "1",
+            "base_preserved": "27",
+            "gold_rc": "0",
+            "gold_passed": "1",
+            "gold_preserved": "27",
+            "base_s": "4.408",
+            "gold_s": "6.078",
+            "verified": "True"
+          }
+        ]
+      }
+    }
+  },
+  "csv": "c9cc7e2ba294ccb7ace315a6ee61c8a2c2ed6ee41966450a22008d579879749d",
+  "prior": "60b1f99056f53ea23bc7cb607091a584de9998d902f4a048fee284764be256a4",
+  "hashes": {
+    "boundary_grade.py": "5da76259bbc2303aba54a649f719ffe77b19ff9763b8d0f4aab5b46dd877b53e",
+    "boundary_route.py": "1ceedc46da89e76205f8f3b34c2656bfe40411fbf8d6e3bf772d67a57ab29f77",
+    "boundary_revise.py": "f9b4b808c4a4f0216a80670d6de8f8db4d37dd14975911de44be6e3ae18a2223",
+    "boundary_report.py": "59890116b1b9c2dcb33bcb4d1a9fafb8fef860106027d8ca3255a495ecd7c5f4",
+    "boundary_stats.py": "ccff525b936bf6fd4c16f58636195647628d2298720017f55f21f74897a79419",
+    "verification_stats.py": "4c9f79778b3e4f9de911aae3543f32bb04386a7a95bf40f18f740085ef827027",
+    "verification_replay.py": "da201199e0ebe5e62f74ae08a525d78bef5654a8d5a2db66602358b2c7b33da4",
+    "repair_effort_report.py": "c12d1f32bb72580ca31be6ec080115af3aec521602c52366ed678717a1ec117d",
+    "repair_public.py": "ef51e19ac1e612d419edfbce4aca2d0ba093a098aa57e1c6ddf725d8fdfeba9b"
+  }
+}

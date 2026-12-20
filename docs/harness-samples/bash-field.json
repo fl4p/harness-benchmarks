@@ -1,0 +1,197 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "tasks": 36,
+  "reps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "raw_totals": {
+    "required": {
+      "trials": 108,
+      "passes": 82,
+      "pass_rate": 0.7592592592592593,
+      "observed_usd": 1.838235978,
+      "worker_s": 13096.499,
+      "requests": 1968.0,
+      "tools": 2643.0,
+      "observed_usd_per_pass": 0.022417511926829267,
+      "worker_s_per_pass": 159.71340243902438
+    },
+    "optional": {
+      "trials": 108,
+      "passes": 86,
+      "pass_rate": 0.7962962962962963,
+      "observed_usd": 1.752660252,
+      "worker_s": 12285.825000000003,
+      "requests": 1978.0,
+      "tools": 2606.0,
+      "observed_usd_per_pass": 0.020379770372093025,
+      "worker_s_per_pass": 142.85843023255816
+    },
+    "absent": {
+      "trials": 108,
+      "passes": 82,
+      "pass_rate": 0.7592592592592593,
+      "observed_usd": 1.7234370300000001,
+      "worker_s": 13058.880999999998,
+      "requests": 1998.0,
+      "tools": 2601.0,
+      "observed_usd_per_pass": 0.021017524756097562,
+      "worker_s_per_pass": 159.2546463414634
+    }
+  },
+  "comparisons": {
+    "absent_vs_required": {
+      "role": "primary",
+      "left": "absent",
+      "right": "required",
+      "observed_usd_per_pass": {
+        "pct_change": -6.245060447837658,
+        "pct_change_ci95": [
+          -14.753522721383657,
+          3.4470837634842733
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": -0.28723706999863596,
+        "pct_change_ci95": [
+          -10.13589884944948,
+          11.348641194326824
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": 1.5243902439024293,
+        "pct_change_ci95": [
+          -5.387235625223948,
+          7.906171729211209
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": -1.589103291713967,
+        "pct_change_ci95": [
+          -8.160291283065764,
+          5.046022208844784
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 0.0,
+        "difference_pp_ci95": [
+          -5.555555555555558,
+          5.555555555555558
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    },
+    "optional_vs_required": {
+      "role": "exploratory",
+      "left": "optional",
+      "right": "required",
+      "observed_usd_per_pass": {
+        "pct_change": -9.08995414561361,
+        "pct_change_ci95": [
+          -22.356026195189244,
+          2.707385216970743
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": -10.553260996929259,
+        "pct_change_ci95": [
+          -24.517295248849077,
+          2.0405732768599383
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": 0.5081300813008172,
+        "pct_change_ci95": [
+          -4.709989181889703,
+          6.134009913583767
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": -1.3999243284146812,
+        "pct_change_ci95": [
+          -8.635012788269146,
+          6.414672891136614
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 3.703703703703698,
+        "difference_pp_ci95": [
+          -2.777777777777779,
+          11.111111111111116
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    },
+    "absent_vs_optional": {
+      "role": "exploratory",
+      "left": "absent",
+      "right": "optional",
+      "observed_usd_per_pass": {
+        "pct_change": 3.1293501956128233,
+        "pct_change_ci95": [
+          -10.01733909774316,
+          20.90794077051952
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": 11.477247847546668,
+        "pct_change_ci95": [
+          -0.9590294814637752,
+          28.359359775472498
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": 1.0111223458038499,
+        "pct_change_ci95": [
+          -5.348114078083932,
+          8.029335774348732
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": -0.19186492709132308,
+        "pct_change_ci95": [
+          -7.460910873783571,
+          7.313076813688779
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": -3.703703703703698,
+        "difference_pp_ci95": [
+          -11.111111111111116,
+          2.777777777777779
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  }
+}

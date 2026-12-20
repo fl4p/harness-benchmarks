@@ -1,0 +1,11 @@
+case,method,criterion,delegated,solo
+switch,blind,status,fail,pass
+switch,blind,override,pass,pass
+charts,regression,syntax,pass,pass
+charts,regression,palette_font,pass,pass
+media,blind,music,unknown,pass
+media,blind,image,pass,pass
+retry,blind,launcher,pass,pass
+retry,blind,retry,fail,pass
+books,blind,reader,pass,fail
+books,blind,writer,fail,pass

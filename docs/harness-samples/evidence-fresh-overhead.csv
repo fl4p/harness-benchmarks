@@ -1,0 +1,4 @@
+kind,task,arm,requests,metered,known_usd
+smoke,sphinx-doc__sphinx-7738,both,2,2,0.000226254
+smoke,sphinx-doc__sphinx-7738,evidence,2,2,0.00018798
+smoke,sphinx-doc__sphinx-7738,review,2,2,0.000204186

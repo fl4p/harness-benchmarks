@@ -1,0 +1,310 @@
+{
+  "notes": {
+    "money-half-even.md": {
+      "name": "Money rounding uses HALF_EVEN",
+      "description": "Use the shared integer-cent helper for percentage splits and monetary rounding.",
+      "type": "reference",
+      "body": "All persisted amounts are integer minor units. Discount splits, tax allocation, and refunds must call `finchline.money.round_money(...)`, which converts a Decimal once and rounds HALF_EVEN. Do not use built-in `round()` or float arithmetic; tests assert exact cents."
+    },
+    "discount-application-order.md": {
+      "name": "Discount application order",
+      "description": "Contract, promo, then volume discounts are rounded after each step.",
+      "type": "project",
+      "body": "In `finchline/rules/discounts.py`, reductions apply in this order: contract rate, promo code, volume tier. Round to integer cents after each reduction before applying the next; collapsing the steps or changing their order changes invoice totals and breaks pinned fixtures."
+    },
+    "promo-expiry-utc.md": {
+      "name": "Promo expiry is UTC",
+      "description": "Promo validity is evaluated in UTC against the stored expiry instant.",
+      "type": "project",
+      "body": "A promo is valid through the instant before `expires_at` (the check is `< expires_at`) and invalid at the instant itself. The stored value is already UTC; compare it directly rather than using the tenant or worker local timezone. Checkout and the nightly cleanup job must use the same boundary."
+    },
+    "tax-post-discount.md": {
+      "name": "Tax uses post-discount subtotal",
+      "description": "Invoice tax is computed once on the discounted, tax-exclusive subtotal.",
+      "type": "project",
+      "body": "Catalogue prices and line subtotals are stored tax-exclusive. Apply all invoice discounts first, then compute tax once on the resulting subtotal; do not calculate tax per line or before discounts. Tax rounding uses the shared money helper."
+    },
+    "csv-header-aliases.md": {
+      "name": "CSV header aliases live in one table",
+      "description": "Add legacy CSV header spellings to the shared alias table used by the CSV importer.",
+      "type": "reference",
+      "body": "`finchline/ingest/import_csv.py` normalizes headers through `HEADER_ALIASES` before building rows. Add new aliases there, keyed by the normalized spelling, and keep parsing branches generic. If two headers normalize to the same target, raise `ImportFormatError` instead of silently choosing one."
+    },
+    "json-external-id-text.md": {
+      "name": "JSON import IDs stay text",
+      "description": "External IDs from JSON invoice imports must remain strings end to end.",
+      "type": "feedback",
+      "body": "Review feedback: numeric-looking external IDs in JSON can carry leading zeros, so coercing them to `int` merges distinct customers. Keep `source_id` as text in the schema and importer, normalize only surrounding whitespace, and compare IDs as strings."
+    },
+    "import-dedupe-key.md": {
+      "name": "Import dedupe key",
+      "description": "Deduplicate imported records by source_system plus external_id.",
+      "type": "project",
+      "body": "CSV and JSON imports share one identity rule: `(source_system, external_id)`. A replay updates mutable fields but preserves `first_seen_at` and the existing row id. Never dedupe on email, filename, or row number; those change between exports and create duplicate invoices."
+    },
+    "webhook-raw-body-hmac.md": {
+      "name": "Webhook HMAC uses raw request bytes",
+      "description": "Verify inbound webhook HMAC over exact raw bytes before JSON decoding.",
+      "type": "reference",
+      "body": "`finchline/webhooks/signature.py` verifies `X-Finch-Signature` with HMAC-SHA256 over the exact request body bytes, then compares in constant time and rejects timestamps older than 300 seconds. Parse JSON only after verification; re-serializing the payload or using the decoded dict breaks valid signatures."
+    },
+    "webhook-rotation-dual-secret.md": {
+      "name": "Webhook rotation accepts two secrets",
+      "description": "During a 24-hour rotation, verify inbound signatures with the current or previous secret.",
+      "type": "project",
+      "body": "Outgoing webhooks always sign with the current secret. Inbound verification accepts either the current or the previous secret while a rotation is active, trying both before rejecting and never logging either value. An operator removes the previous secret after the 24-hour window. Tests should cover one valid signature per secret and an old secret after retirement."
+    },
+    "webhook-at-least-once.md": {
+      "name": "Webhook delivery is at-least-once",
+      "description": "A timed-out delivery may still be processed; retries can duplicate events.",
+      "type": "project",
+      "body": "The dispatcher cannot infer non-delivery from a read timeout: the receiver may commit and then lose the response. Keep retries enabled on timeout and document that consumers dedupe by `event_id`. Do not add local suppression that promises exactly-once delivery; ack and retry state are intentionally separate."
+    },
+    "outbox-leased-batches.md": {
+      "name": "Outbox claims leased batches",
+      "description": "Claim pending outbox rows in bounded SKIP LOCKED batches with renewable leases.",
+      "type": "reference",
+      "body": "`finchline/sync/outbox.py` claims at most 200 pending rows using `FOR UPDATE SKIP LOCKED`, sets a 60-second lease in the same transaction, and commits before calling handlers. A handler that can exceed the lease must heartbeat it. Keep the bound and lease atomic; claiming all pending rows or committing after handler work causes contention and double processing."
+    },
+    "outbox-ledger-order.md": {
+      "name": "Outbox order is per ledger",
+      "description": "Preserve event order within a ledger; only different ledgers may run concurrently.",
+      "type": "project",
+      "body": "Events sharing a `ledger_id` must be delivered in sequence order. Parallel workers may process different ledgers at once, but a chunk must not split one ledger across workers unless it preserves a single ordered stream. Keep ordering tests with multi-event ledgers and a parallel batch, not just one row per ledger."
+    },
+    "reports-snapshot-cutoff.md": {
+      "name": "Reports use the closed-period snapshot",
+      "description": "Monthly reports must read the period snapshot cutoff, not the current clock.",
+      "type": "project",
+      "body": "Closed monthly reports select invoice state as of the period's `snapshot_at`. Late corrections and newly paid rows belong to the next open period and must not alter an already closed report. Use the stored cutoff in report queries; `now()` or the latest invoice row makes reproductions drift and can move adjustments into the wrong month."
+    },
+    "search-rebuild-tombstones.md": {
+      "name": "Search rebuilds keep tombstones",
+      "description": "Preserve soft-deleted search documents when rebuilding from source rows.",
+      "type": "project",
+      "body": "Deleting an invoice marks its search document with `deleted_at`; the row remains as a tombstone. A full rebuild must load source rows with `include_deleted=True` and write tombstones forward, or a later incremental update resurrects the invoice. Queries filter `deleted_at` out. Rebuilds should be idempotent."
+    },
+    "search-sku-prefix.md": {
+      "name": "Prefix search is SKU-only",
+      "description": "Query prefix expansion is allowed only for sku fields, not customer names.",
+      "type": "feedback",
+      "body": "Review feedback: prefix matching stays scoped to explicit `sku:` filters. Customer and company names must use whole-token matching because expanding a short name prefix leaks a broad set of accounts. If a generic parser option already exists, keep the default off for name fields and add a regression test with two names sharing a prefix."
+    },
+    "token-cache-tenant-scope.md": {
+      "name": "Auth cache is tenant and scope aware",
+      "description": "Auth token cache keys include tenant, subject, and scopes hash.",
+      "type": "feedback",
+      "body": "Review feedback: cache keys must be `(tenant_id, subject, scopes_hash)`, not subject alone. The same login ID can exist in multiple tenants, and cached token sets with different scopes must not alias. Keep the clock injectable for expiry tests and invalidate all matching keys on role loss."
+    },
+    "session-cookie-lax.md": {
+      "name": "Session cookie stays SameSite=Lax",
+      "description": "Do not switch the session cookie to SameSite=None without a CSRF redesign.",
+      "type": "project",
+      "body": "The browser session cookie is intentionally `SameSite=Lax`; login callbacks from partner sites must arrive as top-level GETs. Switching to `None` to accept cross-site POST callbacks requires a separate CSRF design and review. Keep POST login transitions same-site and test that cross-site POST does not carry a usable session."
+    },
+    "redis-lock-owner-token.md": {
+      "name": "Redis locks use owner tokens",
+      "description": "Renew and release Redis locks only when the caller's owner token still matches.",
+      "type": "reference",
+      "body": "`finchline/cache/redis_lock.py` stores a random owner token per acquisition. Renewal extends the lease only if the stored token matches; release deletes only if it matches, both atomically. A process id is not unique across restarts. Keep the 30-second lease and compare tokens inside one Redis operation, not read-then-write."
+    },
+    "legacy-csv-layout.md": {
+      "name": "CSV importer layout",
+      "description": "Column and header handling in the legacy CSV importer.",
+      "type": "reference",
+      "body": "This describes the removed v1 CSV uploader, which used fixed column positions and guessed Latin-1 decoding. That uploader and its layout were deleted before the current importer was written. The note is archived for old incident links only and contains no current importer rules."
+    },
+    "retired-flag-audit.md": {
+      "name": "Feature flag audit checklist",
+      "description": "Checklist for auditing and removing unused feature flags.",
+      "type": "project",
+      "body": "This checklist was used by the retired `billflow` service, which no longer exists and is not a dependency of `finchline`. It contains no guidance about current `finchline` code and has no bearing on its settings or flags. Keep it only as a historical archive link; do not apply its steps to this repository."
+    }
+  },
+  "cases": [
+    {
+      "role": "worker",
+      "task": "Add aliases for the customer-reference column to the CSV invoice importer so `cust ref`, `customer-reference`, and `CustomerRef` all populate the existing `customer_ref` field. Reject a file that provides both an alias and `customer_ref`.",
+      "paths": [
+        "finchline/ingest/import_csv.py",
+        "tests/ingest/test_import_csv.py"
+      ],
+      "expected": [
+        "csv-header-aliases.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Fix the JSON invoice importer so records with IDs like `00123` are not folded into the same customer as `123`, and replaying an export updates metadata without changing when a row first appeared.",
+      "paths": [
+        "finchline/ingest/import_json.py",
+        "tests/ingest/test_import_json.py"
+      ],
+      "expected": [
+        "json-external-id-text.md",
+        "import-dedupe-key.md"
+      ]
+    },
+    {
+      "role": "reviewer",
+      "task": "Review this promo-boundary change. It compares `expires_at` in the tenant's local timezone, treats a code as expired at exactly `expires_at`, and adds only a noon boundary test. Flag behavioral and test gaps, and state the expected boundary.",
+      "paths": [
+        "finchline/rules/promo.py",
+        "tests/rules/test_promo.py"
+      ],
+      "expected": [
+        "promo-expiry-utc.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Rework checkout discount calculation so contract, promo, and volume reductions are applied in the documented sequence and rounded to whole cents after each step. Remove the float path, use the project's banker's rounding helper, and add a fixture with a 5% split that exposes the old total.",
+      "paths": [
+        "finchline/rules/discounts.py",
+        "tests/rules/test_discounts.py"
+      ],
+      "expected": [
+        "discount-application-order.md",
+        "money-half-even.md"
+      ]
+    },
+    {
+      "role": "reviewer",
+      "task": "Review a VAT patch that computes tax on each line before discounts and persists invoice totals as floats. The author says catalogue prices already include tax and that per-line calculation avoids allocation.",
+      "paths": [
+        "finchline/rules/tax.py",
+        "finchline/rules/discounts.py",
+        "finchline/schemas/invoice.py",
+        "tests/rules/test_tax.py"
+      ],
+      "expected": [
+        "tax-post-discount.md",
+        "money-half-even.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Make inbound webhook verification accept signatures made with either the current or the previous signing key during a rotation. New dispatcher deliveries must use only the current key, and verification must stay safe against payload changes.",
+      "paths": [
+        "finchline/webhooks/signature.py",
+        "finchline/webhooks/dispatcher.py",
+        "tests/webhooks/test_signature.py"
+      ],
+      "expected": [
+        "webhook-raw-body-hmac.md",
+        "webhook-rotation-dual-secret.md"
+      ]
+    },
+    {
+      "role": "reviewer",
+      "task": "Review a dispatcher change that treats an HTTP read timeout as proof the receiver did not handle the event, so it drops the delivery instead of retrying. The proposed tests assert each event is delivered exactly once even when responses time out.",
+      "paths": [
+        "finchline/webhooks/dispatcher.py",
+        "tests/webhooks/test_dispatcher.py"
+      ],
+      "expected": [
+        "webhook-at-least-once.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Reduce outbox lag by handling the existing 200-row claim with four worker threads, partitioning the claimed list by position. Keep the 60-second lease semantics and add a test for a batch containing several events from the same ledger.",
+      "paths": [
+        "finchline/sync/outbox.py",
+        "finchline/sync/reconciler.py",
+        "tests/sync/test_outbox.py"
+      ],
+      "expected": [
+        "outbox-leased-batches.md",
+        "outbox-ledger-order.md"
+      ]
+    },
+    {
+      "role": "reviewer",
+      "task": "Review a query-parser PR that enables partial matching for company-name filters so they behave like explicit SKU filters. Tests use two companies whose names share the same first four letters.",
+      "paths": [
+        "finchline/search/query_parser.py",
+        "tests/search/test_query_parser.py"
+      ],
+      "expected": [
+        "search-sku-prefix.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "After an invoice is deleted, a full search index rebuild currently brings it back. Fix rebuilds so deleted invoices stay absent and repeated rebuilds remain idempotent.",
+      "paths": [
+        "finchline/search/index_builder.py",
+        "tests/search/test_rebuild.py"
+      ],
+      "expected": [
+        "search-rebuild-tombstones.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Fix the auth token cache so callers in different workspaces with the same subject ID and scopes cannot receive each other's cached tokens. Keep expiry deterministic in tests and invalidate on role removal.",
+      "paths": [
+        "finchline/auth/token_cache.py",
+        "tests/auth/test_token_cache.py"
+      ],
+      "expected": [
+        "token-cache-tenant-scope.md"
+      ]
+    },
+    {
+      "role": "reviewer",
+      "task": "Review a login flow change that lets partner sites POST directly to the callback and sets the browser session cookie to SameSite=None so the cookie is sent. No CSRF changes are included.",
+      "paths": [
+        "finchline/auth/session_store.py",
+        "finchline/web/login.py",
+        "tests/web/test_login.py"
+      ],
+      "expected": [
+        "session-cookie-lax.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Fix Redis lock renewal and release so a worker whose lease has expired cannot extend or remove a lock another worker now holds. Preserve the 30-second lease and add an interleaving test.",
+      "paths": [
+        "finchline/cache/redis_lock.py",
+        "tests/cache/test_redis_lock.py"
+      ],
+      "expected": [
+        "redis-lock-owner-token.md"
+      ]
+    },
+    {
+      "role": "reviewer",
+      "task": "Review a monthly report query change that reads current invoice rows with `now()` and allows late payments to change an already closed month. The author argues this keeps reports fresh.",
+      "paths": [
+        "finchline/reports/monthly.py",
+        "tests/reports/test_monthly.py"
+      ],
+      "expected": [
+        "reports-snapshot-cutoff.md"
+      ]
+    },
+    {
+      "role": "worker",
+      "task": "Remove the unused `legacy_invoice_banner` boolean from the current service's flag configuration, delete its CLI help line, and update the settings test. Do not add a new configuration framework.",
+      "paths": [
+        "finchline/settings/flags.py",
+        "finchline/cli.py",
+        "tests/settings/test_flags.py"
+      ],
+      "expected": []
+    },
+    {
+      "role": "reviewer",
+      "task": "Review a mechanical rename of `InvoiceRow.dirty` to `InvoiceRow.needs_sync` in the domain model, serializer, and tests. No sync behavior changes.",
+      "paths": [
+        "finchline/domain/invoice.py",
+        "finchline/schemas/invoice.py",
+        "tests/domain/test_invoice.py"
+      ],
+      "expected": []
+    }
+  ]
+}

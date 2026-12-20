@@ -1,0 +1,86 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "tasks": 91,
+  "reps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "raw_totals": {
+    "both": {
+      "trials": 273,
+      "passes": 225,
+      "pass_rate": 0.8241758241758241,
+      "observed_usd": 3.9448593960000014,
+      "worker_s": 28561.007,
+      "requests": 5159.0,
+      "tools": 6043.0,
+      "observed_usd_per_pass": 0.017532708426666672,
+      "worker_s_per_pass": 126.9378088888889
+    },
+    "edit": {
+      "trials": 273,
+      "passes": 230,
+      "pass_rate": 0.8424908424908425,
+      "observed_usd": 3.7915859759999995,
+      "worker_s": 27868.904000000013,
+      "requests": 4905.0,
+      "tools": 5805.0,
+      "observed_usd_per_pass": 0.016485156417391303,
+      "worker_s_per_pass": 121.16914782608701
+    }
+  },
+  "comparisons": {
+    "edit_vs_both": {
+      "role": "exploratory",
+      "left": "edit",
+      "right": "both",
+      "observed_usd_per_pass": {
+        "pct_change": -5.974844181416239,
+        "pct_change_ci95": [
+          -14.016697500899697,
+          3.0886970090101196
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": -4.544478208105285,
+        "pct_change_ci95": [
+          -13.273562490048064,
+          4.984113691207724
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": -4.923434774181046,
+        "pct_change_ci95": [
+          -10.054832679196249,
+          0.5812733037466834
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": -3.938441171603513,
+        "pct_change_ci95": [
+          -9.221809276910927,
+          1.6948160418975047
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 1.831501831501836,
+        "difference_pp_ci95": [
+          -1.465201465201471,
+          5.494505494505486
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  }
+}

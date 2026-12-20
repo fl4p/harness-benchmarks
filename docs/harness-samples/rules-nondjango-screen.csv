@@ -1,0 +1,76 @@
+instance_id,f2p,p2p,base_rc,base_failed,base_preserved,gold_rc,gold_passed,gold_preserved,base_s,gold_s,verified,runtime,base_commit,version,donor_version,screen
+sympy__sympy-18199,1,113,1,1,113,1,1,113,94.051,85.986,False,sympy__sympy-16597,ba80d1e493f21431b4bf729b3e0452cd47eb9566,1.6,1.5,failed controls
+sphinx-doc__sphinx-8475,1,17,1,1,14,1,1,14,3.426,2.269,False,sphinx-doc__sphinx-7590,3ea1ec84cc610f7a9f4f6b354e264565254923ff,3.4,3.1,failed controls
+sphinx-doc__sphinx-9367,1,25,1,1,12,0,1,12,2.631,1.565,False,sphinx-doc__sphinx-9461,6918e69600810a4664e53653d6ff0290c3c4a788,4.1,4.2,failed controls
+sphinx-doc__sphinx-8621,2,31,1,0,11,1,0,11,2.469,3.683,False,sphinx-doc__sphinx-7590,21698c14461d27933864d73e6fba568a154e83b3,3.5,3.1,failed controls
+pytest-dev__pytest-6197,2,145,1,2,140,0,2,140,6.943,5.948,False,pytest-dev__pytest-5787,e856638ba086fcf5bebf1bebea32d5cf78de87b4,5.2,5.1,failed controls
+pytest-dev__pytest-7236,1,51,1,1,48,0,1,48,3.265,3.272,False,pytest-dev__pytest-5787,c98bc4cd3d687fe9b392d8eecd905627191d4f06,5.4,5.1,failed controls
+sphinx-doc__sphinx-9258,1,45,1,1,45,0,1,45,3.465,3.622,True,sphinx-doc__sphinx-9461,06107f838c28ab6ca6bfc2cc208e15997fcb2146,4.1,4.2,eligible
+sphinx-doc__sphinx-9281,1,38,1,1,38,0,1,38,2.109,2.155,True,sphinx-doc__sphinx-9461,8ec06e9a1bd862cd713b9db748e039ccc7b3e15b,4.1,4.2,eligible
+sphinx-doc__sphinx-10323,1,40,1,1,38,1,1,38,4.983,5.486,False,sphinx-doc__sphinx-9461,31eba1a76dd485dc633cae48227b46879eda5df4,5.0,4.2,failed controls
+sphinx-doc__sphinx-11445,2,8,1,0,0,1,0,0,2.561,2.032,False,sphinx-doc__sphinx-9461,71db08c05197545944949d5aa76cd340e7143627,7.1,4.2,failed controls
+sympy__sympy-12481,1,7,1,1,7,0,1,7,4.718,3.958,True,sympy__sympy-13091,c807dfe7569692cad24f02a08477b70c1679a4dd,1.0,1.1,eligible
+sympy__sympy-23950,1,4,1,1,4,0,1,4,4.446,3.871,True,sympy__sympy-16597,88664e6e0b781d0a8b5347896af74b555e92891e,1.12,1.5,eligible
+pytest-dev__pytest-7490,2,78,1,0,0,1,0,0,1.24,0.768,False,pytest-dev__pytest-5787,7f7a36478abe7dd1fa993b115d22606aa0e35e88,6.0,5.1,failed controls
+sympy__sympy-22714,1,11,1,1,11,0,1,11,8.756,8.751,True,sympy__sympy-16597,3ff4717b6aef6086e78f01cdfa06f64ae23aed7e,1.10,1.5,eligible
+sympy__sympy-18763,1,141,1,1,141,1,1,141,7.196,7.928,False,sympy__sympy-16597,70381f282f2d9d039da860e391fe51649df2779d,1.5,1.5,failed controls
+sympy__sympy-15345,1,8,1,1,8,0,1,8,3.553,3.629,True,sympy__sympy-16597,9ef28fba5b4d6d0168237c9c005a550e6dc27d81,1.4,1.5,eligible
+sympy__sympy-11618,1,4,1,1,4,1,1,4,3.472,3.376,False,sympy__sympy-13091,360290c4c401e386db60723ddb0109ed499c9f6e,1.0,1.1,failed controls
+sympy__sympy-19040,1,148,1,1,148,0,1,148,15.62,16.299,True,sympy__sympy-16597,b9179e80d2daa1bb6cba1ffe35ca9e6612e115c9,1.6,1.5,eligible
+sympy__sympy-21847,1,9,1,1,9,0,1,9,4.161,4.628,True,sympy__sympy-16597,d9b18c518d64d0ebe8e35a98c2fb519938b9b151,1.9,1.5,eligible
+pytest-dev__pytest-7571,1,14,1,0,0,1,0,0,1.515,1.016,False,pytest-dev__pytest-5787,422685d0bdc110547535036c1ff398b5e1c44145,6.0,5.1,failed controls
+pytest-dev__pytest-7432,1,77,1,0,0,1,0,0,1.168,0.834,False,pytest-dev__pytest-5787,e6e300e729dd33956e5448d8be9a0b1540b4e53a,5.4,5.1,failed controls
+sphinx-doc__sphinx-9230,1,44,1,1,44,0,1,44,5.207,5.449,True,sphinx-doc__sphinx-9461,567ff22716ac258b9edd2c1711d766b440ac0b11,4.1,4.2,eligible
+pytest-dev__pytest-5262,1,108,1,0,0,1,0,0,1.319,1.019,False,pytest-dev__pytest-5787,58e6a09db49f34886ff13f3b7520dd0bcd7063cd,4.5,5.1,failed controls
+sympy__sympy-21596,1,46,1,1,46,0,1,46,12.863,13.327,True,sympy__sympy-16597,110997fe18b9f7d5ba7d22f624d156a29bf40759,1.9,1.5,eligible
+sympy__sympy-19954,1,56,1,1,56,0,1,56,5.248,7.085,True,sympy__sympy-16597,6f54459aa0248bf1467ad12ee6333d8bc924a642,1.7,1.5,eligible
+sympy__sympy-18189,1,41,1,1,41,0,1,41,29.099,25.462,True,sympy__sympy-16597,1923822ddf8265199dbd9ef9ce09641d3fd042b9,1.6,1.5,eligible
+sphinx-doc__sphinx-7985,2,3,1,2,2,1,0,2,2.975,2.782,False,sphinx-doc__sphinx-7590,f30284ef926ebaf04b176f21b421e2dffc679792,3.2,3.1,failed controls
+sphinx-doc__sphinx-11510,2,7,1,0,0,1,0,0,2.145,1.908,False,sphinx-doc__sphinx-9461,6cb783c0024a873722952a67ebb9f41771c8eb6d,7.2,4.2,failed controls
+pytest-dev__pytest-5809,1,3,1,0,0,1,0,0,0.883,0.609,False,pytest-dev__pytest-5787,8aba863a634f40560e25055d179220f0eefabe9a,4.6,5.1,failed controls
+sympy__sympy-24539,1,62,1,1,62,0,1,62,4.756,4.446,True,sympy__sympy-16597,193e3825645d93c73e31cdceb6d742cc6919624d,1.12,1.5,eligible
+sympy__sympy-13877,1,110,1,1,110,1,1,110,14.241,12.614,False,sympy__sympy-13091,1659712001810f5fc563a443949f8e3bb38af4bd,1.1,1.1,failed controls
+sympy__sympy-22080,3,91,1,3,90,0,3,90,9.046,7.658,False,sympy__sympy-16597,3f8c8c2377cb8e0daaf8073e8d03ac7d87580813,1.10,1.5,failed controls
+sympy__sympy-19495,1,8,1,1,8,0,1,8,3.274,4.466,True,sympy__sympy-16597,25fbcce5b1a4c7e3956e6062930f4a44ce95a632,1.7,1.5,eligible
+sympy__sympy-13798,1,102,1,1,102,1,1,102,4.357,3.193,False,sympy__sympy-13091,7121bdf1facdd90d05b6994b4c2e5b2865a4638a,1.1,1.1,failed controls
+sphinx-doc__sphinx-7440,1,12,1,1,12,1,1,12,3.144,2.854,False,sphinx-doc__sphinx-7590,9bb204dcabe6ba0fc422bf4a45ad0c79c680d90b,3.0,3.1,failed controls
+sympy__sympy-12096,1,43,1,1,43,1,1,43,3.792,2.632,False,sympy__sympy-13091,d7c3045115693e887bcd03599b7ca4650ac5f2cb,1.0,1.1,failed controls
+sympy__sympy-23413,1,2,1,1,1,0,1,1,3.947,2.594,False,sympy__sympy-16597,10de1a18a0efac0b19b611e40c928250dda688bf,1.11,1.5,failed controls
+sphinx-doc__sphinx-7910,1,16,1,1,16,0,1,16,1.324,1.879,True,sphinx-doc__sphinx-7590,27ac10de04697e2372d31db5548e56a7c6d9265d,3.2,3.1,eligible
+sympy__sympy-12419,1,25,1,1,25,0,1,25,2.723,2.837,True,sympy__sympy-13091,479939f8c65c8c2908bbedc959549a257a7c0b0b,1.0,1.1,eligible
+sympy__sympy-22456,1,29,1,1,29,0,1,29,3.72,4.649,True,sympy__sympy-16597,a3475b3f9ac662cd425157dd3bdb93ad7111c090,1.10,1.5,eligible
+sphinx-doc__sphinx-8269,1,5,1,1,2,1,1,2,2.15,2.404,False,sphinx-doc__sphinx-7590,1e2ccd8f0eca0870cf6f8fce6934e2da8eba9b72,3.3,3.1,failed controls
+pytest-dev__pytest-5631,1,15,1,0,0,1,0,0,0.692,0.697,False,pytest-dev__pytest-5787,cb828ebe70b4fa35cd5f9a7ee024272237eab351,5.0,5.1,failed controls
+sympy__sympy-24066,1,30,1,1,30,0,1,30,6.338,5.548,True,sympy__sympy-16597,514579c655bf22e2af14f0743376ae1d7befe345,1.12,1.5,eligible
+sphinx-doc__sphinx-7889,1,5,1,1,5,0,1,5,2.461,2.51,True,sphinx-doc__sphinx-7590,ec9af606c6cfa515f946d74da9b51574f2f9b16f,3.2,3.1,eligible
+sympy__sympy-22914,1,17,1,1,17,0,1,17,4.212,3.552,True,sympy__sympy-16597,c4e836cdf73fc6aa7bab6a86719a0f08861ffb1d,1.10,1.5,eligible
+sphinx-doc__sphinx-8056,1,40,1,1,37,1,1,37,3.107,3.27,False,sphinx-doc__sphinx-7590,e188d56ed1248dead58f3f8018c0e9a3f99193f7,3.2,3.1,failed controls
+sympy__sympy-15809,2,10,1,2,10,0,2,10,10.456,12.415,True,sympy__sympy-16597,28d913d3cead6c5646307ffa6540b21d65059dfd,1.4,1.5,eligible
+sympy__sympy-13757,1,166,1,1,166,1,1,166,7.768,8.727,False,sympy__sympy-13091,a5e6a101869e027e7930e694f8b1cfb082603453,1.1,1.1,failed controls
+sympy__sympy-15976,1,37,1,1,37,0,1,37,4.121,3.226,True,sympy__sympy-16597,701441853569d370506514083b995d11f9a130bd,1.4,1.5,eligible
+sympy__sympy-15017,1,14,1,1,14,0,1,14,3.175,4.072,True,sympy__sympy-13091,6810dee426943c1a2fe85b5002dd0d4cf2246a05,1.2,1.1,eligible
+sphinx-doc__sphinx-8265,1,22,1,0,11,0,0,11,2.828,1.959,False,sphinx-doc__sphinx-7590,b428cd2404675475a5c3dc2a2b0790ba57676202,3.3,3.1,failed controls
+sphinx-doc__sphinx-7454,1,27,1,1,27,0,1,27,3.266,3.828,True,sphinx-doc__sphinx-7590,aca3f825f2e4a8817190f3c885a242a285aa0dba,3.0,3.1,eligible
+sympy__sympy-23534,1,11,1,1,11,0,1,11,4.323,4.177,True,sympy__sympy-16597,832c24fec1046eaa544a4cab4c69e3af3e651759,1.11,1.5,eligible
+sphinx-doc__sphinx-8120,1,44,1,1,44,1,1,44,7.185,7.198,False,sphinx-doc__sphinx-7590,795747bdb6b8fb7d717d5bbfc2c3316869e66a73,3.3,3.1,failed controls
+sympy__sympy-15349,1,3,1,1,3,0,1,3,5.201,4.907,True,sympy__sympy-16597,768da1c6f6ec907524b8ebbf6bf818c92b56101b,1.4,1.5,eligible
+sympy__sympy-18698,1,147,1,1,147,0,1,147,15.781,17.54,True,sympy__sympy-16597,3dff1b98a78f28c953ae2140b69356b8391e399c,1.6,1.5,eligible
+sympy__sympy-24443,1,1,1,1,1,0,1,1,4.597,4.863,True,sympy__sympy-16597,809c53c077485ca48a206cee78340389cb83b7f1,1.12,1.5,eligible
+sphinx-doc__sphinx-9698,1,45,1,1,45,0,1,45,5.468,5.079,True,sphinx-doc__sphinx-9461,f050a7775dfc9000f55d023d36d925a8d02ccfa8,4.3,4.2,eligible
+sphinx-doc__sphinx-10435,1,74,1,1,73,1,0,73,11.073,12.568,False,sphinx-doc__sphinx-9461,f1061c012e214f16fd8790dec3c283d787e3daa8,5.0,4.2,failed controls
+sympy__sympy-24562,1,105,1,1,105,0,1,105,8.777,11.162,True,sympy__sympy-16597,b1cb676cf92dd1a48365b731979833375b188bf2,1.12,1.5,eligible
+sympy__sympy-20916,1,1,1,1,1,0,1,1,5.18,5.244,True,sympy__sympy-16597,82298df6a51491bfaad0c6d1980e7e3ca808ae93,1.8,1.5,eligible
+sympy__sympy-15599,1,80,1,1,80,0,1,80,17.274,15.62,True,sympy__sympy-16597,5e17a90c19f7eecfa10c1ab872648ae7e2131323,1.4,1.5,eligible
+pytest-dev__pytest-7982,1,78,1,0,0,1,0,0,1.299,1.78,False,pytest-dev__pytest-10356,a7e38c5c61928033a2dc1915cbee8caa8544a4d0,6.2,7.2,failed controls
+sphinx-doc__sphinx-9320,1,9,1,1,9,0,1,9,4.959,4.486,True,sphinx-doc__sphinx-9461,e05cef574b8f23ab1b57f57e7da6dee509a4e230,4.1,4.2,eligible
+sphinx-doc__sphinx-10614,1,5,1,0,0,1,0,0,3.646,3.513,False,sphinx-doc__sphinx-9461,ac2b7599d212af7d04649959ce6926c63c3133fa,7.2,4.2,failed controls
+sympy__sympy-23824,1,2,1,1,2,0,1,2,12.996,10.703,True,sympy__sympy-16597,39de9a2698ad4bb90681c0fdb70b30a78233145f,1.12,1.5,eligible
+sphinx-doc__sphinx-8721,1,3,1,1,3,1,1,3,4.819,4.541,False,sphinx-doc__sphinx-7590,82ef497a8c88f0f6e50d84520e7276bfbf65025d,3.5,3.1,failed controls
+sympy__sympy-20428,1,154,1,1,154,0,1,154,16.341,19.344,True,sympy__sympy-16597,c0e85160406f9bf2bcaa2992138587668a1cd0bc,1.8,1.5,eligible
+sympy__sympy-14248,2,433,1,0,391,1,0,391,13.806,11.389,False,sympy__sympy-13091,9986b38181cdd556a3f3411e553864f11912244e,1.1,1.1,failed controls
+pytest-dev__pytest-7521,2,125,1,0,0,1,0,0,1.162,0.903,False,pytest-dev__pytest-5787,41d211c24a6781843b174379d6d6538f5c17adb9,6.0,5.1,failed controls
+pytest-dev__pytest-7324,3,58,1,0,0,1,0,0,1.094,0.767,False,pytest-dev__pytest-5787,19ad5889353c7f5f2b65cc2acd346b7a9e95dfcd,5.4,5.1,failed controls
+sympy__sympy-19346,1,40,1,1,40,1,1,40,4.941,3.821,False,sympy__sympy-16597,94fb720696f5f5d12bad8bc813699fd696afd2fb,1.7,1.5,failed controls
+pytest-dev__pytest-8399,1,59,1,0,0,1,0,0,1.827,1.262,False,pytest-dev__pytest-10356,6e7dc8bac831cd8cf7a53b08efa366bd84f0c0fe,6.3,7.2,failed controls
+sympy__sympy-15875,1,80,1,1,80,0,1,80,9.191,7.183,True,sympy__sympy-16597,b506169ad727ee39cb3d60c8b3ff5e315d443d8e,1.4,1.5,eligible
+sympy__sympy-19637,1,40,1,1,40,1,1,40,4.136,2.761,False,sympy__sympy-16597,63f8f465d48559fecb4e4bf3c48b75bf15a3e0ef,1.7,1.5,failed controls

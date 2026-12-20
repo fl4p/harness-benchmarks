@@ -1,0 +1,202 @@
+{
+  "separate": {
+    "revision": "3b4b403",
+    "module": "coss_dslib",
+    "issue": "Export Coss, Crss and Ciss independently from export_row. Withhold only the affected curve on anchor failure. Shared chart rejection must propagate its reasons to each curve. For subpixel Crss on a linear axis use a table-anchor offset.",
+    "public": [
+      "test_linear_axis_tiny_crss_uses_anchor_as_curve_offset",
+      "test_crss_rejection_does_not_withhold_coss_or_ciss"
+    ],
+    "hidden": [
+      "test_shared_chart_rejection_is_reported_per_curve",
+      "test_valid_chart_passes_with_dslib_triples"
+    ],
+    "alternate": null
+  },
+  "pairs": {
+    "revision": "595918d",
+    "module": "coss_dslib",
+    "issue": "Add optional Ciss pairs to export_row with the anchor knot and zero-voltage hold. Reject a missing or inconsistent Ciss anchor independently of the Coss/Crss triple, with missing_ciss_anchor or ciss_anchor_mismatch reasons. Mark Ciss chart_rejected if the chart fails.",
+    "public": [
+      "test_valid_chart_also_exports_ciss_pairs",
+      "test_ciss_anchor_mismatch_withholds_ciss_but_not_triple"
+    ],
+    "hidden": [
+      "test_missing_ciss_anchor_rejects_ciss_not_absent",
+      "test_rejected_chart_marks_ciss_chart_rejected"
+    ],
+    "alternate": null
+  },
+  "below": {
+    "revision": "5f31a5d",
+    "module": "finder_review_blockers",
+    "issue": "Recover short titles below their chart frames, allowing intervening axis labels. Support below_only. Only infer a page convention from titles below at least two distinct frames. Keep legacy above-frame behavior otherwise and handle captions squeezed between plots.",
+    "public": [
+      "test_frame_bound_caption_below_skips_nearer_axis_label",
+      "test_below_convention_suppresses_unclaimed_above_frame"
+    ],
+    "hidden": [
+      "test_axis_fallback_page_does_not_claim_title_above_next_frame",
+      "test_one_below_caption_preserves_legacy_above_direction",
+      "test_two_below_titles_on_one_frame_do_not_establish_direction",
+      "test_tight_below_frame_caption_prefers_preceding_frame"
+    ],
+    "alternate": null
+  },
+  "decay": {
+    "revision": "6e354cb",
+    "module": "capacitance_served_curve_resolution",
+    "issue": "Extend unresolved_anchor_traces with optional served minima. On linear axes use the smaller of the anchor and served minimum to test the existing resolution threshold, retaining the anchor fallback and existing log behavior.",
+    "public": [
+      "test_the_known_bad_case_is_now_caught",
+      "test_a_genuinely_resolvable_trace_is_untouched"
+    ],
+    "hidden": [
+      "test_anchor_alone_would_have_missed_it",
+      "test_a_sub_pixel_anchor_is_still_caught_without_a_served_curve",
+      "test_verdict_is_monotone_as_the_curve_decays",
+      "test_log_axis_still_returns_empty",
+      "test_the_threshold_is_the_documented_one"
+    ],
+    "alternate": null
+  },
+  "gutter": {
+    "revision": "75a4359",
+    "module": "capacitance_ocr_axis_ladder",
+    "issue": "Repair an OCR decade ladder even with a stray rotated title digit farther left. Keep non-ladder words intact, refuse contradicting in-column digits and retain the existing minimum evidence rule.",
+    "public": [
+      "test_rotated_title_noise_does_not_block_aligned_infineon_ladder",
+      "test_two_agreeing_anchors_rewrite_the_whole_ladder"
+    ],
+    "hidden": [
+      "test_in_column_numeric_noise_still_refuses_repair",
+      "test_single_anchor_is_not_enough_evidence",
+      "test_contradicting_anchors_refuse"
+    ],
+    "alternate": [
+      0,
+      [
+        [
+          "30.0, 170.0, 34.0",
+          "27.0, 170.0, 31.0"
+        ],
+        [
+          "\"2\"",
+          "\"3\""
+        ]
+      ]
+    ]
+  },
+  "right": {
+    "revision": "7f893fe",
+    "module": "capacitance_plot_box_open_right",
+    "issue": "Recover a missing right frame in find_capacitance_plot_box from repeated aligned horizontal line ends with top and bottom support. Preserve the other three coordinates and refuse weak interior-only evidence.",
+    "public": [
+      "test_common_grid_row_endpoint_extends_occluded_right_frame",
+      "test_interior_rows_without_top_bottom_support_do_not_extend"
+    ],
+    "hidden": [],
+    "alternate": [
+      0,
+      [
+        [
+          "680",
+          "660"
+        ],
+        [
+          "682",
+          "662"
+        ]
+      ]
+    ]
+  },
+  "neighbour": {
+    "revision": "c0e8d68",
+    "module": "gate_charge_neighbour_axis",
+    "issue": "Keep gate-charge y labels local to the plot. A distant column cannot substitute for an unreadable axis. Keep the plot’s own labels with a loose provisional frame and support both sides.",
+    "public": [
+      "test_loose_provisional_frame_can_recover_its_own_axis",
+      "test_remote_column_alone_is_not_promoted_to_this_plot_axis"
+    ],
+    "hidden": [
+      "test_own_column_wins_even_with_fewer_labels",
+      "test_right_hand_axis_is_measured_against_the_right_frame_edge",
+      "test_single_column_charts_are_unchanged"
+    ],
+    "alternate": [
+      1,
+      [
+        [
+          "379.0",
+          "371.0"
+        ]
+      ]
+    ]
+  },
+  "rise": {
+    "revision": "c6bf80e",
+    "module": "mosfet_capacitance",
+    "issue": "Refuse capacitance traces when value_rise_fraction exceeds 0.05. Use the existing suspect verdict and report each offending trace. Keep small rises and decreasing curves valid.",
+    "public": [
+      "test_rising_trace_is_unphysical_and_refuses",
+      "test_small_low_v_rise_within_tolerance_passes"
+    ],
+    "hidden": [],
+    "alternate": [
+      0,
+      [
+        [
+          "-0.30",
+          "0.051"
+        ],
+        [
+          "0.22,",
+          "0.05,"
+        ],
+        [
+          "0.22}",
+          "0.05}"
+        ],
+        [
+          "Coss_rises",
+          "Ciss_rises"
+        ]
+      ]
+    ]
+  },
+  "light": {
+    "revision": "f3ebb37",
+    "module": "gridline_anchor",
+    "issue": "Add an optional ink_threshold to grid anchoring for low-contrast rules. Preserve default refusal and existing registration accuracy. Honor intermediate thresholds, too.",
+    "public": [
+      "test_default_threshold_refuses_the_light_rules",
+      "test_raised_threshold_anchors_on_them"
+    ],
+    "hidden": [
+      "test_x_ticks_calibrate_onto_gridlines_not_labels",
+      "test_frame_is_anchored_at_its_centre"
+    ],
+    "alternate": [
+      1,
+      [
+        [
+          "235",
+          "225"
+        ]
+      ]
+    ]
+  },
+  "plateau": {
+    "revision": "ba7a2a1",
+    "module": "gate_charge_ocr",
+    "issue": "Implement _repair_narrow_plateau_branch_excursion to suppress a short crossing and return on a flat gate-charge plateau, including multiple smaller excursions in either direction. Keep rising segments intact.",
+    "public": [
+      "test_narrow_plateau_crossing_excursion_is_repaired",
+      "test_real_rising_segment_is_not_flattened_as_crossing_excursion"
+    ],
+    "hidden": [
+      "test_multiple_small_crossing_excursions_are_repaired_in_both_directions"
+    ],
+    "alternate": null
+  }
+}

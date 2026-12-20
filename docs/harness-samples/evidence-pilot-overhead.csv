@@ -1,0 +1,14 @@
+kind,task,arm,requests,metered,known_usd
+interrupted,pytest-dev__pytest-8365,both,12,11,0.007010046
+interrupted,pytest-dev__pytest-8365,evidence,20,19,0.014563518
+interrupted,pytest-dev__pytest-7352,evidence,6,5,0.002107332
+interrupted,sphinx-doc__sphinx-8202,both,5,4,0.001713828
+interrupted,matplotlib__matplotlib-24265,evidence,44,43,0.042281184
+interrupted,pylint-dev__pylint-8281,both,10,9,0.006541332
+interrupted,sphinx-doc__sphinx-8202,both,19,18,0.013946376
+interrupted,matplotlib__matplotlib-24265,evidence,26,25,0.025204596
+interrupted,sympy__sympy-19016,both,8,7,0.005323878
+interrupted,sympy__sympy-19016,evidence,6,5,0.003513324
+smoke,astropy__astropy-12825,both,2,2,0.000176904
+smoke,astropy__astropy-12825,evidence,2,2,0.00046494
+smoke,astropy__astropy-12825,review,2,2,0.000344196

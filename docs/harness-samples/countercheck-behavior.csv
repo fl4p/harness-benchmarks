@@ -1,0 +1,5 @@
+task,patch,warnings_default,warnings_off,warnings_on,rc
+sphinx-doc__sphinx-7760,initial,1,0,1,0
+sphinx-doc__sphinx-7760,reference,0,0,1,0
+sphinx-doc__sphinx-7760,ordinary,1,0,1,0
+sphinx-doc__sphinx-7760,probe,0,0,1,0

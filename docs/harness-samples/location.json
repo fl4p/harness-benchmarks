@@ -1,0 +1,2989 @@
+{
+  "plan": {
+    "schedule": [
+      [
+        "django__django-11999",
+        "paths",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-13449",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-14531",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-21379",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12708",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12325",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-14976",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-13837",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-11400",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-12155",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20154",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-16032",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-20438",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-15957",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-18211",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-17630",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-23262",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-14007",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13128",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-13121",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-14053",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-24213",
+        "paths",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "lines",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12965",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "lines",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-12489",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21930",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-24661",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-20801",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-20590",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-17318",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-21612",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-19783",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12262",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-15103",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-13449",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-12489",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-17630",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20438",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20801",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-14531",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-14053",
+        "stock",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-17318",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-11400",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-15103",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-20590",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-12155",
+        "lines",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-12708",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-19783",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-18211",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-24661",
+        "paths",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-13128",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21379",
+        "lines",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-15957",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-23262",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12262",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-16032",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13121",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-24213",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-20154",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-14976",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12965",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21612",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13837",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-12325",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-14007",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-21930",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-11999",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-20801",
+        "paths",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-16032",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-24661",
+        "lines",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20154",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-15103",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-21379",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13449",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-19783",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-14531",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12965",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-24213",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-23262",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-11400",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-12262",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-17630",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-13121",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-14976",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12325",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-12708",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-12155",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-21930",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-15957",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-18211",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-20590",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21612",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-12489",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-17318",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-11999",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-13837",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-14053",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "lines",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-14007",
+        "paths",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20438",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13128",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-23262",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-14531",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21612",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-17318",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-14976",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-12965",
+        "lines",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-21379",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-20438",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-18211",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-15103",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-12489",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-19783",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-13449",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20590",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "lines",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-11400",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-16032",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-12262",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-24213",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-13837",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-12155",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-12708",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-17630",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-20154",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-14053",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-24661",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12325",
+        "paths",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "paths",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-15957",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-13128",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-20801",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-11999",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-21930",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-14007",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13121",
+        "stock",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-13449",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-17318",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20590",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-11400",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-15103",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-19783",
+        "paths",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-14053",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-15957",
+        "stock",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-20801",
+        "lines",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-23262",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-13128",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-11999",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-18211",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-12708",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-24213",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-24661",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-21930",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-21379",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-13121",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12965",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-12155",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-12262",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12325",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-14531",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-12489",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-13837",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-20154",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-17630",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-16032",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-14007",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-14976",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-20438",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21612",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-15103",
+        "stock",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-6202",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-20154",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-18211",
+        "stock",
+        "high"
+      ],
+      [
+        "django__django-13449",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10673",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-14531",
+        "stock",
+        "low"
+      ],
+      [
+        "pytest-dev__pytest-10051",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-11999",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8593",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12155",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-21379",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8551",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8459",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-21930",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-7748",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-19783",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-12489",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12325",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-20438",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-24213",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-12965",
+        "paths",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-7205",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-13128",
+        "stock",
+        "low"
+      ],
+      [
+        "sympy__sympy-20801",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9602",
+        "stock",
+        "high"
+      ],
+      [
+        "sympy__sympy-17630",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-16032",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-20590",
+        "stock",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9229",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-14976",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8035",
+        "lines",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-9658",
+        "paths",
+        "low"
+      ],
+      [
+        "sympy__sympy-21612",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-9673",
+        "lines",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-10466",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-15957",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13837",
+        "stock",
+        "high"
+      ],
+      [
+        "pytest-dev__pytest-5840",
+        "lines",
+        "low"
+      ],
+      [
+        "sympy__sympy-23262",
+        "lines",
+        "high"
+      ],
+      [
+        "sympy__sympy-24661",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-7757",
+        "paths",
+        "high"
+      ],
+      [
+        "sphinx-doc__sphinx-8638",
+        "paths",
+        "high"
+      ],
+      [
+        "django__django-11400",
+        "lines",
+        "high"
+      ],
+      [
+        "django__django-14053",
+        "stock",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-10449",
+        "stock",
+        "low"
+      ],
+      [
+        "django__django-14007",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-12262",
+        "lines",
+        "low"
+      ],
+      [
+        "django__django-12708",
+        "paths",
+        "low"
+      ],
+      [
+        "django__django-13121",
+        "paths",
+        "high"
+      ],
+      [
+        "sympy__sympy-17318",
+        "paths",
+        "low"
+      ],
+      [
+        "sphinx-doc__sphinx-8548",
+        "stock",
+        "high"
+      ]
+    ],
+    "panel": "location",
+    "seed": 191219,
+    "cohorts": {
+      "django__django-11400": "original",
+      "django__django-11999": "original",
+      "django__django-12155": "original",
+      "django__django-12262": "original",
+      "django__django-12325": "original",
+      "django__django-12708": "original",
+      "django__django-12965": "original",
+      "django__django-13121": "original",
+      "django__django-13128": "original",
+      "django__django-13449": "original",
+      "django__django-13837": "original",
+      "django__django-14007": "original",
+      "django__django-14053": "original",
+      "django__django-15103": "original",
+      "django__django-16032": "original",
+      "pytest-dev__pytest-5840": "original",
+      "pytest-dev__pytest-7205": "original",
+      "pytest-dev__pytest-10051": "original",
+      "sphinx-doc__sphinx-7748": "original",
+      "sphinx-doc__sphinx-7757": "original",
+      "sphinx-doc__sphinx-8548": "original",
+      "sphinx-doc__sphinx-8551": "original",
+      "sphinx-doc__sphinx-8593": "original",
+      "sphinx-doc__sphinx-8638": "original",
+      "sphinx-doc__sphinx-9229": "original",
+      "sphinx-doc__sphinx-9658": "original",
+      "sphinx-doc__sphinx-10673": "original",
+      "sympy__sympy-12489": "original",
+      "sympy__sympy-14531": "original",
+      "sympy__sympy-17318": "original",
+      "sympy__sympy-17630": "original",
+      "sympy__sympy-19783": "original",
+      "sympy__sympy-20154": "original",
+      "sympy__sympy-20438": "original",
+      "sympy__sympy-20590": "original",
+      "sympy__sympy-21930": "original",
+      "django__django-15957": "fresh",
+      "pytest-dev__pytest-6202": "fresh",
+      "sphinx-doc__sphinx-10449": "fresh",
+      "sphinx-doc__sphinx-10466": "fresh",
+      "sphinx-doc__sphinx-8035": "fresh",
+      "sphinx-doc__sphinx-8459": "fresh",
+      "sphinx-doc__sphinx-9602": "fresh",
+      "sphinx-doc__sphinx-9673": "fresh",
+      "sympy__sympy-14976": "fresh",
+      "sympy__sympy-18211": "fresh",
+      "sympy__sympy-20801": "fresh",
+      "sympy__sympy-21379": "fresh",
+      "sympy__sympy-21612": "fresh",
+      "sympy__sympy-23262": "fresh",
+      "sympy__sympy-24213": "fresh",
+      "sympy__sympy-24661": "fresh"
+    },
+    "controls": {
+      "original": "f592fd43829a65815c22063d91537c0986ff04a3bbdd7b5af0b83c3baed9ecb2",
+      "fresh": "1ad8006c65a1afa411f49ceebd411ccaf601b063cd59bc678f514037920cca1c"
+    },
+    "hashes": {
+      "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+      "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+      "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+      "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+      "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+      "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+      "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+      "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+      "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+      "boundary_run.py": "02a26c77fe403f3d8cfaa8db428a494946610ee7c585e019265af36945d6e7b7",
+      "repair_effort.py": "c2441c24082d6fc7fa8269e0a18621cf412f9d64873350d6ce3b014787a84f39",
+      "boundary_cases.json": "69d98a53bdbbf1de9871dcd9542fe64d4bebbb3b8733e5b5694f04e60d9efc46",
+      "boundary_grade.py": "5da76259bbc2303aba54a649f719ffe77b19ff9763b8d0f4aab5b46dd877b53e",
+      "boundary_route.py": "1ceedc46da89e76205f8f3b34c2656bfe40411fbf8d6e3bf772d67a57ab29f77",
+      "focus_run.py": "e78bc9ba5b07fe674940cba4de9a669c54509f5fddc01a066ff3266d36c0ead5",
+      "location_search.py": "4a7f215823c10df47c6503175b2325d1ac961cd87adf3e32ba4a76ee02c96c7c",
+      "location_prepare.py": "3f939ddbb0a843ce6a3322c83b4d801d7820d93d44f33b9f55c5165168107c61",
+      "location_run.py": "435cfafb476c8eee19d84830f9fd36f294cc47914d0c34b1e4e6b0631377f6e2",
+      "location_design.py": "1343055f91cba9c3fe5e0676fd1021f6867bc99a077789c3e18e64d1b299da17",
+      "bundle_run.py": "3cb8d59a7301203eabdc5cf1ebda9ae5f5dd5cf8147bd430c97edaeb51c825c7",
+      "freehand_client.py": "ee23c50662556773bbff1a037d01d618c914f23dc7724f5c07d9c1bd7874decb"
+    },
+    "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+    "prompt": "compact-both",
+    "timeout": 900,
+    "primary": [
+      "high",
+      "stock",
+      "paths",
+      "usd_per_pass"
+    ],
+    "index": "1d74b65d077ca23c1fca35ce258c356382f350fa911b48de51133c7f67b48e8c",
+    "locations": {
+      "django__django-11400": {
+        "receipt": "efaa42527bf9f2e77355e646a0d0e8f0230cfadfcb3994b8676a1defacd5ed40",
+        "query": "3add264d5b3fc0e287b7bfe3c5b1179263d4a811de6caeb2a739b918bb049a21",
+        "base": "1f8382d34d54061eddc41df6994e20ee38c60907",
+        "search_ms": 1313,
+        "cold_ms": 16073,
+        "ranked": [
+          "django/contrib/admin/filters.py",
+          "django/contrib/admin/options.py",
+          "django/contrib/admin/__init__.py"
+        ],
+        "anchors": [
+          419,
+          542,
+          7
+        ],
+        "prompts": {
+          "stock": "2225634829a03a6833caa0f3f00719eb5c4e130865e4495b44784cef2fbbcba4",
+          "paths": "703e3695643a4be1cab547e136811c071639756504e55ff1b104ad923d4c82c7",
+          "lines": "59cb1de0ab8c269d85edb04415d67256341fae3d38f267c63d95d64e76e853c6"
+        }
+      },
+      "django__django-11999": {
+        "receipt": "77ae588a53c58c71bb975935e1451031bb2d5e1c04ea88776beafca964e4668f",
+        "query": "5c317d46980d58d2ca75a9fb2c1af025e27357abd4dcd5ea37d4b2dcd8bcd63c",
+        "base": "84633905273fc916e3d17883810d9969c03f73c2",
+        "search_ms": 592,
+        "cold_ms": 14084,
+        "ranked": [
+          "django/db/models/fields/__init__.py",
+          "django/contrib/gis/gdal/datasource.py",
+          "django/contrib/flatpages/models.py"
+        ],
+        "anchors": [
+          968,
+          14,
+          35
+        ],
+        "prompts": {
+          "stock": "2cfa23e2d1699d26682df72565c143c52c8ff79a267bf65baf5b7f38eb7a4e33",
+          "paths": "ab580f0df251ce27aeaaa26c2ed35c7227d57ea52b2fce5df57121ce52c0cb55",
+          "lines": "025a58cb4940b136af15b9192cfaa68ae33fd9aa51aa2ed3a9973ca42c31b774"
+        }
+      },
+      "django__django-12155": {
+        "receipt": "22526ecae78467495fb0f8e89968db67cd472677d53ab3c54f509c97a40ade5b",
+        "query": "9f32a4a285f49a0f7005c54b76bcfa9d413dcf203ccc4e6f03bdb5bd89f537a4",
+        "base": "e8fcdaad5c428878d0a5d6ba820d957013f75595",
+        "search_ms": 837,
+        "cold_ms": 15253,
+        "ranked": [
+          "django/contrib/admindocs/utils.py",
+          "django/template/defaultfilters.py",
+          "django/contrib/gis/gdal/raster/band.py"
+        ],
+        "anchors": [
+          37,
+          181,
+          107
+        ],
+        "prompts": {
+          "stock": "98889262e23bbb96f911aa179157010335194451ffbed7c6b049afba42a29b31",
+          "paths": "9e8215c97c1d4b286468ff6b477abb6651a721178cd1d55381cc74246faefde9",
+          "lines": "bc0cc5eb5fa5300f49b23449bcb0fafbd8666db393f47367874a1d5a7ef8a3ea"
+        }
+      },
+      "django__django-12262": {
+        "receipt": "0904a1f29c748d08bdd1fb161d44e41983b54827067a7af836a4ee1ec7121492",
+        "query": "eb0c9b99667bc7666a6ff518747eaa71c6d392f727583d3f90cabe5cf4afe994",
+        "base": "69331bb851c34f05bc77e9fc24020fe6908b9cd5",
+        "search_ms": 449,
+        "cold_ms": 14606,
+        "ranked": [
+          "django/template/library.py",
+          "django/template/defaulttags.py",
+          "django/template/base.py"
+        ],
+        "anchors": [
+          105,
+          808,
+          45
+        ],
+        "prompts": {
+          "stock": "a1d104772e7e012a3bc9c9fd7316d09f944097aabf1207dd8c7e45a43c0d459a",
+          "paths": "c76046d14510622a3c3522e6ffed9bbb0454ac713cf8edced9c81dace9574447",
+          "lines": "4afda549ad10148f9f161cee994df51da9508469e1d6b5786cd5126b1bf5e0b5"
+        }
+      },
+      "django__django-12325": {
+        "receipt": "57034dccbf6b97a4201d2767b0ff88dc64e349c1d2e83399123bbb74629a81fb",
+        "query": "8f920ccb5f6169fecd052cc74e6c0149701d063e78802c8f33d585a69bb18c02",
+        "base": "29c126bb349526b5f1cd78facbe9f25906f18563",
+        "search_ms": 666,
+        "cold_ms": 13834,
+        "ranked": [
+          "django/db/models/fields/related.py",
+          "django/db/models/deletion.py",
+          "django/db/models/fields/reverse_related.py"
+        ],
+        "anchors": [
+          994,
+          32,
+          38
+        ],
+        "prompts": {
+          "stock": "42b05bfc43e8a2666656307f0f928d1a16767a867c72ef5d6b09cc82702da536",
+          "paths": "6a2a2e7458127b4e3c1fc0f52d4b6ffccccfda2109ff579a3fddf17b1fd95855",
+          "lines": "7a4ae428734b9c67f5fa0b3b3ad9ad24221c1f789f2162c5544a3371e1c7160f"
+        }
+      },
+      "django__django-12708": {
+        "receipt": "e2853fcc2a8e335d5b1ddea42b6199682231caede940a9bb41535e814410e776",
+        "query": "773681998993eff75a3b69f04821e4e8683f89cfffdee38f19fe11cb3c7a98be",
+        "base": "447980e72ac01da1594dd3373a03ba40b7ee6f80",
+        "search_ms": 685,
+        "cold_ms": 17559,
+        "ranked": [
+          "django/db/backends/base/schema.py",
+          "django/db/backends/sqlite3/schema.py",
+          "django/db/models/base.py"
+        ],
+        "anchors": [
+          402,
+          227,
+          1545
+        ],
+        "prompts": {
+          "stock": "8d03b982bc29289911c85f4ea995f02ef42f7859f0f2e2df5ea4345c74de42c2",
+          "paths": "3a73679f4cbdddacc4f6a5024574b34bdbb500df291e3ff4ba7a037a4bcb59fb",
+          "lines": "acf2c562991c3d664298fb763a677b2972c6c7bc0c2f7676fc93cc3c3d1b973d"
+        }
+      },
+      "django__django-12965": {
+        "receipt": "defbed7868ddfe2bcb33bcf6c85a437ea8c89f22b66b38583f07e6efa9b7615a",
+        "query": "254dbca011ff2803abe568573c62adfd5da9fe84910faf0ad79554fec9254d7b",
+        "base": "437196da9a386bd4cc62b0ce3f2de4aba468613d",
+        "search_ms": 1614,
+        "cold_ms": 19707,
+        "ranked": [
+          "django/db/models/query.py",
+          "django/db/models/sql/compiler.py",
+          "django/db/models/sql/query.py"
+        ],
+        "anchors": [
+          724,
+          152,
+          1777
+        ],
+        "prompts": {
+          "stock": "23a8030d88db0281a7b1c4c14481b4cbbe3a39910123e96442f75f7706ee3907",
+          "paths": "d2b8f61aa648f7ac036bb61b25bca912fcd0358b25a903a7dd767913e05fde52",
+          "lines": "62f71eebe1297367c749cfdf98189388a6463e140b51bb4491c69b896056291b"
+        }
+      },
+      "django__django-13121": {
+        "receipt": "9bc191a6aa84e1e08b0ba2d07fa2e0603b4b81379b60743c01e4d86ea690f54b",
+        "query": "37a34c2a2b342e01d020f528d940358d465faa6f1c427f0f2a855a1d7d768f45",
+        "base": "ec5aa2161d8015a3fe57dcbbfe14200cd18f0a16",
+        "search_ms": 1713,
+        "cold_ms": 21698,
+        "ranked": [
+          "django/db/models/query.py",
+          "django/db/models/sql/compiler.py",
+          "django/db/backends/base/operations.py"
+        ],
+        "anchors": [
+          1303,
+          1109,
+          581
+        ],
+        "prompts": {
+          "stock": "15968a350c05281ab78ff5bfcf2691906f5a6f935863f054f7eb26effb462513",
+          "paths": "67f38c5a03f434c8204f0d61e3c082ffb650e8f63c324267821d433370406cf2",
+          "lines": "cc9958f1c25469e9bc9322b8e9fa8f1b6aaa0f6d19c69aadeb363d024adfe2e5"
+        }
+      },
+      "django__django-13128": {
+        "receipt": "91b5f10ef035c842c13baf22a257ac63e6d37dfd4b108906b82d2715843548df",
+        "query": "d05584e584d668d3bc05dac8dc889140cbec5336c30912ddf99cb5fc0f8f9716",
+        "base": "2d67222472f80f251607ae1b720527afceba06ad",
+        "search_ms": 832,
+        "cold_ms": 16500,
+        "ranked": [
+          "django/db/models/expressions.py",
+          "django/db/models/fields/__init__.py",
+          "django/db/models/functions/datetime.py"
+        ],
+        "anchors": [
+          848,
+          1527,
+          6
+        ],
+        "prompts": {
+          "stock": "a17c199093d0580df4d5593d1da8b7b57b25acf84673a14d40d5960f18453899",
+          "paths": "a4784c726366c2277aa733175d261bce032a69f52677311eb32ea8308b9fc6de",
+          "lines": "d7ecca2f6eefebddc2dcc334075333f9a080fd3e1c9051b5c80d086990763cee"
+        }
+      },
+      "django__django-13449": {
+        "receipt": "a7bad8011311536bd1dec349bc3da7c4e4124c929531e21a37ec65d9152d28e9",
+        "query": "b082782316bb4c8f2899f9f31d81edd84d4ded60ed7627073f56014db30da0d9",
+        "base": "2a55431a5678af52f669ffe7dff3dd0bd21727f8",
+        "search_ms": 703,
+        "cold_ms": 17028,
+        "ranked": [
+          "django/db/backends/utils.py",
+          "django/db/models/query.py",
+          "django/db/models/expressions.py"
+        ],
+        "anchors": [
+          77,
+          1301,
+          1256
+        ],
+        "prompts": {
+          "stock": "ea9df417a5e935703b599d4c76bbe43bfa7af66e5770cf4e3900fc3359882f81",
+          "paths": "aa438963558e2a538939612a80629bdac2ace0888b4f0aad64c80d0188f9d306",
+          "lines": "813fccbfd4776b7c3bec51fb52fd2abd808e92756dd6d83060856a94a5c82148"
+        }
+      },
+      "django__django-13837": {
+        "receipt": "65776c306d14ccb9b253fbbd1add75c63dff9fde699627c5e851d84e99ef1e1f",
+        "query": "34e44d1cfd0354cf9ed68afafef69789c59418e2ea0620e23b6402522a2ae4ac",
+        "base": "415f50298f97fb17f841a9df38d995ccf347dfcc",
+        "search_ms": 862,
+        "cold_ms": 17245,
+        "ranked": [
+          "django/utils/autoreload.py",
+          "django/core/management/__init__.py",
+          "django/core/management/commands/makemessages.py"
+        ],
+        "anchors": [
+          213,
+          191,
+          647
+        ],
+        "prompts": {
+          "stock": "994bfdb9a9e202d73530ab0b19a5b82f2981175f0e7ac8493cabf6daec16df25",
+          "paths": "be9471c5019ddc81a510ad0f0a39634da829a30cc019b5b226a1b8055fde6dd5",
+          "lines": "c9b4340dd00d909f7c0d9e2674dbcee7ad797a06870ef861bc9f243875396afe"
+        }
+      },
+      "django__django-14007": {
+        "receipt": "bc2de601382d713ef6de436339a97ff287ec660ee5dfafd3129d49775b29a3cf",
+        "query": "61950a482ff12ae94f13cdf0032eeb04986240655411db0358161491ad853e0a",
+        "base": "619f26d2895d121854b1bed1b535d42b722e2eba",
+        "search_ms": 1078,
+        "cold_ms": 20894,
+        "ranked": [
+          "django/db/models/fields/__init__.py",
+          "django/db/models/query.py",
+          "django/contrib/gis/db/models/fields.py"
+        ],
+        "anchors": [
+          2539,
+          463,
+          365
+        ],
+        "prompts": {
+          "stock": "eb29834ca462796b9793fcbb7cfd70e58e228dfbf40e3d5be4c02574f6d44ec0",
+          "paths": "1ffd5882f07c584e037feea511fc10958dc769572022c305bae6f87218d8a603",
+          "lines": "d46fc76ca54d7981693c65a532ab61229c69419aac471ab51013b1b64ee058f8"
+        }
+      },
+      "django__django-14053": {
+        "receipt": "f11e8e4458eb8da88f5cc0fe83d714350f37c76733265fd383cfd350b8869aae",
+        "query": "cca208480bfc81085f4ca0bf64ee24023dbc67f90016f0f45790b5b6170683b8",
+        "base": "179ee13eb37348cd87169a198aec18fedccc8668",
+        "search_ms": 1975,
+        "cold_ms": 21346,
+        "ranked": [
+          "django/contrib/staticfiles/storage.py",
+          "django/contrib/staticfiles/management/commands/collectstatic.py",
+          "django/utils/autoreload.py"
+        ],
+        "anchors": [
+          44,
+          86,
+          281
+        ],
+        "prompts": {
+          "stock": "c1cfd9f11ff8579ea6b6c174e94fd35676ea8e5ed943c9f1c9009ef76fb40177",
+          "paths": "184418d181d77c44e6e5b679554ed7b8e2191457d90a449db3b4a86d514413be",
+          "lines": "e61ae9efca2fb823d37fc297d4e8d496eec857deeb685122642b3943c9901c5d"
+        }
+      },
+      "django__django-15103": {
+        "receipt": "4c4067f9670a8d8411aaf2484fa6cafefcb2ae86bc6488f1ba1c7441eb452f7d",
+        "query": "34eeb1884ba091d5ef043989c3516cae61b057232f28bbf2d341c5cf670b2f84",
+        "base": "dd528cb2cefc0db8b91a7ff0a2bc87305b976597",
+        "search_ms": 1123,
+        "cold_ms": 18412,
+        "ranked": [
+          "django/utils/html.py",
+          "django/template/defaultfilters.py",
+          "django/views/csrf.py"
+        ],
+        "anchors": [
+          64,
+          86,
+          117
+        ],
+        "prompts": {
+          "stock": "4dc426679046ed66953a14a60218b77c66ba866bbb2a4f1e4d303a3cc553dd9f",
+          "paths": "cae1c7583fc0f3a58ecee59c4ad5787c3f470330032aadf603562059fa4692a2",
+          "lines": "aa48fef2e81df442bb193581ebd66c76caf0958d7c30f32810813d822c3c377a"
+        }
+      },
+      "django__django-15957": {
+        "receipt": "821558e85665aa6990289e46f92657678c861c8e8e34e83318f78a589e1e7985",
+        "query": "676a7fa58acee1293e62f431bfea0ddd001785e0efd2051bb50d7314027e9213",
+        "base": "f387d024fc75569d2a4a338bfda76cc2f328f627",
+        "search_ms": 778,
+        "cold_ms": 16069,
+        "ranked": [
+          "django/db/models/query.py",
+          "django/db/models/sql/query.py",
+          "django/template/defaulttags.py"
+        ],
+        "anchors": [
+          2142,
+          618,
+          1167
+        ],
+        "prompts": {
+          "stock": "82060b2d63de567a659dc128ee125d43b012add299cae2c0c689290898e8038c",
+          "paths": "7a1ce4fafa9d83aead102a4846b1d2e5d1400831c633004e2782234c49f379dc",
+          "lines": "67fa99a787f3e22ab3322b9adfdebd8d95a33f07ba166ef623b20af68b3902e1"
+        }
+      },
+      "django__django-16032": {
+        "receipt": "be30a21f8bfa55fe26b4711205a1dc8a150e75987fe27178ff252d91ce878f1e",
+        "query": "a6962d82b41042e5d8c3ddd56535e25107582436685e7ab9efc78b0da6df86c1",
+        "base": "0c3981eb5094419fe200eb46c71b5376a2266166",
+        "search_ms": 1093,
+        "cold_ms": 17907,
+        "ranked": [
+          "django/db/models/query.py",
+          "django/db/models/sql/query.py",
+          "django/db/models/sql/compiler.py"
+        ],
+        "anchors": [
+          1578,
+          2158,
+          97
+        ],
+        "prompts": {
+          "stock": "99ccfaf76c8d88826446fd42977976fa2145f415f0c71fa857b341f039451dbf",
+          "paths": "7cb1687302941ba806908b27aa27e7f0e0b32994463c1703f33f29200b5f2300",
+          "lines": "ec750c41f51112feb14bcd64dfe7ffc5f547da927dee508e058ac6b6cdb5bc46"
+        }
+      },
+      "pytest-dev__pytest-10051": {
+        "receipt": "23af4854fe46055d0fddc79d884cf901ecfa5bf3384f6e59328be7b6196db1ad",
+        "query": "c8f618a73662951809b75d56e2f6743203138a82223c2a963e6de26f2fa3199c",
+        "base": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+        "search_ms": 238,
+        "cold_ms": 11414,
+        "ranked": [
+          "src/_pytest/logging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/junitxml.py"
+        ],
+        "anchors": [
+          388,
+          73,
+          7
+        ],
+        "prompts": {
+          "stock": "3f6a3a59b00237e8fc04d97070c8707c469dc77ecd5487b002887ec5fc2bbd84",
+          "paths": "a2a0096fe10f7b3e8d0aad772a042d0c6bd371447c5ccad6e7bbcf335ffe81de",
+          "lines": "2152eeb6c28a978fa917686388a0d1d11e63f985e659f6a6748a14dc8f40db8e"
+        }
+      },
+      "pytest-dev__pytest-5840": {
+        "receipt": "9c8df055f61b6da669a69fee1a35624e2b9e85f6e798309e0fbd8af846181e0b",
+        "query": "20d9cc3dd4114c8bc9f5eb76bb16d3c50ff8826b8c106119be6c3cf4ed01f398",
+        "base": "73c5b7f4b11a81e971f7d1bb18072e06a87060f4",
+        "search_ms": 420,
+        "cold_ms": 11507,
+        "ranked": [
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/main.py",
+          "src/_pytest/python.py"
+        ],
+        "anchors": [
+          64,
+          619,
+          530
+        ],
+        "prompts": {
+          "stock": "d531c7e309bd63b84b503314299be2284be7f2b06d4017aed87622a988dc4bf4",
+          "paths": "d021a9789dafcea910cccbd0c49abc5a17dd028b30c98bc77a30f60e59d9a30b",
+          "lines": "5f2cf9ed099992b201cfa07d007deace6d06d81d2307885c46ba4edd8641fcd1"
+        }
+      },
+      "pytest-dev__pytest-6202": {
+        "receipt": "7c1b1aeecef0e181e7d83436911eb498fcecfaf6037d176dd8a0f062581ee16d",
+        "query": "5a155e2295b1a561c0bb815941a93974af85fe064020a90a98d80a10930867bc",
+        "base": "3a668ea6ff24b0c8f00498c3144c63bac561d925",
+        "search_ms": 399,
+        "cold_ms": 11718,
+        "ranked": [
+          "src/_pytest/python.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/terminal.py"
+        ],
+        "anchors": [
+          271,
+          274,
+          285
+        ],
+        "prompts": {
+          "stock": "8b7087859a2e664b255663d1939db8d1ecec0f27e55cd41c6ddfb29adfd5ab32",
+          "paths": "4c9b953aac89992b27cd1b41b1604230ac9fd3b2f555c7a4f778eb6a0640ea81",
+          "lines": "ce494f2821b2069a5f15abb6bfedb188f7159cd32dfcad0d4e992ee7751e042d"
+        }
+      },
+      "pytest-dev__pytest-7205": {
+        "receipt": "8b80f44814a7eaed31559bc5d00b2fc87025f8a6b576ddba6cd678682bb7e442",
+        "query": "088371cacf194b0c57058002e7701c7ce885d7c4548fa25d6757305fc33d7ed1",
+        "base": "5e7f1ab4bf58e473e5d7f878eb2b499d7deabd29",
+        "search_ms": 379,
+        "cold_ms": 12080,
+        "ranked": [
+          "src/_pytest/fixtures.py",
+          "src/_pytest/setuponly.py",
+          "src/_pytest/runner.py"
+        ],
+        "anchors": [
+          524,
+          46,
+          253
+        ],
+        "prompts": {
+          "stock": "7ef2d997dbe33c1aa31e6f64739ce73df20f06e6e0d13cffb69d372c00f42760",
+          "paths": "2f8e4e6607cfe4dbacd750df1f4a1b2542d78c71f8dc87102fcd06d97f550e64",
+          "lines": "6602822707b4dd52bab2c7a56a65c5a5f7c15639969ddb5b3183bd42cc42f56e"
+        }
+      },
+      "sphinx-doc__sphinx-10449": {
+        "receipt": "b9993ddb2127497e29da20f1b025db94cf7df22d36f063b17bb46223b5d07fe5",
+        "query": "0183a0fabfe0276a52a424fc3c303ad3d0b8b8f67c0ecdfaa6fdaed36028ae66",
+        "base": "36367765fe780f962bba861bf368a765380bbc68",
+        "search_ms": 392,
+        "cold_ms": 12746,
+        "ranked": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py"
+        ],
+        "anchors": [
+          231,
+          910,
+          428
+        ],
+        "prompts": {
+          "stock": "39ffef3b22becd36670f968305e008e949b1801816920c4ceaa598cebad67964",
+          "paths": "ac1fa801dc52cf7ccc6f229520fd4f8dd6c75cc7e5d8388e0297b9a09cfb0e59",
+          "lines": "a95e093855bf5998e48fb04f6ceea9c48d6958b46d5f09ccc56528b2844345bc"
+        }
+      },
+      "sphinx-doc__sphinx-10466": {
+        "receipt": "06fb780e47414aa8152b74718b923b3f296acf43d082718a6483899196c4e954",
+        "query": "78f4344e3d2bd2d617628d3b78ad561a400fc79d5c2c9f4269e3b32f907bd4cb",
+        "base": "cab2d93076d0cca7c53fac885f927dde3e2a5fec",
+        "search_ms": 670,
+        "cold_ms": 13746,
+        "ranked": [
+          "sphinx/builders/gettext.py",
+          "sphinx/application.py",
+          "sphinx/locale/__init__.py"
+        ],
+        "anchors": [
+          33,
+          318,
+          219
+        ],
+        "prompts": {
+          "stock": "2b49fc842139dc7edb6d59744c1dcf2ac532d290bea63edf4c776c6bc1d8782a",
+          "paths": "478c755e92f3a5054a19cb252e2c82bf64cd6426b5573c486457ea0656ce943a",
+          "lines": "f2a1a9aedc726d77f99dc9f19c80cac27996ad99d15611a88556bc6267e339f3"
+        }
+      },
+      "sphinx-doc__sphinx-10673": {
+        "receipt": "f78cfb3d3834fe911f521d38da1a772b4f2789af8355ff570d17f506ea88abab",
+        "query": "f455450f1dbed1a4b75c2bcd97f9147d124b866223283f6287bd09ce6eab7d8e",
+        "base": "f35d2a6cc726f97d0e859ca7a0e1729f7da8a6c8",
+        "search_ms": 698,
+        "cold_ms": 14134,
+        "ranked": [
+          "sphinx/builders/html/__init__.py",
+          "sphinx/environment/adapters/toctree.py",
+          "sphinx/builders/_epub_base.py"
+        ],
+        "anchors": [
+          523,
+          173,
+          452
+        ],
+        "prompts": {
+          "stock": "cc7cbe23a8cd9acd579cc39d67bc41927be7e49133ac325ea955621a301af1ad",
+          "paths": "2f78fbda68a07ae7a67818740e11abade089735307f4a89e2d250d586fa627bd",
+          "lines": "6a98d363e558360c5d2b09aeba8a58311e648d6111fde7fa48a548305ef48350"
+        }
+      },
+      "sphinx-doc__sphinx-7748": {
+        "receipt": "72772c24148a10202da70f9ff6b3920ec51632d4c31a089892d62862863ae1c0",
+        "query": "8d2fa20fad9e7875f1cfb475ed77cbdea0daee392ce09045da39a7468b6e1c99",
+        "base": "9988d5ce267bf0df4791770b469431b1fb00dcdd",
+        "search_ms": 308,
+        "cold_ms": 12494,
+        "ranked": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/pycode/parser.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ],
+        "anchors": [
+          1085,
+          176,
+          388
+        ],
+        "prompts": {
+          "stock": "113c7a99b2f31f58434238df09ea16e1b0fca4ac996267ca558dfb4167fd03a8",
+          "paths": "3d49f77e5cd6180ae0a5396586397350ba2c5e33459edf789c9aa9266474459d",
+          "lines": "9f20f84504e17a55a51b05936f231f8a30de9bea3b620d0e888a636fc82390f6"
+        }
+      },
+      "sphinx-doc__sphinx-7757": {
+        "receipt": "aeea042b3d60cdf09099c0a1a241d34eb15b7452d845ce92b4cd74b691a8d815",
+        "query": "3f43b5effb6183c93b07ad0706394845cec8f7306b6fad5d9b60b531bad2328d",
+        "base": "212fd67b9f0b4fae6a7c3501fdf1a9a5b2801329",
+        "search_ms": 265,
+        "cold_ms": 11627,
+        "ranked": [
+          "sphinx/application.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ],
+        "anchors": [
+          503,
+          50,
+          52
+        ],
+        "prompts": {
+          "stock": "bdac77103a8f82a8c20c7555e0f09845722f1db72424295d75f2692a4febd6b7",
+          "paths": "c5dbb5aad1911995466bd9064bd3dfe9acbef7ad4a3d1869432bdfcb5bec08a9",
+          "lines": "e95a297f00c1109b65cf1ed878d335d08c25945e486a01125cfbea3a87f196aa"
+        }
+      },
+      "sphinx-doc__sphinx-8035": {
+        "receipt": "5379d70a647066826e3ad2099b832f6acf3397cc7084d39d3753872bdddccab0",
+        "query": "9960c2dd48b9675a179b60d4f9ad656c08cf4c9929417d8f245d58e5a3d43825",
+        "base": "5e6da19f0e44a0ae83944fb6ce18f18f781e1a6e",
+        "search_ms": 195,
+        "cold_ms": 11415,
+        "ranked": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/apidoc.py"
+        ],
+        "anchors": [
+          565,
+          77,
+          136
+        ],
+        "prompts": {
+          "stock": "e31d900d979ed1aab3be3587b7eea52b1ceec48bc70de318942ee5e56aec192d",
+          "paths": "38855657036f8d905f7ca2789f7bf17397d055053378b5b128a15790b61ff6ea",
+          "lines": "50a37740ac9ba37045434a1d9a222ca622268dc6995d49bc53e886c3e9531c56"
+        }
+      },
+      "sphinx-doc__sphinx-8459": {
+        "receipt": "5ebf8ce51774ea757edb77bf3b94e7871ff7291e79ac4af7a9578fc6229cbc23",
+        "query": "5a7af99001528e86ff4d88a9bf03e4b87b08c1c4907ef4230d6dfa05a3375018",
+        "base": "68aa4fb29e7dfe521749e1e14f750d7afabb3481",
+        "search_ms": 264,
+        "cold_ms": 11979,
+        "ranked": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ],
+        "anchors": [
+          1247,
+          43,
+          24
+        ],
+        "prompts": {
+          "stock": "e258a274610e3e581efa947f921214cb30330ec4a57059bc02f76c4a59099934",
+          "paths": "b362d6ef5198c3aca5a35fdb43fe56a690e9107ac1f52989f29ee1860c52825c",
+          "lines": "0e5968d5e596716d6d9cee8818c8bcde2b1bf1adb651d73479d7bf630b96990a"
+        }
+      },
+      "sphinx-doc__sphinx-8548": {
+        "receipt": "56f93e4164d62c02a8d97a71882ae08105728b430c0841d61aa4074dd8e1c896",
+        "query": "f0c8a912cffb03b9d6346146e11cf044329280bfe2a193fd9e46980b193cffb0",
+        "base": "dd1615c59dc6fff633e27dbb3861f2d27e1fb976",
+        "search_ms": 202,
+        "cold_ms": 11559,
+        "ranked": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/importer.py",
+          "sphinx/ext/apidoc.py"
+        ],
+        "anchors": [
+          970,
+          238,
+          45
+        ],
+        "prompts": {
+          "stock": "1adbcf8a4465844b00ce90cb7bccb8b73dfde7341a8dbb2af5f0b47d677c378b",
+          "paths": "23ed7cdbc4d94230687c33cc85d4c1fd2bc4a724a3005bb5e93251aafe943f52",
+          "lines": "56619f183b2047f5874baa087e8609f56b01e7ca6e7347533624dcd510663dc2"
+        }
+      },
+      "sphinx-doc__sphinx-8551": {
+        "receipt": "a5bb8e4db512234a61562d3b6853c275b86c7945b750b15acc6d0c5b270031cd",
+        "query": "59b1b15138bca3802f81a94c49ced00a098c6dc015474f0a7c06967bc623d7b6",
+        "base": "57ed10c68057c96491acbd3e62254ccfaf9e3861",
+        "search_ms": 249,
+        "cold_ms": 11815,
+        "ranked": [
+          "sphinx/domains/python.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/domains/std.py"
+        ],
+        "anchors": [
+          1308,
+          325,
+          129
+        ],
+        "prompts": {
+          "stock": "4fe20f2a602523c30b9dc4f9874ad39cd7d698dfa51e64a4720906074c1e5a23",
+          "paths": "586bf3e2223a535bd213932b8a4832ffde0ee49f30bd4c394aa55bce9dc7bf7e",
+          "lines": "b3277cf70b8bf64f2e0c3b59e138d9161c7ab1cdb3db41470ad0d9dbafe84325"
+        }
+      },
+      "sphinx-doc__sphinx-8593": {
+        "receipt": "6c6fdaeaaadf35569c68232555bb47e4ea7a8db040ba2494e6e48b2208fe2784",
+        "query": "d7a0b222ecda2268846b70d86cee54c8162748aacb047519b2e657c3c18dc962",
+        "base": "07983a5a8704ad91ae855218ecbda1c8598200ca",
+        "search_ms": 585,
+        "cold_ms": 12639,
+        "ranked": [
+          "sphinx/application.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ],
+        "anchors": [
+          1061,
+          245,
+          735
+        ],
+        "prompts": {
+          "stock": "601fac1180f40611cf109476738c2aa1598fce9b299b655d3a2de2dc329b1e75",
+          "paths": "600d6e00feddecbda9ea432f4379e1702921e1aa78c81f09fa474fffd8d3f0cc",
+          "lines": "d9de3cc7482ffc699fb470a2c43c1935dbcd9876642f9bda6066946110ceb76e"
+        }
+      },
+      "sphinx-doc__sphinx-8638": {
+        "receipt": "afb4b056ad92596f3673b91880be86c63b4d109f485f95d0d807176a84705fad",
+        "query": "bcfbf8c2f2b843cf3892b3ec7af0762b44dbf3e9d2d0ed45b4024391108a3677",
+        "base": "4b452338f914d4f6b54704222d70ae8a746e3db5",
+        "search_ms": 210,
+        "cold_ms": 11972,
+        "ranked": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ],
+        "anchors": [
+          204,
+          230,
+          2221
+        ],
+        "prompts": {
+          "stock": "5d908ded59d5b119d0e323d9845cb23dc2a003e31c1916b47c0bf3c6c34e59a1",
+          "paths": "be2586510fd96d32ff7083cdd8ac46ccd9b86f6ed078f8cce7a87721c560e5f6",
+          "lines": "f6a78d80c6dc3a803ff5c594c59ce878cbdc7c554c98bc1637883ebbee212e75"
+        }
+      },
+      "sphinx-doc__sphinx-9229": {
+        "receipt": "0c3d444f543ec90f6aa0fc6010ee4266fe94b482562362fcfe275fdb8c2bc963",
+        "query": "b7113d548cb7ce3722699857d638d2acf607a5547ab13feaff1272d633d15e58",
+        "base": "876fa81e0a038cda466925b85ccf6c5452e0f685",
+        "search_ms": 553,
+        "cold_ms": 13355,
+        "ranked": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ],
+        "anchors": [
+          43,
+          669,
+          316
+        ],
+        "prompts": {
+          "stock": "e26a18bfb49def66c7954860c8a5479a6900129a30073c98a6bd2cc07945faed",
+          "paths": "98cc2a5dd97caa4c2389a98653a14bf3887be6079272cfdaa5b95ca3e220eea4",
+          "lines": "25f2bcd7ee736eb9bc133d0fe79703fb40623e1fd3b0c84987bb32f0560daaca"
+        }
+      },
+      "sphinx-doc__sphinx-9602": {
+        "receipt": "6458f089fca387f857c158187d62d5861b8fe3aa05023fbb1eba2354713b9935",
+        "query": "dd03477a6034e20a46578ea1168ac36ca4bf5b3029673575f08af9083884dec2",
+        "base": "6c38f68dae221e8cfc70c137974b8b88bd3baaab",
+        "search_ms": 347,
+        "cold_ms": 12156,
+        "ranked": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py"
+        ],
+        "anchors": [
+          2362,
+          202,
+          275
+        ],
+        "prompts": {
+          "stock": "ccfe9f9a1fe324adb2d56a773e464f7f20ac14d13d809386bb886f506841745f",
+          "paths": "55bd0edb67ed42b2be12d9e4887be758bda6c8f538630be8d4e6d03d5c1442a9",
+          "lines": "bec84700a22d46dc1b2debf2248961212e2eb76f6dcc940a289cae1565744e99"
+        }
+      },
+      "sphinx-doc__sphinx-9658": {
+        "receipt": "0e078f89c8840df3b61e32c790418f622bbc4870c08cba65ec4f627aa7c070e5",
+        "query": "fb174fdfb25bda6b0b338bd0dec7c6d01dc5e3eddde6cf5baf8b7f95c59400db",
+        "base": "232dbe41c5250eb7d559d40438c4743483e95f15",
+        "search_ms": 172,
+        "cold_ms": 11206,
+        "ranked": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ],
+        "anchors": [
+          275,
+          202,
+          316
+        ],
+        "prompts": {
+          "stock": "bd01ce0c3daaef1f7b0558fc1e62f6ca3d50c4ff3a9c80943feda52ad72e5043",
+          "paths": "ad03f42ef0a3f457c2f0c487a26538035525e1b6c81026154b4cbef907a9b538",
+          "lines": "d930b2e7bcd7185e0002e2258118eb647055bd3d505aab5ebb65fc6680fa5c05"
+        }
+      },
+      "sphinx-doc__sphinx-9673": {
+        "receipt": "0e5da667e2908215ed89e7de01f54c0b9282cb03345085503415c2f0bffa7791",
+        "query": "7926d944c30024620395f3792e0585e9f9105999c2de9d57269a75f648dc5b2b",
+        "base": "5fb51fb1467dc5eea7505402c3c5d9b378d3b441",
+        "search_ms": 239,
+        "cold_ms": 11644,
+        "ranked": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ],
+        "anchors": [
+          15,
+          2815,
+          329
+        ],
+        "prompts": {
+          "stock": "1ed93cfdffcb1a75afb724f0dbcdb1be9c10ec8efbe3ee9f5fd5803928f4770c",
+          "paths": "d25a5194d692172fa6ad8df89a28819597fc1800e62f86a61e61996c564f7c92",
+          "lines": "a057b0f9ecbe37d2c5f7b55cbc6974352f371a013fc0e9e90068e8c79f94c5f5"
+        }
+      },
+      "sympy__sympy-12489": {
+        "receipt": "fcf88ca564cfdcbf74fcb8907aaa96daec4f34d2ef555bb250b67579e1b1f9e4",
+        "query": "33f4a1134633597866883bbd4ac04b3642fda8ae680822b1c44d5a5e82b8ce28",
+        "base": "aa9780761ad8c3c0f68beeef3a0ce5caac9e100b",
+        "search_ms": 464,
+        "cold_ms": 11888,
+        "ranked": [
+          "sympy/combinatorics/permutations.py",
+          "sympy/combinatorics/perm_groups.py",
+          "sympy/combinatorics/polyhedron.py"
+        ],
+        "anchors": [
+          928,
+          22,
+          459
+        ],
+        "prompts": {
+          "stock": "9504be67ea16ad3971c37795847589e1b9a535a6190e965cab745d2120a6c151",
+          "paths": "fe029ae1cbf7510d0640781bf769d69aed832d4c24b86151d7f8275e3dca0b71",
+          "lines": "d3f2538ba24701b75db93debb971e14e75da1b1322ab22583a17ac62f40a6b2a"
+        }
+      },
+      "sympy__sympy-14531": {
+        "receipt": "2306a86eb631653a1d7197da1eac9e11098ceb279e4a5ca28401aeb46493efdd",
+        "query": "8cf843dcf782552dff92511ba20491f033530e49ebbf1594db04bef5a60ada92",
+        "base": "205da797006360fc629110937e39a19c9561313e",
+        "search_ms": 449,
+        "cold_ms": 11648,
+        "ranked": [
+          "sympy/printing/str.py",
+          "sympy/integrals/rubi/parsetools/parse.py",
+          "sympy/matrices/matrices.py"
+        ],
+        "anchors": [
+          807,
+          269,
+          1679
+        ],
+        "prompts": {
+          "stock": "69dbe81492fbf2f81a4a0437cfee3b1ed0f3183915d16cf29fed0c8e6b7c9574",
+          "paths": "7a2b8d765762d8329f5ae43d98ce3516c3402e19881886fbe3befe8fdd338449",
+          "lines": "6bc0ef687cf245e36593c16c5c9d664d90524bc517bcbb181ca473af80e6fd4a"
+        }
+      },
+      "sympy__sympy-14976": {
+        "receipt": "0adef7ffa0b688d6f491ec43e8e7fb7a02661f45adfe477b1a0f8bc2a30832f3",
+        "query": "3c0d98bb2098e4b8be846f95279696c6ab55e3ab5f22f05c946c0af281f81bda",
+        "base": "9cbea134220b0b951587e11b63e2c832c7246cbc",
+        "search_ms": 662,
+        "cold_ms": 13120,
+        "ranked": [
+          "sympy/solvers/solvers.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/plotting/experimental_lambdify.py"
+        ],
+        "anchors": [
+          2758,
+          166,
+          174
+        ],
+        "prompts": {
+          "stock": "50cfa7f6ed16c318eb57161501ed056b64e806a3b7b60bcb57e248c3b2bda200",
+          "paths": "e2f9936c8533ffac1009b406f313569008bc21a2ade4789deeb64d6c35498500",
+          "lines": "7ee676f5e1bbcd75cd6f4012ad586abb6a2190e52627833a95a2bf449ddbda96"
+        }
+      },
+      "sympy__sympy-17318": {
+        "receipt": "d9e68853767b935e2254790d372497eca5f6069e8a776b30233c4fdf98e56fc6",
+        "query": "8a310f20c7a096a6254d15f08997beaed275576879e726690cc2a8de13e47e3c",
+        "base": "d4e0231b08147337745dcf601e62de7eefe2fb2d",
+        "search_ms": 1228,
+        "cold_ms": 13686,
+        "ranked": [
+          "sympy/simplify/sqrtdenest.py",
+          "sympy/simplify/radsimp.py",
+          "sympy/simplify/simplify.py"
+        ],
+        "anchors": [
+          222,
+          1103,
+          867
+        ],
+        "prompts": {
+          "stock": "b4c8d4533a6a18518c11218b12b88cd05fbcd18cf7f3dad612f7e002bc2ed937",
+          "paths": "768e8a365faca76b1b07d3b0c2d3af5076c115a793836d361cb0d985ff2b1623",
+          "lines": "cea4bf03fdabfe9f2df1c85a647f0cdcf3edf28de5b9ce2c5adeaf82a2e80f6f"
+        }
+      },
+      "sympy__sympy-17630": {
+        "receipt": "b1b2b95caa3b46c7ffe2044cc679cc87d8c76dfce1a93def9b63028fd59863a8",
+        "query": "1edfd6e1183bb765b9186e8d8fdfe541d80ef44766baf7b722b7626235719599",
+        "base": "58e78209c8577b9890e957b624466e5beed7eb08",
+        "search_ms": 622,
+        "cold_ms": 12142,
+        "ranked": [
+          "sympy/matrices/expressions/blockmatrix.py",
+          "sympy/strategies/core.py",
+          "sympy/matrices/expressions/matexpr.py"
+        ],
+        "anchors": [
+          164,
+          10,
+          932
+        ],
+        "prompts": {
+          "stock": "e89407784cad3b680cd3648e4070e58d6cf0b1cdc4574c87be4ebecbbd93e8b1",
+          "paths": "31ff849ba401d7862b063d99edf2397095234404b001587258d57e531f703f1e",
+          "lines": "c4b2b68bce609aaf1d393a6dffb81c8c9453299c640fb81d8c4ce7ef6aa8e001"
+        }
+      },
+      "sympy__sympy-18211": {
+        "receipt": "8592fad6530c89ecd6260a5fc409daf182cf2b2877169b8d6b9957b8c4739e58",
+        "query": "e2e6d8d8bb9ce663b29aaccb73683ba91e87ceb98a7d613750de91f2d4b245a5",
+        "base": "b4f1aa3540fe68d078d76e78ba59d022dd6df39f",
+        "search_ms": 905,
+        "cold_ms": 13266,
+        "ranked": [
+          "sympy/solvers/solveset.py",
+          "sympy/sets/conditionset.py",
+          "sympy/calculus/util.py"
+        ],
+        "anchors": [
+          1262,
+          21,
+          74
+        ],
+        "prompts": {
+          "stock": "a38a20d1e78328156f0e38021db285c0965dd3f7118d5c66e43d45778b62da58",
+          "paths": "e851cd4aa6af0b1a5c4a9cd82e87eb1fc4e141200a23e0765ab0a9ea38fdd0e7",
+          "lines": "f04abbbbbd42ac14ab09382c77c88068081f13047228afca6ff021b7b28db30c"
+        }
+      },
+      "sympy__sympy-19783": {
+        "receipt": "5f11d05d2bcec022b5e70dd35f0091010e091c31c46cd8188879b9340613cb71",
+        "query": "6c701bb3840d26e89d9d3fef6d91d7d72ba7ed68cf6c2347f8d5c2eb275425c5",
+        "base": "586a43201d0357e92e8c93548d69a9f42bf548f4",
+        "search_ms": 684,
+        "cold_ms": 12547,
+        "ranked": [
+          "sympy/physics/quantum/operator.py",
+          "sympy/physics/secondquant.py",
+          "sympy/physics/quantum/boson.py"
+        ],
+        "anchors": [
+          249,
+          83,
+          5
+        ],
+        "prompts": {
+          "stock": "248df5ddcfced9384a9ebd8940aa46a3ee2a78abd97b46aa75d58ce911f54dc9",
+          "paths": "feb9877065f6a1ad4d857d115523608f10f6dd6fd34f9437aaf146d061744a5f",
+          "lines": "0118a60eebe57f2916356ffa1930b689c09fd362bc7786647c306c5b68399352"
+        }
+      },
+      "sympy__sympy-20154": {
+        "receipt": "11993b44eb2d8654497d4dd595dfde2b72af2d3f45c603d20dba26dc762cef5b",
+        "query": "16cda9e1dbc96941a98fa2f54a1545709b1a3aefe133b20841f69d6391bef6dd",
+        "base": "bdb49c4abfb35554a3c8ce761696ffff3bb837fe",
+        "search_ms": 724,
+        "cold_ms": 12530,
+        "ranked": [
+          "sympy/utilities/iterables.py",
+          "sympy/utilities/enumerative.py",
+          "sympy/solvers/diophantine/diophantine.py"
+        ],
+        "anchors": [
+          1696,
+          524,
+          3241
+        ],
+        "prompts": {
+          "stock": "b9c2b88eaab1c617a873e8a617677aea3ee924535e8f01d643a1f3c327fc7697",
+          "paths": "cb1f07bbd6708b0fe49e35958be03a7df1fe92a5aa54b4735b8e5e60a6a6e8e6",
+          "lines": "f198b2af0b6cfc03253182503cab0f1787b4fbe812de84301faba25ca52aeb99"
+        }
+      },
+      "sympy__sympy-20438": {
+        "receipt": "e941f6a2cc00cf6c1fb17e1af7e7f4586eb39f1380ee361c72dd331ec961341e",
+        "query": "ab48dc1dc9b89443d93044930f964e8d4dfe25706fceb03dddf2295c060d339a",
+        "base": "33b47e4bd60e2302e42616141e76285038b724d6",
+        "search_ms": 639,
+        "cold_ms": 12558,
+        "ranked": [
+          "sympy/sets/sets.py",
+          "sympy/core/relational.py",
+          "sympy/logic/boolalg.py"
+        ],
+        "anchors": [
+          349,
+          303,
+          432
+        ],
+        "prompts": {
+          "stock": "ec20d78c5cdef60f944f111b98c11c8a68b28a3a03607487e87a82cdc87e1ea1",
+          "paths": "8418a8b9f31c9ddd180a10a525f8eedd36effaa85b1697c0035900f4e823b467",
+          "lines": "f921626eefa16adbb6ab820966b27225bb45664e114976c5c44a1b05c61636ce"
+        }
+      },
+      "sympy__sympy-20590": {
+        "receipt": "799b3d0d684ef770f8a2b352d322ba864c7a657f28cd8f9793bf1ae1d94fbc96",
+        "query": "e2f8e16a69eabf97334f7852f8675d8d470ef7a3e990ab484c6427bd7ad9ff52",
+        "base": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+        "search_ms": 846,
+        "cold_ms": 13857,
+        "ranked": [
+          "sympy/utilities/lambdify.py",
+          "sympy/core/function.py",
+          "sympy/codegen/ast.py"
+        ],
+        "anchors": [
+          137,
+          910,
+          1406
+        ],
+        "prompts": {
+          "stock": "d82d58cf01b1ce7027f812ebb0e293d633b4198e9c2bcef95065d812bed85119",
+          "paths": "c18e4d3dcc4b443c2b819329c34c0e073c4e456bade4231e6ea64413b88c32a0",
+          "lines": "9ee0fe3f855bc5bc095337af382c4ab4c70a81e454983ca118dd0ac9f3caaab3"
+        }
+      },
+      "sympy__sympy-20801": {
+        "receipt": "956dac1a49e33455287b438d5575681358ac862869d37486d862c41d3da555dd",
+        "query": "d97c4296d41c2a7cdf87b6e2de16dd10a5755318d9bde720c8677b8787c20ec3",
+        "base": "e11d3fed782146eebbffdc9ced0364b223b84b6c",
+        "search_ms": 592,
+        "cold_ms": 12106,
+        "ranked": [
+          "sympy/utilities/codegen.py",
+          "sympy/combinatorics/permutations.py",
+          "sympy/core/basic.py"
+        ],
+        "anchors": [
+          2168,
+          2815,
+          350
+        ],
+        "prompts": {
+          "stock": "185dd5c7992d30d6aa0147587cac8448d1813ed222a5fd70fa2f503583e5278c",
+          "paths": "8cf5435642f0e10f163f0d6b11516442d144ca8739e57fbb5cb0c69f62b62b3d",
+          "lines": "25864ad970a6fd17abcdcb5f82d1d81131ed6ac707a0e84b105015d1937e2ba0"
+        }
+      },
+      "sympy__sympy-21379": {
+        "receipt": "aee5a1efcd7c62456559213f6cffa7203800d3d09d6c6f76dcfe745e8e9f8eaf",
+        "query": "e199bb269f9d7eedd813b73859ebc266bbf9180ba44e93fee83257f13a7b3c38",
+        "base": "624217179aaf8d094e6ff75b7493ad1ee47599b0",
+        "search_ms": 829,
+        "cold_ms": 12568,
+        "ranked": [
+          "sympy/polys/rootoftools.py",
+          "sympy/solvers/solveset.py",
+          "sympy/core/function.py"
+        ],
+        "anchors": [
+          758,
+          530,
+          2108
+        ],
+        "prompts": {
+          "stock": "ed7a5c27b0b7671fe254a77ad9bddfb7f912c506cbbffb7f059eca7ae4fb6c9b",
+          "paths": "b59a05e07d2101835cb98a12b47e692657f0c72908ba5ae726951128861038f1",
+          "lines": "e7ab2fb2891612aede51f4d6e9dd30a3c183612472ec41b43475b962ea59e43b"
+        }
+      },
+      "sympy__sympy-21612": {
+        "receipt": "386f87c9a4bfb5c488f158ec2ad919331917bc68c7665a4afcdf0f9f41730dd3",
+        "query": "657b0dc782c25c6b54593dac7ccb7c4aaa95bd6da6e1a87b2e4b778f86d29b99",
+        "base": "b4777fdcef467b7132c055f8ac2c9a5059e6a145",
+        "search_ms": 669,
+        "cold_ms": 12365,
+        "ranked": [
+          "sympy/parsing/latex/_parse_latex_antlr.py",
+          "sympy/parsing/latex/__init__.py",
+          "sympy/printing/latex.py"
+        ],
+        "anchors": [
+          61,
+          7,
+          2745
+        ],
+        "prompts": {
+          "stock": "fb3023cb794bbee3e49ce976fef87a151d65b2f67be46ead8ce0d2e051497059",
+          "paths": "f61d0a465ca53bd16b40af3eb3212041bd944668db4e6d7ecd2370fe81a77498",
+          "lines": "893b8e5c2de34473137e97db8b49a7f30fc712611239e5c03f3bed422dfe5ed6"
+        }
+      },
+      "sympy__sympy-21930": {
+        "receipt": "264784fd346ea6cc468e9e22b5ab6b1a2927b0c2c074a45f7eb8db3d4c3d9d2d",
+        "query": "867fbad616cdb7324c99258b4bd7ad7f6b4a2fb66f7945b669f9ae279ad38535",
+        "base": "de446c6d85f633271dfec1452f6f28ea783e293f",
+        "search_ms": 634,
+        "cold_ms": 12345,
+        "ranked": [
+          "sympy/physics/secondquant.py",
+          "sympy/interactive/printing.py",
+          "sympy/combinatorics/permutations.py"
+        ],
+        "anchors": [
+          1657,
+          339,
+          2215
+        ],
+        "prompts": {
+          "stock": "be3a5d9f485958b5d44ac98dc494ffbb6f4ece3d979cd68fbf8b1e455cf9bfe0",
+          "paths": "7cf0ef3c1f12c5a5da4874bd6177948e6e711bf9d308057b2796ff8c3e99a4b0",
+          "lines": "f3db198aef4d02283840e70545a6a10c1f97bc18f85bbb23b0d28b4b926c4162"
+        }
+      },
+      "sympy__sympy-23262": {
+        "receipt": "2b6054f7ec5d77113f3171bbab69cef73a2e40d8e8740a661e19b71e0b658658",
+        "query": "c0c0ac5aecba195d382f82e1b5d1519cc8053e29b967bdc2805137079c9fd3b7",
+        "base": "fdc707f73a65a429935c01532cd3970d3355eab6",
+        "search_ms": 880,
+        "cold_ms": 12831,
+        "ranked": [
+          "sympy/utilities/lambdify.py",
+          "sympy/plotting/experimental_lambdify.py",
+          "sympy/solvers/solvers.py"
+        ],
+        "anchors": [
+          636,
+          149,
+          49
+        ],
+        "prompts": {
+          "stock": "f7666b64b7fbb23c1ff97e7bd1093997ff0fffc392e641c67c37a87a3871dd00",
+          "paths": "3b94023aa0e6895500deecdc37d545351fcea76202acf8e96618e50856ba9bbb",
+          "lines": "21ef74ef667f960e39663030861f5f5adf9e51dba57792a54d81cc0042ba25b2"
+        }
+      },
+      "sympy__sympy-24213": {
+        "receipt": "725e40a44fd0d6c9cf815f63e82d382ce4489c0c88a7715f792cb88cc4e1cb77",
+        "query": "643ce391df54dc5676bb5ccb2bc1f1a1963be8b0f54cee9bc816a1fe1ca2310b",
+        "base": "e8c22f6eac7314be8d92590bfff92ced79ee03e2",
+        "search_ms": 799,
+        "cold_ms": 12681,
+        "ranked": [
+          "sympy/physics/units/quantities.py",
+          "sympy/physics/units/dimensions.py",
+          "sympy/physics/units/systems/si.py"
+        ],
+        "anchors": [
+          198,
+          40,
+          125
+        ],
+        "prompts": {
+          "stock": "3453b0ab033a106a6c66b351a06823769c725cbe4d09997ca41fb31c2e5cf21e",
+          "paths": "714d7e4a25c87c8bb9abaae259df382c4c8dbfb8a9a72d7f7cb56f411eac3b68",
+          "lines": "40e60bd51c6fb738676fc254f9276f0806a759a65089217f2d5b837b175117c6"
+        }
+      },
+      "sympy__sympy-24661": {
+        "receipt": "06f4b131b84f8d528482bbeacafd7e4f19ea388c9233b757014c540971909103",
+        "query": "6d2fd3a85268058e45ba93bb541d2addc5f70c2995aacea9c9193cfffbb51d4f",
+        "base": "a36caf5c74fe654cedc488e8a8a05fad388f8406",
+        "search_ms": 529,
+        "cold_ms": 12176,
+        "ranked": [
+          "sympy/parsing/sympy_parser.py",
+          "sympy/parsing/ast_parser.py",
+          "sympy/core/sympify.py"
+        ],
+        "anchors": [
+          911,
+          64,
+          495
+        ],
+        "prompts": {
+          "stock": "153f3af81479c58af85725d479d945715956f2035a28b59113e06a61c247f412",
+          "paths": "5e304586aee7ad665f00e609ba2fb8410587166817d8ddbf0acb443ed217e2f0",
+          "lines": "1c009a5a1413581b6b0b5a5956453cd9098ee0edaac4b3721f925f427164c28e"
+        }
+      }
+    }
+  },
+  "targets": {
+    "django__django-11400": [
+      "django/contrib/admin/filters.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/reverse_related.py"
+    ],
+    "django__django-11999": [
+      "django/db/models/fields/__init__.py"
+    ],
+    "django__django-12155": [
+      "django/contrib/admindocs/utils.py",
+      "django/contrib/admindocs/views.py"
+    ],
+    "django__django-12262": [
+      "django/template/library.py"
+    ],
+    "django__django-12325": [
+      "django/db/models/base.py",
+      "django/db/models/options.py"
+    ],
+    "django__django-12708": [
+      "django/db/backends/base/schema.py"
+    ],
+    "django__django-12965": [
+      "django/db/models/sql/compiler.py"
+    ],
+    "django__django-13121": [
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/sqlite3/operations.py",
+      "django/db/models/expressions.py"
+    ],
+    "django__django-13128": [
+      "django/db/models/expressions.py"
+    ],
+    "django__django-13449": [
+      "django/db/models/expressions.py"
+    ],
+    "django__django-13837": [
+      "django/utils/autoreload.py"
+    ],
+    "django__django-14007": [
+      "django/db/models/sql/compiler.py"
+    ],
+    "django__django-14053": [
+      "django/contrib/staticfiles/storage.py"
+    ],
+    "django__django-15103": [
+      "django/template/defaultfilters.py",
+      "django/utils/html.py"
+    ],
+    "django__django-15957": [
+      "django/db/models/fields/related_descriptors.py"
+    ],
+    "django__django-16032": [
+      "django/db/models/fields/related_lookups.py",
+      "django/db/models/sql/query.py"
+    ],
+    "pytest-dev__pytest-10051": [
+      "src/_pytest/logging.py"
+    ],
+    "pytest-dev__pytest-5840": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/pathlib.py"
+    ],
+    "pytest-dev__pytest-6202": [
+      "src/_pytest/python.py"
+    ],
+    "pytest-dev__pytest-7205": [
+      "src/_pytest/setuponly.py"
+    ],
+    "sphinx-doc__sphinx-10449": [
+      "sphinx/ext/autodoc/typehints.py"
+    ],
+    "sphinx-doc__sphinx-10466": [
+      "sphinx/builders/gettext.py"
+    ],
+    "sphinx-doc__sphinx-10673": [
+      "sphinx/directives/other.py",
+      "sphinx/environment/adapters/toctree.py",
+      "sphinx/environment/collectors/toctree.py"
+    ],
+    "sphinx-doc__sphinx-7748": [
+      "sphinx/ext/autodoc/__init__.py"
+    ],
+    "sphinx-doc__sphinx-7757": [
+      "sphinx/util/inspect.py"
+    ],
+    "sphinx-doc__sphinx-8035": [
+      "sphinx/ext/autodoc/__init__.py"
+    ],
+    "sphinx-doc__sphinx-8459": [
+      "sphinx/ext/autodoc/typehints.py"
+    ],
+    "sphinx-doc__sphinx-8548": [
+      "sphinx/ext/autodoc/__init__.py",
+      "sphinx/ext/autodoc/importer.py"
+    ],
+    "sphinx-doc__sphinx-8551": [
+      "sphinx/domains/python.py",
+      "sphinx/util/docfields.py"
+    ],
+    "sphinx-doc__sphinx-8593": [
+      "sphinx/ext/autodoc/__init__.py",
+      "sphinx/ext/autodoc/importer.py"
+    ],
+    "sphinx-doc__sphinx-8638": [
+      "sphinx/domains/python.py"
+    ],
+    "sphinx-doc__sphinx-9229": [
+      "sphinx/ext/autodoc/__init__.py"
+    ],
+    "sphinx-doc__sphinx-9602": [
+      "sphinx/domains/python.py"
+    ],
+    "sphinx-doc__sphinx-9658": [
+      "sphinx/ext/autodoc/mock.py"
+    ],
+    "sphinx-doc__sphinx-9673": [
+      "sphinx/ext/autodoc/typehints.py"
+    ],
+    "sympy__sympy-12489": [
+      "sympy/combinatorics/permutations.py"
+    ],
+    "sympy__sympy-14531": [
+      "sympy/printing/str.py"
+    ],
+    "sympy__sympy-14976": [
+      "sympy/printing/pycode.py"
+    ],
+    "sympy__sympy-17318": [
+      "sympy/simplify/radsimp.py",
+      "sympy/simplify/sqrtdenest.py"
+    ],
+    "sympy__sympy-17630": [
+      "sympy/matrices/expressions/matexpr.py"
+    ],
+    "sympy__sympy-18211": [
+      "sympy/core/relational.py"
+    ],
+    "sympy__sympy-19783": [
+      "sympy/physics/quantum/dagger.py",
+      "sympy/physics/quantum/operator.py"
+    ],
+    "sympy__sympy-20154": [
+      "sympy/utilities/iterables.py"
+    ],
+    "sympy__sympy-20438": [
+      "sympy/core/relational.py",
+      "sympy/sets/handlers/comparison.py",
+      "sympy/sets/handlers/issubset.py"
+    ],
+    "sympy__sympy-20590": [
+      "sympy/core/_print_helpers.py"
+    ],
+    "sympy__sympy-20801": [
+      "sympy/core/numbers.py"
+    ],
+    "sympy__sympy-21379": [
+      "sympy/core/mod.py"
+    ],
+    "sympy__sympy-21612": [
+      "sympy/printing/str.py"
+    ],
+    "sympy__sympy-21930": [
+      "sympy/physics/secondquant.py"
+    ],
+    "sympy__sympy-23262": [
+      "sympy/utilities/lambdify.py"
+    ],
+    "sympy__sympy-24213": [
+      "sympy/physics/units/unitsystem.py"
+    ],
+    "sympy__sympy-24661": [
+      "sympy/parsing/sympy_parser.py"
+    ]
+  },
+  "csv": "7d7836da330cab0d58c4635b46106d128f1b5ad24d7f76d06888f33b56c37c1e",
+  "frozen": "60646faf028349c8bf2ebd04d8dbd3e87b6bcfc72dd047697d789457d4cec2df",
+  "grader": "4a732cbcf9f1fe7c484d2903ffc3d1081cc11e6a845114a2a5e92e04c4ed1389",
+  "wire": "4752c689a98532ab20229d987859cb20bc533097dd60d39579a65d8f5d629390",
+  "base_grader": "0ecfda4c980c7be6c4d5d35d887a26c8ce636a7b6e70e0e71090683e49e6e9b4",
+  "trace": "895a925360f1cbdd19c1938a97ce4ed1af9c028664aab326bb31fcbaeb6db6e6",
+  "turns": "f7d000e8694251325d7ff0063643b0e0ff36f222bf5dc2f901e3653fc2e72e00"
+}

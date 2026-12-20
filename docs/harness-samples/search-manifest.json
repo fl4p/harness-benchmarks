@@ -1,0 +1,1464 @@
+{
+  "seed": 20261216,
+  "jobs": 12,
+  "timeout": 180,
+  "plan": [
+    {
+      "order": 451,
+      "repeat": 1,
+      "group": "tests",
+      "task": "csv-comments",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 452,
+      "repeat": 1,
+      "group": "tests",
+      "task": "cycle-walk",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 453,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "domain-errors",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 454,
+      "repeat": 1,
+      "group": "locate",
+      "task": "cursor",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 455,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "lazy-export",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 456,
+      "repeat": 1,
+      "group": "fix",
+      "task": "dotted-config",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 457,
+      "repeat": 1,
+      "group": "locate",
+      "task": "ticket-order",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 458,
+      "repeat": 1,
+      "group": "tests",
+      "task": "version-rank",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 459,
+      "repeat": 1,
+      "group": "fix",
+      "task": "interval-union",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 460,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "lazy-export",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 461,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "shared-lines",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 462,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "bucket-zone",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 463,
+      "repeat": 1,
+      "group": "locate",
+      "task": "meter-rollover",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 464,
+      "repeat": 1,
+      "group": "feature",
+      "task": "nested-render",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 465,
+      "repeat": 1,
+      "group": "tests",
+      "task": "retry-errors",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 466,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "typed-points",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 467,
+      "repeat": 1,
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 468,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "shared-lines",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 469,
+      "repeat": 1,
+      "group": "feature",
+      "task": "graph-layers",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 470,
+      "repeat": 1,
+      "group": "tests",
+      "task": "split-bill",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 471,
+      "repeat": 1,
+      "group": "feature",
+      "task": "matrix-axes",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 472,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "late-capture",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 473,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "shared-labels",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 474,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "skipped-retry",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 475,
+      "repeat": 1,
+      "group": "feature",
+      "task": "cache-ttl",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 476,
+      "repeat": 1,
+      "group": "fix",
+      "task": "weighted-round",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 477,
+      "repeat": 1,
+      "group": "feature",
+      "task": "cache-ttl",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 478,
+      "repeat": 1,
+      "group": "fix",
+      "task": "ndjson-feed",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 479,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "tariff-step",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 480,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "typed-points",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 481,
+      "repeat": 1,
+      "group": "fix",
+      "task": "interval-union",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 482,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "late-capture",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 483,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "skipped-retry",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 484,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "domain-errors",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 485,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "bucket-zone",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 486,
+      "repeat": 1,
+      "group": "tests",
+      "task": "version-rank",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 487,
+      "repeat": 1,
+      "group": "fix",
+      "task": "ndjson-feed",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 488,
+      "repeat": 1,
+      "group": "feature",
+      "task": "graph-layers",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 489,
+      "repeat": 1,
+      "group": "locate",
+      "task": "ticket-order",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 490,
+      "repeat": 1,
+      "group": "locate",
+      "task": "utf8-stream",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 491,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "inject-store",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 492,
+      "repeat": 1,
+      "group": "fix",
+      "task": "iso-week",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 493,
+      "repeat": 1,
+      "group": "locate",
+      "task": "settings-fallback",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 494,
+      "repeat": 1,
+      "group": "locate",
+      "task": "cursor",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 495,
+      "repeat": 1,
+      "group": "tests",
+      "task": "retry-errors",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 496,
+      "repeat": 1,
+      "group": "fix",
+      "task": "dotted-config",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 497,
+      "repeat": 1,
+      "group": "diagnose",
+      "task": "tariff-step",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 498,
+      "repeat": 1,
+      "group": "feature",
+      "task": "matrix-axes",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 499,
+      "repeat": 1,
+      "group": "tests",
+      "task": "csv-comments",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 500,
+      "repeat": 1,
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 501,
+      "repeat": 1,
+      "group": "locate",
+      "task": "settings-fallback",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 502,
+      "repeat": 1,
+      "group": "fix",
+      "task": "iso-week",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 503,
+      "repeat": 1,
+      "group": "tests",
+      "task": "cycle-walk",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 504,
+      "repeat": 1,
+      "group": "locate",
+      "task": "meter-rollover",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 505,
+      "repeat": 1,
+      "group": "tests",
+      "task": "split-bill",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 506,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "shared-labels",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 507,
+      "repeat": 1,
+      "group": "locate",
+      "task": "utf8-stream",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 508,
+      "repeat": 1,
+      "group": "fix",
+      "task": "weighted-round",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 509,
+      "repeat": 1,
+      "group": "feature",
+      "task": "nested-render",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 510,
+      "repeat": 1,
+      "group": "refactor",
+      "task": "inject-store",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 511,
+      "repeat": 2,
+      "group": "fix",
+      "task": "weighted-round",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 512,
+      "repeat": 2,
+      "group": "locate",
+      "task": "utf8-stream",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 513,
+      "repeat": 2,
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 514,
+      "repeat": 2,
+      "group": "tests",
+      "task": "split-bill",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 515,
+      "repeat": 2,
+      "group": "tests",
+      "task": "split-bill",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 516,
+      "repeat": 2,
+      "group": "tests",
+      "task": "csv-comments",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 517,
+      "repeat": 2,
+      "group": "tests",
+      "task": "csv-comments",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 518,
+      "repeat": 2,
+      "group": "locate",
+      "task": "ticket-order",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 519,
+      "repeat": 2,
+      "group": "tests",
+      "task": "retry-errors",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 520,
+      "repeat": 2,
+      "group": "feature",
+      "task": "graph-layers",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 521,
+      "repeat": 2,
+      "group": "feature",
+      "task": "matrix-axes",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 522,
+      "repeat": 2,
+      "group": "locate",
+      "task": "settings-fallback",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 523,
+      "repeat": 2,
+      "group": "fix",
+      "task": "interval-union",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 524,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "domain-errors",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 525,
+      "repeat": 2,
+      "group": "tests",
+      "task": "cycle-walk",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 526,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "skipped-retry",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 527,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "domain-errors",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 528,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "typed-points",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 529,
+      "repeat": 2,
+      "group": "feature",
+      "task": "cache-ttl",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 530,
+      "repeat": 2,
+      "group": "fix",
+      "task": "weighted-round",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 531,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "typed-points",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 532,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "late-capture",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 533,
+      "repeat": 2,
+      "group": "tests",
+      "task": "version-rank",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 534,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "shared-labels",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 535,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "skipped-retry",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 536,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "lazy-export",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 537,
+      "repeat": 2,
+      "group": "feature",
+      "task": "matrix-axes",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 538,
+      "repeat": 2,
+      "group": "locate",
+      "task": "cursor",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 539,
+      "repeat": 2,
+      "group": "fix",
+      "task": "ndjson-feed",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 540,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "inject-store",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 541,
+      "repeat": 2,
+      "group": "locate",
+      "task": "cursor",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 542,
+      "repeat": 2,
+      "group": "fix",
+      "task": "ndjson-feed",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 543,
+      "repeat": 2,
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 544,
+      "repeat": 2,
+      "group": "feature",
+      "task": "cache-ttl",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 545,
+      "repeat": 2,
+      "group": "feature",
+      "task": "graph-layers",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 546,
+      "repeat": 2,
+      "group": "locate",
+      "task": "settings-fallback",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 547,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "tariff-step",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 548,
+      "repeat": 2,
+      "group": "tests",
+      "task": "version-rank",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 549,
+      "repeat": 2,
+      "group": "feature",
+      "task": "nested-render",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 550,
+      "repeat": 2,
+      "group": "fix",
+      "task": "interval-union",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 551,
+      "repeat": 2,
+      "group": "fix",
+      "task": "iso-week",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 552,
+      "repeat": 2,
+      "group": "locate",
+      "task": "meter-rollover",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 553,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "lazy-export",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 554,
+      "repeat": 2,
+      "group": "fix",
+      "task": "iso-week",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 555,
+      "repeat": 2,
+      "group": "fix",
+      "task": "dotted-config",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 556,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "bucket-zone",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 557,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "shared-lines",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 558,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "tariff-step",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 559,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "inject-store",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 560,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "bucket-zone",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 561,
+      "repeat": 2,
+      "group": "locate",
+      "task": "utf8-stream",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 562,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "shared-lines",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 563,
+      "repeat": 2,
+      "group": "tests",
+      "task": "cycle-walk",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 564,
+      "repeat": 2,
+      "group": "refactor",
+      "task": "shared-labels",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 565,
+      "repeat": 2,
+      "group": "diagnose",
+      "task": "late-capture",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 566,
+      "repeat": 2,
+      "group": "tests",
+      "task": "retry-errors",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 567,
+      "repeat": 2,
+      "group": "locate",
+      "task": "ticket-order",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 568,
+      "repeat": 2,
+      "group": "fix",
+      "task": "dotted-config",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 569,
+      "repeat": 2,
+      "group": "locate",
+      "task": "meter-rollover",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 570,
+      "repeat": 2,
+      "group": "feature",
+      "task": "nested-render",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 571,
+      "repeat": 3,
+      "group": "fix",
+      "task": "weighted-round",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 572,
+      "repeat": 3,
+      "group": "fix",
+      "task": "interval-union",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 573,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "shared-lines",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 574,
+      "repeat": 3,
+      "group": "tests",
+      "task": "split-bill",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 575,
+      "repeat": 3,
+      "group": "tests",
+      "task": "retry-errors",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 576,
+      "repeat": 3,
+      "group": "feature",
+      "task": "graph-layers",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 577,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "typed-points",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 578,
+      "repeat": 3,
+      "group": "feature",
+      "task": "nested-render",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 579,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "domain-errors",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 580,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "inject-store",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 581,
+      "repeat": 3,
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 582,
+      "repeat": 3,
+      "group": "tests",
+      "task": "retry-errors",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 583,
+      "repeat": 3,
+      "group": "fix",
+      "task": "dotted-config",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 584,
+      "repeat": 3,
+      "group": "fix",
+      "task": "ndjson-feed",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 585,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "skipped-retry",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 586,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "late-capture",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 587,
+      "repeat": 3,
+      "group": "fix",
+      "task": "ndjson-feed",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 588,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "shared-lines",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 589,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "bucket-zone",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 590,
+      "repeat": 3,
+      "group": "locate",
+      "task": "settings-fallback",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 591,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "tariff-step",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 592,
+      "repeat": 3,
+      "group": "fix",
+      "task": "dotted-config",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 593,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "typed-points",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 594,
+      "repeat": 3,
+      "group": "feature",
+      "task": "nested-render",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 595,
+      "repeat": 3,
+      "group": "feature",
+      "task": "matrix-axes",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 596,
+      "repeat": 3,
+      "group": "tests",
+      "task": "split-bill",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 597,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "lazy-export",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 598,
+      "repeat": 3,
+      "group": "feature",
+      "task": "graph-layers",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 599,
+      "repeat": 3,
+      "group": "locate",
+      "task": "settings-fallback",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 600,
+      "repeat": 3,
+      "group": "tests",
+      "task": "cycle-walk",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 601,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "shared-labels",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 602,
+      "repeat": 3,
+      "group": "fix",
+      "task": "interval-union",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 603,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "domain-errors",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 604,
+      "repeat": 3,
+      "group": "fix",
+      "task": "weighted-round",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 605,
+      "repeat": 3,
+      "group": "fix",
+      "task": "iso-week",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 606,
+      "repeat": 3,
+      "group": "locate",
+      "task": "meter-rollover",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 607,
+      "repeat": 3,
+      "group": "locate",
+      "task": "cursor",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 608,
+      "repeat": 3,
+      "group": "locate",
+      "task": "cursor",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 609,
+      "repeat": 3,
+      "group": "feature",
+      "task": "event-unsubscribe",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 610,
+      "repeat": 3,
+      "group": "locate",
+      "task": "utf8-stream",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 611,
+      "repeat": 3,
+      "group": "tests",
+      "task": "cycle-walk",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 612,
+      "repeat": 3,
+      "group": "fix",
+      "task": "iso-week",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 613,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "shared-labels",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 614,
+      "repeat": 3,
+      "group": "feature",
+      "task": "cache-ttl",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 615,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "inject-store",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 616,
+      "repeat": 3,
+      "group": "locate",
+      "task": "ticket-order",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 617,
+      "repeat": 3,
+      "group": "feature",
+      "task": "cache-ttl",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 618,
+      "repeat": 3,
+      "group": "locate",
+      "task": "meter-rollover",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 619,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "late-capture",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 620,
+      "repeat": 3,
+      "group": "tests",
+      "task": "csv-comments",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 621,
+      "repeat": 3,
+      "group": "feature",
+      "task": "matrix-axes",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 622,
+      "repeat": 3,
+      "group": "tests",
+      "task": "version-rank",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 623,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "skipped-retry",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 624,
+      "repeat": 3,
+      "group": "tests",
+      "task": "csv-comments",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 625,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "bucket-zone",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 626,
+      "repeat": 3,
+      "group": "tests",
+      "task": "version-rank",
+      "model": "astra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 627,
+      "repeat": 3,
+      "group": "diagnose",
+      "task": "tariff-step",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 628,
+      "repeat": 3,
+      "group": "locate",
+      "task": "ticket-order",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 629,
+      "repeat": 3,
+      "group": "refactor",
+      "task": "lazy-export",
+      "model": "ultra",
+      "client": "freehand-rules"
+    },
+    {
+      "order": 630,
+      "repeat": 3,
+      "group": "locate",
+      "task": "utf8-stream",
+      "model": "ultra",
+      "client": "freehand-rules"
+    }
+  ],
+  "hashes": {
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "run.py": "95051013f2504178813f85549c9dbfcc9ea8ab353e15150c6899eac61310a60a",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "paired_tasks.py": "baea0839f1e448a684d68302d727fdea431c34c44b4984fc3fc006ccb3b77f78",
+    "paired_tests.py": "27a6e22255689174d638791bd262189ef11445b7fbb59c7f769c9ba9ea43c80d",
+    "paired_extra.py": "d1996230cc1e5b6aaeb1624d9d3ab0825f2df765ddd717f68bc75e627c946019",
+    "search.md": "d5e6966747978a1cdcedb73288da2e3c2467f72c6cd70761f90d84df5a5742ed",
+    "paired_search.py": "9b11b14ef48ed39e4effec981d08b1759447615da346805c8a81a028e2ac3142"
+  },
+  "fixtures": "0b02372aa0a844462f9ec929f81bb485bc6571efffba44b3c5ab62c51d728dd5",
+  "versions": {
+    "pi": "1.10.0",
+    "freehand": "freehand 0.1.3",
+    "codex": "codex-cli 0.177.4",
+    "/opt/homebrew/bin/python3": "Python 3.15.0"
+  }
+}

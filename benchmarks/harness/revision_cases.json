@@ -1,0 +1,234 @@
+{
+  "decade": {
+    "revision": "0dd582a",
+    "module": "capacitance_text_decade_ladder",
+    "public": "test_mantissa_first_ladder_excludes_prose_numbers",
+    "hidden": [
+      "test_exponent_first_ladder_excludes_prose_numbers",
+      "test_adjacent_split_labels_are_still_read",
+      "test_prose_separated_pair_is_not_a_label"
+    ],
+    "brief": "Separate mantissas and exponents only when adjacent. Exclude unrelated prose numbers in either order. Keep genuine split decades."
+  },
+  "table": {
+    "revision": "0e9b2ec",
+    "module": "capacitance_refs",
+    "public": "test_block_inherits_unit_and_condition_from_first_row",
+    "hidden": [
+      "test_legacy_complete_rows_unchanged",
+      "test_block_with_conflicting_vds_refuses",
+      "test_block_with_negative_vds_refuses",
+      "test_nf_row_does_not_inherit_block_pf",
+      "test_min_typ_max_render_serves_typ_not_min",
+      "test_block_without_unit_evidence_refuses",
+      "test_separated_tables_do_not_lend_conditions"
+    ],
+    "brief": "Parse contiguous Ciss/Coss/Crss CSV blocks with shared conditions and units, including explicit row units and typical values. Reject conflicting, nonpositive and unrelated VDS evidence."
+  },
+  "ink": {
+    "revision": "20ee7bf",
+    "module": "capacitance_trace_validation",
+    "public": "test_material_source_absent_coss_run_refuses",
+    "hidden": [
+      "test_material_orphan_source_branch_refuses_shared_trace",
+      "test_source_support_diagnostics_do_not_gate_vector_extraction"
+    ],
+    "brief": "Extend trace_validation_summary with optional source_support_diagnostics. Mark material raster runs missing ink and material orphan branches suspect. Vector traces are exempt. Include a diagnostic reason identifying the issue."
+  },
+  "model": {
+    "revision": "2662e63",
+    "module": "numeric_axis",
+    "public": "test_auto_byte_parity_with_forced_when_unambiguous",
+    "hidden": [
+      "test_narrow_positive_linear_regression",
+      "test_forced_log_on_decade_axis",
+      "test_forced_log_on_nonpositive_fails_closed",
+      "test_forced_linear_still_applies_residual_gate",
+      "test_min_count_refused_in_every_model",
+      "test_unknown_model_is_value_error",
+      "test_default_is_explicit_auto",
+      "test_auto_no_candidate_keeps_legacy_error"
+    ],
+    "brief": "Support model='auto', 'linear' and 'log' in fit_axis_ticks. Preserve default auto behavior exactly. Validate forced fits with existing point count and residual gates. Reject nonpositive logarithms and unknown models."
+  },
+  "floor": {
+    "revision": "278dc1e",
+    "module": "anchorless_resolution_downgrade",
+    "public": "test_reason_renders_without_an_anchor_and_names_what_decided",
+    "hidden": [
+      "test_curve_floor_alone_can_flag_a_trace_with_no_anchor",
+      "test_anchorless_is_never_export_exempt",
+      "test_anchored_message_is_unchanged",
+      "test_no_linear_scale_reports_no_resolution_failure"
+    ],
+    "brief": "Handle missing anchors when the curve floor alone fails resolution. Report the deciding quantity and never grant an export exemption with no anchor. Preserve anchored messages."
+  },
+  "overlay": {
+    "revision": "554c26e",
+    "module": "capacitance_anchor_overlay",
+    "public": "test_a_placeable_anchor_is_drawn",
+    "hidden": [
+      "test_an_untrusted_axis_reports_the_anchor_instead_of_dropping_it",
+      "test_an_off_chart_anchor_is_reported",
+      "test_a_non_positive_anchor_is_reported",
+      "test_no_anchors_supplied_draws_nothing_extra",
+      "test_the_marker_lands_on_the_anchor_coordinates"
+    ],
+    "brief": "Extend draw_trace_overlay with an optional anchor argument. Draw placeable anchors at their chart coordinates and report untrusted axes, out-of-bounds or nonpositive anchors. Preserve the old behavior without anchors."
+  },
+  "endpoints": {
+    "revision": "5554396",
+    "module": "capacitance_trace_validation",
+    "public": "test_raster_coss_materially_earlier_than_peers_refuses",
+    "hidden": [
+      "test_two_raster_upper_traces_ending_before_crss_refuse",
+      "test_small_raster_right_end_deficit_passes",
+      "test_exact_raster_right_end_threshold_passes",
+      "test_vector_authored_right_end_deficit_passes"
+    ],
+    "brief": "Add optional right_end_fractions to trace_validation_summary. For raster only mark any trace ending more than 0.06 before the furthest peer suspect, reporting each trace. Allow equality and shorter gaps."
+  },
+  "rectangles": {
+    "revision": "564f95d",
+    "module": "capacitance_linear_y_grid_seating",
+    "public": "test_full_width_rect_contributes_both_edges",
+    "hidden": [
+      "test_line_rules_are_recovered",
+      "test_rectangular_quad_is_treated_like_a_rect",
+      "test_non_rectangular_quad_is_ignored",
+      "test_narrow_rect_is_not_a_rule",
+      "test_short_rect_is_not_a_rule",
+      "test_vector_candidates_absorb_label_center_drift",
+      "test_drift_beyond_the_vector_window_still_refuses",
+      "test_closely_spaced_rules_make_ownership_ambiguous",
+      "test_non_affine_seated_rules_fail_the_fit_gate",
+      "test_raster_fallback_keeps_the_tight_window"
+    ],
+    "brief": "Detect both edges of full-width rectangle and rectangular quad grid rules. Reject skewed or short shapes. Allow modest label drift only with unambiguous vector evidence, keeping raster and fit tolerances strict."
+  },
+  "sides": {
+    "revision": "858f82a",
+    "module": "reverse_recovery",
+    "public": "test_flipped_labels_self_correct",
+    "hidden": [
+      "test_absent_labels_refuse",
+      "test_partial_labels_refuse_unconfirmed_quantity",
+      "test_unitless_S_resolves_by_elimination",
+      "test_single_axis_panel_not_refused"
+    ],
+    "brief": "Assign reverse recovery axis sides from printed unit labels, including reversed axes. Use 'unit-label' for confirmed axes. If multiple axes cannot be confirmed mark them assumed, warn 'axis side unverified' and fail the verdict. Handle unitless S by elimination and preserve single-axis behavior."
+  },
+  "starts": {
+    "revision": "8597346",
+    "module": "capacitance_trace_validation",
+    "public": "test_uniform_material_left_gap_refuses",
+    "hidden": [
+      "test_differential_ciss_late_start_refuses",
+      "test_small_common_left_inset_passes",
+      "test_two_late_source_authored_traces_need_more_evidence"
+    ],
+    "brief": "Support optional left_start_fractions in trace_validation_summary. Mark all traces starting beyond 0.03 suspect, or a single trace starting over 0.03 later than two peers. Use <name>_peer_relative_late_x_start for the latter. Allow small insets and two late traces."
+  },
+  "notch": {
+    "revision": "92f832b",
+    "module": "gate_charge_ocr",
+    "public": "test_isolated_terminal_notch_is_repaired_between_rising_neighbors",
+    "hidden": [
+      "test_dual_y_raster_selection_rejects_an_origin_starting_reversal"
+    ],
+    "brief": "Treat isolated terminal notches between rising neighbors as repairable. Reject a reversing gate-voltage branch even when it starts at the origin and a dual-axis alternative exists."
+  },
+  "pivot": {
+    "revision": "aaa6855",
+    "module": "transfer_tempco_curve_anchor",
+    "public": "test_ratio_mode_recovers_tempco_despite_offset_pivot",
+    "hidden": [
+      "test_ratio_mode_badges_consistent_pivot"
+    ],
+    "brief": "In ratio mode recover the temperature transform from the reference transfer curve. Use the independent pivot as a cross-check, recording whether it is eligible rather than blocking a fit on an offset."
+  },
+  "ceiling": {
+    "revision": "b0079bb",
+    "module": "capacitance_qoss_plot_top",
+    "public": "test_uses_plot_ceiling_not_highest_labeled_tick",
+    "hidden": [
+      "test_activates_at_actual_plot_ceiling",
+      "test_uses_linear_plot_ceiling",
+      "test_refuses_completion_without_pixel_axis_map",
+      "test_refuses_positive_y_axis_slope"
+    ],
+    "brief": "Compute top_decade_clip_diagnostic using the real plot ceiling from the pixel axis map. Cover linear and log axes and refuse completion on a missing or reversed map."
+  },
+  "waveform": {
+    "revision": "b3ac80a",
+    "module": "find_charts",
+    "public": "test_explicit_waveform_definition_is_not_gate_charge_data",
+    "hidden": [
+      "test_explicit_definition_does_not_corrupt_following_chart_caption"
+    ],
+    "brief": "Do not classify a gate-charge waveform definition as gate charge data. Do not contaminate the following chart caption."
+  },
+  "units": {
+    "revision": "b60437d",
+    "module": "capacitance_served_curve_resolution",
+    "public": "test_the_reason_reports_the_quantity_it_measured",
+    "hidden": [
+      "test_the_reason_falls_back_to_the_anchor_when_that_is_all_there_is",
+      "test_the_tiny_crss_exemption_still_keys_on_the_anchor"
+    ],
+    "brief": "Report the actual quantity that caused a trace resolution downgrade, with matching pF and pixel counts. Keep anchor information separate, use it when the only evidence and preserve tiny Crss exemptions based on the anchor."
+  },
+  "seconds": {
+    "revision": "c2d6bdf",
+    "module": "numeric_axis_engineering",
+    "public": "test_scientific_and_si_time_tokens_share_the_log_axis_fit",
+    "hidden": [
+      "test_micro_glyph_and_kilo_seconds_are_time_context_only",
+      "test_existing_decimal_and_log_json_contract_is_unchanged"
+    ],
+    "brief": "Support quantity='time' in fit_numeric_axis. Normalize scientific notation and SI time units, including micro glyphs and kilo, to seconds. Keep other contexts strict and preserve existing decimal and log serialization."
+  },
+  "dotted": {
+    "revision": "c5e7f6e",
+    "module": "reverse_leakage_serving",
+    "public": "test_dotted_rules_never_enter_the_weight_comparison",
+    "hidden": [
+      "test_solid_minor_binding_contradicted_by_dotted_majors_refuses",
+      "test_solid_majors_agree_and_bind"
+    ],
+    "brief": "Dotted rules should never compete with solid majors by line weight. Cross-check solid registration against dotted majors, refusing conflicting minor bindings while preserving agreeing ones."
+  },
+  "ladder": {
+    "revision": "c70fefe",
+    "module": "capacitance_linear_ladder_end_to_end",
+    "public": "test_full_ladder_calibrates_linear_not_log",
+    "hidden": [
+      "test_one_missing_tick_does_not_resurrect_the_two_decade_log_fit",
+      "test_every_single_tick_dropout_refuses_rather_than_reading_log",
+      "test_three_decade_log_axis_still_calibrates",
+      "test_two_decade_log_axis_is_admitted_when_nothing_contradicts_it",
+      "test_two_decade_log_axis_is_refused_when_a_peer_contradicts_it"
+    ],
+    "brief": "Handle dense linear capacitance tick ladders with one missing tick. Refuse ambiguous partial arithmetic ladders instead of taking their accidental log subset. Preserve genuine log ladders unless contradicted."
+  },
+  "captions": {
+    "revision": "fbfb57d",
+    "module": "finder_review_blockers",
+    "public": "test_gate_charge_measurement_circuit_is_not_data",
+    "hidden": [
+      "test_paired_nonnumeric_gate_waveform_is_definition",
+      "test_capacitance_and_switching_rows_are_spec_table_evidence"
+    ],
+    "brief": "Reject gate-charge measurement circuits and paired nonnumeric waveforms as data. Recognize capacitance and switching parameter rows as spec-table evidence."
+  },
+  "frame": {
+    "revision": "fd9b21c",
+    "module": "capacitance_plot_box_open_right",
+    "public": "test_common_grid_rows_extend_both_inset_sides",
+    "hidden": [
+      "test_owned_rows_can_prove_quarter_width_right_extension",
+      "test_common_rows_ending_at_crop_border_do_not_extend"
+    ],
+    "brief": "Recover left, right and two-sided inset capacitance plot frames using repeated grid-row endpoint evidence, even for wide extensions. Do not extend to an unproven crop border."
+  }
+}

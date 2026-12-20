@@ -1,0 +1,86 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "tasks": 86,
+  "reps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "raw_totals": {
+    "plain": {
+      "trials": 258,
+      "passes": 212,
+      "pass_rate": 0.8217054263565892,
+      "observed_usd": 4.167299819999999,
+      "worker_s": 27329.239999999994,
+      "requests": 4979.0,
+      "tools": 6051.0,
+      "observed_usd_per_pass": 0.019657074622641508,
+      "worker_s_per_pass": 128.91150943396224
+    },
+    "both": {
+      "trials": 258,
+      "passes": 211,
+      "pass_rate": 0.8178294573643411,
+      "observed_usd": 4.044831257999998,
+      "worker_s": 27497.923,
+      "requests": 4853.0,
+      "tools": 5791.0,
+      "observed_usd_per_pass": 0.019169816388625582,
+      "worker_s_per_pass": 130.32190995260663
+    }
+  },
+  "comparisons": {
+    "both_vs_plain": {
+      "role": "exploratory",
+      "left": "both",
+      "right": "plain",
+      "observed_usd_per_pass": {
+        "pct_change": -2.4787932251866707,
+        "pct_change_ci95": [
+          -9.727841304873593,
+          5.954886653098811
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": 1.09408424805304,
+        "pct_change_ci95": [
+          -5.597847426508698,
+          8.724954853808702
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": -2.530628640289212,
+        "pct_change_ci95": [
+          -7.0853564741354464,
+          2.101138731290188
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": -4.296810444554621,
+        "pct_change_ci95": [
+          -9.597677823075292,
+          1.0085120376019296
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": -0.3875968992248069,
+        "difference_pp_ci95": [
+          -2.7131782945736482,
+          2.3255813953488413
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  }
+}

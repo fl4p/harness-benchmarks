@@ -1,0 +1,55 @@
+{
+  "calibration_sha256": "15e15928513a95e477ecd98688ed226ce943a35bf251d0f3dbb81081f28ddf41",
+  "date": "2026-12-17",
+  "effort_schedule_seeds": [
+    121428,
+    121429
+  ],
+  "files": {
+    "benchmarks/harness/hard-grading.md": "5557ea1c71947b31e0dc617343eb65ecd6c56f44e416a8e624e223d9270de468",
+    "benchmarks/harness/hard-matches.txt": "c37313baa940797b34db1ed69c26242de2fbd43858fdcf111e1e3f8f19ac85b0",
+    "benchmarks/harness/hard_cases.py": "3714414ed0f4429ebdbad7a0a8ae00058fff8d7a8401f6bc9520f097566c42d6",
+    "benchmarks/harness/hard_precision.py": "71bd510e2c6f27db6f99fa1355bbbbe674f38667141ad0cc09468316808d1319",
+    "benchmarks/harness/hard_precision_summary.py": "c824dfff08e4f39d0fe8653054cb2ead39e48345226d204b55ebc4cae12a6e01",
+    "benchmarks/harness/hard_review_summary.py": "3ae512e3b1b94baf45379cf6283d6bce16b0044c0ef787558a0ae229b8d28380",
+    "benchmarks/harness/hard_reviews.py": "9b39a71e89688ec3c15ab8edf9e7f10c6bb0536f4755ddc34295acb0657d7e2e",
+    "docs/harness-samples/hard-checks.csv": "c1bd1e62e75639142640626c3e0b909b69c9f77f1bcaf73697c32648eb15bbe4",
+    "docs/harness-samples/hard-controls.csv": "51167d4e52ee1317009e7ab268ff237469293f4f08264282ba8436775d6aa9c7",
+    "docs/harness-samples/hard-effort-controls.csv": "f523cbebf4f27ed53217bfdeebacca8b11ccfdb9d5ce4cb088ebcc5e780f2701",
+    "docs/harness-samples/hard-effort-studies.csv": "a48ac436d60ae155322fbf0eac3fe639c4bccb6746cc04e9a8abae9ecff86510",
+    "docs/harness-samples/hard-extras.csv": "73fa2f4af2c3a757eadaadc27f3f3d6a069a4e9b24d40dc70b066698941ab333",
+    "docs/harness-samples/hard-precision.csv": "07a884a203e4061c9c313b7280b6ff906879fef2e1038c7e309269ce1975ab7d",
+    "docs/harness-samples/hard-studies.csv": "ae2e4e431c268bb80a986eedd169132bcf68d54112a4e075dc9ac4fbae4eb2b2"
+  },
+  "harness": "minimal Pi 1.10.0",
+  "max_workers": {
+    "controls": 5,
+    "extras": 7,
+    "precision": 6,
+    "studies": 8
+  },
+  "memory": "none",
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "original_manifest": "ef0702a200d7ca2ad20a738fe5913da5c398baac9fec1f53be81a72a80d45695",
+  "original_study": "7619a595",
+  "parent": "codex",
+  "plans": {
+    "controls": {
+      "grades.json": "d48ec3a954747efdadae2bfa06e59e3f20935803c62c1d3ce77367ba4a873e7d",
+      "plan.json": "a56fe69c830a138e33bbc8644ffa313c887b3bc87fa942f95485058b072c3872"
+    },
+    "studies": {
+      "grades.json": "59c4cdb32f36e6bc32618bff8d01457a1dabb5c3038c36b0d9ccca80a5c69e63",
+      "plan.json": "8455a15fc4bb9aae277e4c9554565d8221c182d760993d3bcc35d8d45e2018a2"
+    }
+  },
+  "prompt": "native",
+  "provider": "fireworks",
+  "study_snapshot_sha256": "21f185a0c2cae0b01cf2e20c05f0f5e96f4e37328392e1bd0bb66de02a1377a9",
+  "system_sha256": "c0d3e8dada2cf3ba59c53cb22be882fd4ae749678c2516dbd4a81693a44e8e4e",
+  "verifier_seeds": [
+    121430,
+    121431
+  ],
+  "web": "offline"
+}

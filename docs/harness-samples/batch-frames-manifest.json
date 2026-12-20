@@ -1,0 +1,1758 @@
+{
+  "project": "fhbench-74ad407c1061",
+  "seed": 9122,
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "memory_hash": "3f3c0d8c3629f96b1052733d02bd79681fabf4e1b53b9301689a1feee8ea9fca",
+  "plan": [
+    {
+      "task": "temperature",
+      "variant": "1010"
+    },
+    {
+      "task": "temperature",
+      "variant": "0000"
+    },
+    {
+      "task": "temperature",
+      "variant": "omit_description"
+    },
+    {
+      "task": "temperature",
+      "variant": "0100"
+    },
+    {
+      "task": "temperature",
+      "variant": "0011"
+    },
+    {
+      "task": "temperature",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "temperature",
+      "variant": "1101"
+    },
+    {
+      "task": "temperature",
+      "variant": "1000"
+    },
+    {
+      "task": "temperature",
+      "variant": "0001"
+    },
+    {
+      "task": "temperature",
+      "variant": "0101"
+    },
+    {
+      "task": "temperature",
+      "variant": "0110"
+    },
+    {
+      "task": "temperature",
+      "variant": "1110"
+    },
+    {
+      "task": "temperature",
+      "variant": "1011"
+    },
+    {
+      "task": "temperature",
+      "variant": "1001"
+    },
+    {
+      "task": "temperature",
+      "variant": "1111"
+    },
+    {
+      "task": "temperature",
+      "variant": "1100"
+    },
+    {
+      "task": "temperature",
+      "variant": "0010"
+    },
+    {
+      "task": "temperature",
+      "variant": "0111"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0101"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0100"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0001"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1001"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1101"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1110"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0111"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0110"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "omit_description"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1010"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1000"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1011"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0011"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0000"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1111"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "0010"
+    },
+    {
+      "task": "typ-cell",
+      "variant": "1100"
+    },
+    {
+      "task": "stacked",
+      "variant": "1000"
+    },
+    {
+      "task": "stacked",
+      "variant": "omit_description"
+    },
+    {
+      "task": "stacked",
+      "variant": "1110"
+    },
+    {
+      "task": "stacked",
+      "variant": "1111"
+    },
+    {
+      "task": "stacked",
+      "variant": "0111"
+    },
+    {
+      "task": "stacked",
+      "variant": "1100"
+    },
+    {
+      "task": "stacked",
+      "variant": "0000"
+    },
+    {
+      "task": "stacked",
+      "variant": "1010"
+    },
+    {
+      "task": "stacked",
+      "variant": "1011"
+    },
+    {
+      "task": "stacked",
+      "variant": "0011"
+    },
+    {
+      "task": "stacked",
+      "variant": "0101"
+    },
+    {
+      "task": "stacked",
+      "variant": "0110"
+    },
+    {
+      "task": "stacked",
+      "variant": "1001"
+    },
+    {
+      "task": "stacked",
+      "variant": "1101"
+    },
+    {
+      "task": "stacked",
+      "variant": "0001"
+    },
+    {
+      "task": "stacked",
+      "variant": "0010"
+    },
+    {
+      "task": "stacked",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "stacked",
+      "variant": "0100"
+    },
+    {
+      "task": "dashes",
+      "variant": "omit_description"
+    },
+    {
+      "task": "dashes",
+      "variant": "1110"
+    },
+    {
+      "task": "dashes",
+      "variant": "0010"
+    },
+    {
+      "task": "dashes",
+      "variant": "0111"
+    },
+    {
+      "task": "dashes",
+      "variant": "1111"
+    },
+    {
+      "task": "dashes",
+      "variant": "1011"
+    },
+    {
+      "task": "dashes",
+      "variant": "0001"
+    },
+    {
+      "task": "dashes",
+      "variant": "0100"
+    },
+    {
+      "task": "dashes",
+      "variant": "1000"
+    },
+    {
+      "task": "dashes",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "dashes",
+      "variant": "0011"
+    },
+    {
+      "task": "dashes",
+      "variant": "1001"
+    },
+    {
+      "task": "dashes",
+      "variant": "0000"
+    },
+    {
+      "task": "dashes",
+      "variant": "0110"
+    },
+    {
+      "task": "dashes",
+      "variant": "1010"
+    },
+    {
+      "task": "dashes",
+      "variant": "1100"
+    },
+    {
+      "task": "dashes",
+      "variant": "0101"
+    },
+    {
+      "task": "dashes",
+      "variant": "1101"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1010"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1100"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0100"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1101"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0011"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0001"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1000"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0000"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0111"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0110"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "omit_description"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1110"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1001"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0010"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1111"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "1011"
+    },
+    {
+      "task": "mlcc-powers",
+      "variant": "0101"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1001"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0001"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1010"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0101"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1111"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0111"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1110"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1000"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0110"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1101"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1011"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "1100"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0000"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "omit_description"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0010"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0100"
+    },
+    {
+      "task": "slope-noise",
+      "variant": "0011"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1110"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1111"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0101"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0011"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1001"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0100"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1010"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0111"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1100"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1011"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0001"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0000"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0010"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1000"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "1101"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "0110"
+    },
+    {
+      "task": "charge-origin",
+      "variant": "omit_description"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0110"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1010"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1110"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0000"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1111"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1001"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0001"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0011"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0100"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "omit_description"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1101"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0010"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1000"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1011"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "1100"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0111"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "0101"
+    },
+    {
+      "task": "minor-grid",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "palette",
+      "variant": "0011"
+    },
+    {
+      "task": "palette",
+      "variant": "0110"
+    },
+    {
+      "task": "palette",
+      "variant": "0000"
+    },
+    {
+      "task": "palette",
+      "variant": "1111"
+    },
+    {
+      "task": "palette",
+      "variant": "omit_description"
+    },
+    {
+      "task": "palette",
+      "variant": "1110"
+    },
+    {
+      "task": "palette",
+      "variant": "1010"
+    },
+    {
+      "task": "palette",
+      "variant": "1001"
+    },
+    {
+      "task": "palette",
+      "variant": "0111"
+    },
+    {
+      "task": "palette",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "palette",
+      "variant": "0100"
+    },
+    {
+      "task": "palette",
+      "variant": "1101"
+    },
+    {
+      "task": "palette",
+      "variant": "0010"
+    },
+    {
+      "task": "palette",
+      "variant": "0001"
+    },
+    {
+      "task": "palette",
+      "variant": "1000"
+    },
+    {
+      "task": "palette",
+      "variant": "1011"
+    },
+    {
+      "task": "palette",
+      "variant": "0101"
+    },
+    {
+      "task": "palette",
+      "variant": "1100"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0010"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0110"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1011"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0101"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0100"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1001"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0001"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0011"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "omit_description"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0111"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1100"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1010"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1101"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1000"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "0000"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1111"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "1110"
+    },
+    {
+      "task": "fused-grid",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0101"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1000"
+    },
+    {
+      "task": "split-grid",
+      "variant": "omit_description"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0100"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1010"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0010"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1001"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0011"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0001"
+    },
+    {
+      "task": "split-grid",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0111"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0000"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1011"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1101"
+    },
+    {
+      "task": "split-grid",
+      "variant": "0110"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1111"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1100"
+    },
+    {
+      "task": "split-grid",
+      "variant": "1110"
+    },
+    {
+      "task": "recovery",
+      "variant": "0001"
+    },
+    {
+      "task": "recovery",
+      "variant": "1011"
+    },
+    {
+      "task": "recovery",
+      "variant": "1001"
+    },
+    {
+      "task": "recovery",
+      "variant": "0111"
+    },
+    {
+      "task": "recovery",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "recovery",
+      "variant": "0011"
+    },
+    {
+      "task": "recovery",
+      "variant": "omit_description"
+    },
+    {
+      "task": "recovery",
+      "variant": "1110"
+    },
+    {
+      "task": "recovery",
+      "variant": "1100"
+    },
+    {
+      "task": "recovery",
+      "variant": "0010"
+    },
+    {
+      "task": "recovery",
+      "variant": "1111"
+    },
+    {
+      "task": "recovery",
+      "variant": "0000"
+    },
+    {
+      "task": "recovery",
+      "variant": "0101"
+    },
+    {
+      "task": "recovery",
+      "variant": "1000"
+    },
+    {
+      "task": "recovery",
+      "variant": "1101"
+    },
+    {
+      "task": "recovery",
+      "variant": "0100"
+    },
+    {
+      "task": "recovery",
+      "variant": "0110"
+    },
+    {
+      "task": "recovery",
+      "variant": "1010"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1100"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1111"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0001"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0010"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "omit_description"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0100"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1110"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0000"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1000"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1101"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0011"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0111"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1001"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1010"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0101"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "1011"
+    },
+    {
+      "task": "ocr-memo",
+      "variant": "0110"
+    },
+    {
+      "task": "gutter",
+      "variant": "1010"
+    },
+    {
+      "task": "gutter",
+      "variant": "1001"
+    },
+    {
+      "task": "gutter",
+      "variant": "0100"
+    },
+    {
+      "task": "gutter",
+      "variant": "0110"
+    },
+    {
+      "task": "gutter",
+      "variant": "1111"
+    },
+    {
+      "task": "gutter",
+      "variant": "0000"
+    },
+    {
+      "task": "gutter",
+      "variant": "0101"
+    },
+    {
+      "task": "gutter",
+      "variant": "1011"
+    },
+    {
+      "task": "gutter",
+      "variant": "0010"
+    },
+    {
+      "task": "gutter",
+      "variant": "1110"
+    },
+    {
+      "task": "gutter",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "gutter",
+      "variant": "0111"
+    },
+    {
+      "task": "gutter",
+      "variant": "1000"
+    },
+    {
+      "task": "gutter",
+      "variant": "omit_description"
+    },
+    {
+      "task": "gutter",
+      "variant": "0011"
+    },
+    {
+      "task": "gutter",
+      "variant": "1100"
+    },
+    {
+      "task": "gutter",
+      "variant": "1101"
+    },
+    {
+      "task": "gutter",
+      "variant": "0001"
+    },
+    {
+      "task": "status",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "status",
+      "variant": "1100"
+    },
+    {
+      "task": "status",
+      "variant": "1110"
+    },
+    {
+      "task": "status",
+      "variant": "0010"
+    },
+    {
+      "task": "status",
+      "variant": "0000"
+    },
+    {
+      "task": "status",
+      "variant": "0101"
+    },
+    {
+      "task": "status",
+      "variant": "0100"
+    },
+    {
+      "task": "status",
+      "variant": "1111"
+    },
+    {
+      "task": "status",
+      "variant": "1011"
+    },
+    {
+      "task": "status",
+      "variant": "1101"
+    },
+    {
+      "task": "status",
+      "variant": "0110"
+    },
+    {
+      "task": "status",
+      "variant": "1000"
+    },
+    {
+      "task": "status",
+      "variant": "0001"
+    },
+    {
+      "task": "status",
+      "variant": "omit_description"
+    },
+    {
+      "task": "status",
+      "variant": "1010"
+    },
+    {
+      "task": "status",
+      "variant": "1001"
+    },
+    {
+      "task": "status",
+      "variant": "0111"
+    },
+    {
+      "task": "status",
+      "variant": "0011"
+    },
+    {
+      "task": "compressed",
+      "variant": "1001"
+    },
+    {
+      "task": "compressed",
+      "variant": "1100"
+    },
+    {
+      "task": "compressed",
+      "variant": "1111"
+    },
+    {
+      "task": "compressed",
+      "variant": "0010"
+    },
+    {
+      "task": "compressed",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "compressed",
+      "variant": "0100"
+    },
+    {
+      "task": "compressed",
+      "variant": "1110"
+    },
+    {
+      "task": "compressed",
+      "variant": "0101"
+    },
+    {
+      "task": "compressed",
+      "variant": "0000"
+    },
+    {
+      "task": "compressed",
+      "variant": "1010"
+    },
+    {
+      "task": "compressed",
+      "variant": "0110"
+    },
+    {
+      "task": "compressed",
+      "variant": "0001"
+    },
+    {
+      "task": "compressed",
+      "variant": "0111"
+    },
+    {
+      "task": "compressed",
+      "variant": "omit_description"
+    },
+    {
+      "task": "compressed",
+      "variant": "0011"
+    },
+    {
+      "task": "compressed",
+      "variant": "1000"
+    },
+    {
+      "task": "compressed",
+      "variant": "1011"
+    },
+    {
+      "task": "compressed",
+      "variant": "1101"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0111"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0001"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0010"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0011"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1110"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1001"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0101"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0000"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1010"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1000"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1111"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0100"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1100"
+    },
+    {
+      "task": "paper-export",
+      "variant": "omit_description"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1101"
+    },
+    {
+      "task": "paper-export",
+      "variant": "0110"
+    },
+    {
+      "task": "paper-export",
+      "variant": "1011"
+    },
+    {
+      "task": "paper-export",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0000"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0011"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1100"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1011"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1111"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0100"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1000"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0101"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1010"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1110"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0010"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1001"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "1101"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0111"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0110"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "omit_description"
+    },
+    {
+      "task": "spec-rows",
+      "variant": "0001"
+    },
+    {
+      "task": "exponent",
+      "variant": "0100"
+    },
+    {
+      "task": "exponent",
+      "variant": "0001"
+    },
+    {
+      "task": "exponent",
+      "variant": "1011"
+    },
+    {
+      "task": "exponent",
+      "variant": "0010"
+    },
+    {
+      "task": "exponent",
+      "variant": "0000"
+    },
+    {
+      "task": "exponent",
+      "variant": "1111"
+    },
+    {
+      "task": "exponent",
+      "variant": "1101"
+    },
+    {
+      "task": "exponent",
+      "variant": "1110"
+    },
+    {
+      "task": "exponent",
+      "variant": "0101"
+    },
+    {
+      "task": "exponent",
+      "variant": "1100"
+    },
+    {
+      "task": "exponent",
+      "variant": "1000"
+    },
+    {
+      "task": "exponent",
+      "variant": "1010"
+    },
+    {
+      "task": "exponent",
+      "variant": "0011"
+    },
+    {
+      "task": "exponent",
+      "variant": "1001"
+    },
+    {
+      "task": "exponent",
+      "variant": "0110"
+    },
+    {
+      "task": "exponent",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "exponent",
+      "variant": "omit_description"
+    },
+    {
+      "task": "exponent",
+      "variant": "0111"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0001"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1100"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1001"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0100"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0000"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "omit_description"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1110"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0110"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0011"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1000"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0101"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1010"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1011"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0010"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1111"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "1101"
+    },
+    {
+      "task": "paper-grid",
+      "variant": "0111"
+    },
+    {
+      "task": "classify",
+      "variant": "1001"
+    },
+    {
+      "task": "classify",
+      "variant": "1010"
+    },
+    {
+      "task": "classify",
+      "variant": "0000"
+    },
+    {
+      "task": "classify",
+      "variant": "1111"
+    },
+    {
+      "task": "classify",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "classify",
+      "variant": "1100"
+    },
+    {
+      "task": "classify",
+      "variant": "omit_description"
+    },
+    {
+      "task": "classify",
+      "variant": "1000"
+    },
+    {
+      "task": "classify",
+      "variant": "0100"
+    },
+    {
+      "task": "classify",
+      "variant": "0111"
+    },
+    {
+      "task": "classify",
+      "variant": "0110"
+    },
+    {
+      "task": "classify",
+      "variant": "1101"
+    },
+    {
+      "task": "classify",
+      "variant": "1011"
+    },
+    {
+      "task": "classify",
+      "variant": "1110"
+    },
+    {
+      "task": "classify",
+      "variant": "0010"
+    },
+    {
+      "task": "classify",
+      "variant": "0101"
+    },
+    {
+      "task": "classify",
+      "variant": "0001"
+    },
+    {
+      "task": "classify",
+      "variant": "0011"
+    },
+    {
+      "task": "sibling",
+      "variant": "1000"
+    },
+    {
+      "task": "sibling",
+      "variant": "0010"
+    },
+    {
+      "task": "sibling",
+      "variant": "0001"
+    },
+    {
+      "task": "sibling",
+      "variant": "1011"
+    },
+    {
+      "task": "sibling",
+      "variant": "1010"
+    },
+    {
+      "task": "sibling",
+      "variant": "0101"
+    },
+    {
+      "task": "sibling",
+      "variant": "0110"
+    },
+    {
+      "task": "sibling",
+      "variant": "1110"
+    },
+    {
+      "task": "sibling",
+      "variant": "1111"
+    },
+    {
+      "task": "sibling",
+      "variant": "0000"
+    },
+    {
+      "task": "sibling",
+      "variant": "1001"
+    },
+    {
+      "task": "sibling",
+      "variant": "0011"
+    },
+    {
+      "task": "sibling",
+      "variant": "1101"
+    },
+    {
+      "task": "sibling",
+      "variant": "0111"
+    },
+    {
+      "task": "sibling",
+      "variant": "0100"
+    },
+    {
+      "task": "sibling",
+      "variant": "1100"
+    },
+    {
+      "task": "sibling",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "sibling",
+      "variant": "omit_description"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0101"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "omit_description"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0110"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1101"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0010"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1000"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0111"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0100"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1010"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1011"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0001"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0000"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1100"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1001"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "0011"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1110"
+    },
+    {
+      "task": "reverse-title",
+      "variant": "1111"
+    },
+    {
+      "task": "plateau",
+      "variant": "1010"
+    },
+    {
+      "task": "plateau",
+      "variant": "1111"
+    },
+    {
+      "task": "plateau",
+      "variant": "omit_description"
+    },
+    {
+      "task": "plateau",
+      "variant": "0010"
+    },
+    {
+      "task": "plateau",
+      "variant": "1100"
+    },
+    {
+      "task": "plateau",
+      "variant": "1101"
+    },
+    {
+      "task": "plateau",
+      "variant": "0001"
+    },
+    {
+      "task": "plateau",
+      "variant": "1001"
+    },
+    {
+      "task": "plateau",
+      "variant": "0100"
+    },
+    {
+      "task": "plateau",
+      "variant": "0000"
+    },
+    {
+      "task": "plateau",
+      "variant": "1011"
+    },
+    {
+      "task": "plateau",
+      "variant": "1110"
+    },
+    {
+      "task": "plateau",
+      "variant": "batch_instruction"
+    },
+    {
+      "task": "plateau",
+      "variant": "1000"
+    },
+    {
+      "task": "plateau",
+      "variant": "0111"
+    },
+    {
+      "task": "plateau",
+      "variant": "0101"
+    },
+    {
+      "task": "plateau",
+      "variant": "0011"
+    },
+    {
+      "task": "plateau",
+      "variant": "0110"
+    }
+  ],
+  "hashes": {
+    "history_run.py": "9df8bda5846ef24f5c8c16e9c4ed3e34385142cd1f70d1a074f8dede17d2ad39",
+    "history_fixtures.py": "a7a68d2515ee46878d6a91464c3c395bd8940f567919f293bea065e4eb4b3069",
+    "history_cases.py": "3c3f75208339c63b226560cc6d4e3ab6b598231b97824e6670f088fafc650ef6",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "run.py": "87ebfafcf3e93d5682e90fe33679d39825fce93a1c8451a10d45ab248e8f763b",
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "tune.py": "444031999730b1115d3e41c371fc7fece3a30477adee0e1f8f0fd797f520674a",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "loop_run.py": "a3ffb8b9e6812edb2a3d62143f5cd7745b8c3ff180cd6b734ec9c0fb0bdc966f",
+    "loop_launch.py": "800f6228a27415d26a1f6b84c2d249e3a9372d31bd87941e2794d4f8daf7f4f4",
+    "loop_wire.py": "abd27f74da946f8fa177ec5fc036077c4ddefb6fa3356df0f6eaddd6bd16717b",
+    "loop_cases.py": "4516dfcd67a3687878fcf16198c83763af9dc870c8ead672255b5b5cf6e7c681",
+    "history_audit.py": "3b2fe3c74457410ef171eb23925b0d153dc6391d774fff5a0f7faf569b9b9489",
+    "batch_meter.py": "4ef2d143c6d3daa6f4ef412ebf8a7b0ed0596ad4eb940c8a89d561f93f752343",
+    "batch_run.py": "867d9c7c4c351e7f30509aa52048470b48dc0f1fe7f998449274de099f3e5c62"
+  },
+  "probe_hash": "bce1de6a0ff474e4e77074bb89a1a02db0b9bbd5251f43408d65a97d4102cc06",
+  "rule": "When several read-only checks are independent, issue them as separate Bash tool calls in the same response, waiting for results before any dependent step.",
+  "data_hash": "a2cb3253c9801a908e0e5e34a971cee8e7115a77a767914022920f0931f504f7"
+}

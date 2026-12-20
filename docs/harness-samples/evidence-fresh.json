@@ -1,0 +1,75 @@
+{
+  "ci_level": 0.95,
+  "comparisons": {
+    "evidence_vs_both": {
+      "accuracy_diff_pp": 0.0,
+      "accuracy_diff_pp_ci95": [
+        0.0,
+        0.0
+      ],
+      "arm": "evidence",
+      "baseline": "both",
+      "discordant": 0,
+      "gains": 0,
+      "losses": 0,
+      "mcnemar_p": 1.0
+    },
+    "review_vs_both": {
+      "accuracy_diff_pp": 0.0,
+      "accuracy_diff_pp_ci95": [
+        0.0,
+        0.0
+      ],
+      "arm": "review",
+      "baseline": "both",
+      "discordant": 0,
+      "gains": 0,
+      "losses": 0,
+      "mcnemar_p": 1.0
+    }
+  },
+  "draws": 10000,
+  "seed": 20261220,
+  "tasks": 36,
+  "totals": {
+    "both": {
+      "accuracy": 0.4166666666666667,
+      "accuracy_pct": 41.666666666666664,
+      "cost_per_pass": 0.0630981384,
+      "passes": 15,
+      "per_pass_reason": null,
+      "requests": 1020,
+      "requests_per_pass": 68.0,
+      "tasks": 36,
+      "tools": 1238,
+      "tools_per_pass": 82.53333333333333,
+      "usd": 0.946472076
+    },
+    "evidence": {
+      "accuracy": 0.4166666666666667,
+      "accuracy_pct": 41.666666666666664,
+      "cost_per_pass": 0.0673423832,
+      "passes": 15,
+      "per_pass_reason": null,
+      "requests": 1079,
+      "requests_per_pass": 71.93333333333334,
+      "tasks": 36,
+      "tools": 1329,
+      "tools_per_pass": 88.6,
+      "usd": 1.010135748
+    },
+    "review": {
+      "accuracy": 0.4166666666666667,
+      "accuracy_pct": 41.666666666666664,
+      "cost_per_pass": 0.1011287924,
+      "passes": 15,
+      "per_pass_reason": null,
+      "requests": 1689,
+      "requests_per_pass": 112.6,
+      "tasks": 36,
+      "tools": 2159,
+      "tools_per_pass": 143.93333333333334,
+      "usd": 1.516931886
+    }
+  }
+}

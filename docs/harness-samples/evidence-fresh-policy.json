@@ -1,0 +1,23 @@
+{
+  "flagged": [
+    "sphinx-doc__sphinx-7930",
+    "sphinx-doc__sphinx-8037",
+    "sphinx-doc__sphinx-9155",
+    "sympy__sympy-13744",
+    "sympy__sympy-16085",
+    "sympy__sympy-17010",
+    "sympy__sympy-17251",
+    "sympy__sympy-18630",
+    "sympy__sympy-18908",
+    "sympy__sympy-19601",
+    "sympy__sympy-20691",
+    "sympy__sympy-22402"
+  ],
+  "tasks": 36,
+  "passed": 15,
+  "gains": 0,
+  "losses": 0,
+  "requests": 1354,
+  "usd": 1.315851888,
+  "cost_per_pass": 0.0877234592
+}

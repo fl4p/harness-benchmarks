@@ -1,0 +1,28 @@
+{
+  "cases_sha256": "664125e8ccc48f3f465a89f5c1fe8d0148b09f17b60f13d6256aff17291d2f54",
+  "plan_sha256": "1714e4a906816f88e6aa9ba130d2f2951dcec4af6a3631efed2c2126d0a1a416",
+  "launch_sources_241359d3": {
+    "skills/delegate/scripts/delegate.py": "5c215728853f39b3137e8cd738834cb2ffbafa6c1e81ac567132ed80e48d44b2",
+    "skills/delegate/scripts/runtime.py": "c9cd56a62ce5eff0b13be052a003e034fa865638498e972fdab4cbfb6e1f037a",
+    "skills/delegate/scripts/routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+    "skills/delegate/scripts/telemetry.py": "02d95852c196e6bfca18a85ca8426a9c5b5c2dbd3da056fa31e95d707ad7b2fb"
+  },
+  "analysis_sha256": {
+    "benchmarks/harness/worker_selection.py": "9a9380f16f67bd0b26a7042a7528e7b9028e6b4c694ce6e3057f104f66f99c92",
+    "benchmarks/harness/review_escalation.py": "6cb0623cc792fc7cbc2874f8a751a3079795bb272b7dfd0fdcb3202b059bbf38",
+    "benchmarks/harness/tune_tasks.py": "50dd1196c874d9a1d272cbc898427c0125069cccc98b51b36ecddda6d3aebe87",
+    "benchmarks/harness/paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "benchmarks/harness/dsdig_worker_bench.py": "ddd3d95ef8bd33b683a73a613ecd52019bdfcf58bd411bf8f9b2c9de2f696ff1",
+    "benchmarks/harness/run.py": "7ab0ed0c152fcd75ae2bf5454b1c46314e5e28ac44f3d80e4290e24d33fedb4f",
+    "skills/delegate/scripts/delegate.py": "458ee043582ddebe32b369225b19159a47f6b1ed41fc5fa245faedb0f6da67f0",
+    "skills/delegate/scripts/field.py": "e58a014c2b17e1ae78842b88fd76b6304ed4599cb67d719cec3cf158c67b2240",
+    "skills/delegate/scripts/runtime.py": "c9cd56a62ce5eff0b13be052a003e034fa865638498e972fdab4cbfb6e1f037a",
+    "skills/delegate/scripts/routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d",
+    "skills/delegate/scripts/telemetry.py": "4782c6eecfd65350d552d8dd31e08ec846a06f4b7ea497d3a14c936b29d55cb3",
+    "skills/delegate/scripts/task_costs.py": "226df057cd9f8e1efb80fa4ff85bcfba384a4b967b6bd7578eb7f3856733b648"
+  },
+  "outputs_sha256": {
+    "worker-selection.csv": "2cf3bc0ad5c88f8411b06e53c19a92f00284921c756cc2c8f47f2bc65ad83f66",
+    "worker-production.json": "ef434611c8569f8824e6fe2692c4e0674bf96951cb3eb5336e5a47a909ac5943"
+  }
+}

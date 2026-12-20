@@ -1,0 +1,242 @@
+[
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "group",
+    "original": "5a8c6722f34bd0d15a760a1e33b3a3249656cf316900f7668ef4f71ae7536ee0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "11fb6de61c63d3d149207b5d23d6317848e1cfc1e8ff7294d678a28a3f72502a",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "plain",
+    "original": "470f79e32654dbff2781bf27b6a61337bfa4cf4e5ea6c92b8c14f9c78b1d88b0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "95aef07bcdac7166f9625c5e862ce2c91fc103c2441d2c16e74f7a49fe96466b",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "both",
+    "original": "a1caefebc26ce86eb9ecf86994bbc22a4f4315e35fdde89f8a5f3e6b0f329281",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "7985536210f1a9b67c729e48952cb1fcff636b1e2f1af5170d5246b53fc6f9f4",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "edit",
+    "original": "5a8c6722f34bd0d15a760a1e33b3a3249656cf316900f7668ef4f71ae7536ee0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "11fb6de61c63d3d149207b5d23d6317848e1cfc1e8ff7294d678a28a3f72502a",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "group",
+    "original": "06a918c5464b8293d536f8dba13bccce7fb474b5d6de62b4255bbb809b916833",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "bde56a62091b710600c6c6191dba531fdf268f334bc2224bda4365517ef12698",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "plain",
+    "original": "857d1368f3cb80354baed6b524984c46dcd3939de16596090574252a7bcd8f43",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "d11cc612371f031d81f038482d3bdcefcf8f68959259a2d8b6e419cfca75760f",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "edit",
+    "original": "08cd57e7a943104dac205e9153af33f395b80e77bd5161d13d9187cd9ecf17b5",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "feab9377134ee24caf9b71290762fd8f9386baed03da5af0e43c216b9cd9db34",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 1,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "both",
+    "original": "06a918c5464b8293d536f8dba13bccce7fb474b5d6de62b4255bbb809b916833",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "bde56a62091b710600c6c6191dba531fdf268f334bc2224bda4365517ef12698",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "edit",
+    "original": "470f79e32654dbff2781bf27b6a61337bfa4cf4e5ea6c92b8c14f9c78b1d88b0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "95aef07bcdac7166f9625c5e862ce2c91fc103c2441d2c16e74f7a49fe96466b",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "both",
+    "original": "5a8c6722f34bd0d15a760a1e33b3a3249656cf316900f7668ef4f71ae7536ee0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "11fb6de61c63d3d149207b5d23d6317848e1cfc1e8ff7294d678a28a3f72502a",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "group",
+    "original": "a1caefebc26ce86eb9ecf86994bbc22a4f4315e35fdde89f8a5f3e6b0f329281",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "7985536210f1a9b67c729e48952cb1fcff636b1e2f1af5170d5246b53fc6f9f4",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "plain",
+    "original": "470f79e32654dbff2781bf27b6a61337bfa4cf4e5ea6c92b8c14f9c78b1d88b0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "95aef07bcdac7166f9625c5e862ce2c91fc103c2441d2c16e74f7a49fe96466b",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "edit",
+    "original": "2d53fc89f9c7faa01ccf6ebb26a83c5ac481782c16c8bc77ce0d557da51997ce",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "0f80089cd0f13e922439b523ad4bd28ed3a1ce524f25ac62be190c0ee92cb6db",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "plain",
+    "original": "d51117fafc30948a6161cde79414c31ad31a8ae86a07ec0a7ef07af6e2abc5b6",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "ba75543a98af00885a6d40b8823b45c981b90090bbf534fb9ac3ec01ddb351f1",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "both",
+    "original": "0f61c6c102b66444ff3f44cd71cf0c926018c5c7ab68c68176cad283c748f464",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "0e3f097a08f26e1ac143d953279472b241425857c517ee51ac10e213c684706e",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 2,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "group",
+    "original": "a8d42e6f3526ab942baa7a28bc144ede6a6ac1041c148eaf9ec29eb42b66165a",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "2e910013de0711509a1ff1a4f87642fdd39d307e882f05776f87d8eb2aec5eb0",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "edit",
+    "original": "b1ec4b8ef7b85bce2eab70722dd7992b5274d9c7d7467bf5d619b773952266c8",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "ec7d9517220d4fb0512b0d0f09a1fc9269226b2b8b4413970bb3debc8926a277",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "group",
+    "original": "22746047c9aedd1e154ce9e1c4078e45bbd799d33862921b42a282981971917e",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "2715769207eef1e2a1fd0d3779ed8c9e6f1ed9ca3277ef4e94475aa120bbd449",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "both",
+    "original": "5a9f1e366d30b15efd8639715a840fce8c619f171ed511aab863081f3ef99636",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "9ec3d913ea1ddd4d8e0ad9d5e374235adf2c0355f07bd15bc0d4bf542ca4e429",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-25747",
+    "arm": "plain",
+    "original": "06b359873d91d19c6e3a48d1b86dda879804797cc3bcf9dc67d4e0bbfed07571",
+    "baseline": "e7bde9bf3becdb1c51fcdda9bf313330c8c91fe21e20d00a9616d6f94b5c7473",
+    "clean": "df10866c76d1178c62014d596deadc8850462c6250b5966509ca23acc185f6af",
+    "before": false,
+    "after": false
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "both",
+    "original": "5699c1816150e12dcc85a20fe4672ec99151be211d900a215b6eef2b2cc04f24",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "f0b9852943f524e43b75ff2f31275576240fe57a8d35e5a3ed5c2c80c0089089",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "plain",
+    "original": "470f79e32654dbff2781bf27b6a61337bfa4cf4e5ea6c92b8c14f9c78b1d88b0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "95aef07bcdac7166f9625c5e862ce2c91fc103c2441d2c16e74f7a49fe96466b",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "group",
+    "original": "a1caefebc26ce86eb9ecf86994bbc22a4f4315e35fdde89f8a5f3e6b0f329281",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "7985536210f1a9b67c729e48952cb1fcff636b1e2f1af5170d5246b53fc6f9f4",
+    "before": false,
+    "after": true
+  },
+  {
+    "rep": 3,
+    "task": "scikit-learn__scikit-learn-14141",
+    "arm": "edit",
+    "original": "470f79e32654dbff2781bf27b6a61337bfa4cf4e5ea6c92b8c14f9c78b1d88b0",
+    "baseline": "0675567f5d47e4cfd77fbccc8b1443da070d17662711fc5646ca39935f988a60",
+    "clean": "95aef07bcdac7166f9625c5e862ce2c91fc103c2441d2c16e74f7a49fe96466b",
+    "before": false,
+    "after": true
+  }
+]

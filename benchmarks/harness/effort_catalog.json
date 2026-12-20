@@ -1,0 +1,515 @@
+{
+  "dataset": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "tasks": {
+    "astropy__astropy-12907": {
+      "commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-13453": {
+      "commit": "19cc80471739bcb67b7e8099246b391c355023ee",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-13579": {
+      "commit": "0df94ff7097961e92fd7812036a24b145bc13ca8",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-13977": {
+      "commit": "5250b2442501e6c671c6b380536f1edb352602d1",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-14182": {
+      "commit": "a5917978be39d13cd90b517e1de4e7a539ffaa48",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-14309": {
+      "commit": "cdb66059a2feb44ee49021874605ba90801f9986",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-14365": {
+      "commit": "7269fa3e33e8d02485a647da91a5a2a60a06af61",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-14539": {
+      "commit": "c0a24c1dc957a3b565294213f435fefb2ec99714",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "astropy__astropy-14995": {
+      "commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "image": "49b1f196997434c2e2c1dbe10432038d4fdde1026814ee50c6d7a9f26f379f7d",
+      "origin": "rules-wide-screen"
+    },
+    "django__django-11141": {
+      "commit": "5d9cf79baf07fc4aed7ad1b06990532a65378155",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-11790": {
+      "commit": "b1d6b35e146aea83b171c1b921178bbaae2795ed",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-11815": {
+      "commit": "e02f67ef2d03d48128e7a118bf75f0418e24e8ac",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-11820": {
+      "commit": "c2678e49759e5c4c329bff0eeca2886267005d21",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-11951": {
+      "commit": "312049091288dbba2299de8d07ea3e3311ed7238",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12039": {
+      "commit": "58c1acb1d6054dfec29d0f30b1033bae6ef62aec",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12050": {
+      "commit": "b93a0e34d9b9b99d41103782b7e7aeabf47517e3",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12143": {
+      "commit": "5573a54d409bb98b5c5acdb308310bed02d392c2",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12193": {
+      "commit": "3fb7c12158a2402f0f80824f6778112071235803",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12273": {
+      "commit": "927c903f3cd25c817c21738328b53991c035b415",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12304": {
+      "commit": "4c1b401e8250f9f520b3c7dc369554477ce8b15a",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12713": {
+      "commit": "5b884d45ac5b76234eca614d90c83b347294c332",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12741": {
+      "commit": "537d422942b53bc0a2b6a51968f379c0de07793c",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12774": {
+      "commit": "67f9d076cfc1858b94f9ed6d1a5ce2327dcc8d0d",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-12858": {
+      "commit": "f2051eb8a7febdaaa43bd33bf5a6108c5f428e59",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-15731": {
+      "commit": "93cedc82f29076c824d476354527af1150888e4f",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-15814": {
+      "commit": "5eb6a2b33d70b9889e1cafa12594ad6f80773d3a",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-15851": {
+      "commit": "b4817d20b9e55df30be0b1b2ca8c8bb6d61aab07",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-15863": {
+      "commit": "37c5b8c07be104fd5288cd87f101e48cb7a40298",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-15930": {
+      "commit": "63884829acd207404f2a5c3cc1d6b4cd0a822b70",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-16139": {
+      "commit": "d559cb02da30f74debbb1fc3a46de0df134d2d80",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-16333": {
+      "commit": "60a7bd89860e504c0c33b02c78edcac87f6d1b5a",
+      "image": "ebc1161d05e91e95a8ce543f4deaf97430fa11432092412bbf93e5092588cde9",
+      "origin": "bash-field-candidates"
+    },
+    "django__django-9296": {
+      "commit": "84322a29ce9b0940335f8ab3d60e55192bef1e50",
+      "image": "1bdcbfa325413aae8509eaac4f8858967c854e51e847f0494a717878bcbf026c",
+      "origin": "bash-field-candidates"
+    },
+    "matplotlib__matplotlib-25311": {
+      "commit": "430fb1db88843300fb4baae3edc499bbfe073b0c",
+      "image": "197866e7c88437f85a6e82806e3a22c512b0422882bb2acbd6bda99026b776d1",
+      "origin": "rules-extra-screen"
+    },
+    "matplotlib__matplotlib-25332": {
+      "commit": "66ba515e671638971bd11a34cff12c107a437e0b",
+      "image": "197866e7c88437f85a6e82806e3a22c512b0422882bb2acbd6bda99026b776d1",
+      "origin": "rules-extra-screen"
+    },
+    "mwaskom__seaborn-3069": {
+      "commit": "54cab15bdacfaa05a88fbc5502a5b322d99f148e",
+      "image": "cb2a7d4eeadf5c746f7d0f25718a9c175dfd0cc5ae9c5d907fd5a85714f629f8",
+      "origin": "rules-wide-screen"
+    },
+    "mwaskom__seaborn-3187": {
+      "commit": "22cdfb0c93f8ec78492d87edb810f10cb7f57a31",
+      "image": "cb2a7d4eeadf5c746f7d0f25718a9c175dfd0cc5ae9c5d907fd5a85714f629f8",
+      "origin": "rules-wide-screen"
+    },
+    "pallets__flask-5014": {
+      "commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "image": "cb32d66ce18f267d5f4acdc42387a1c2d19622a1305908a0a837e96d72e12795",
+      "origin": "rules-wide-screen"
+    },
+    "pydata__xarray-3095": {
+      "commit": "1757dffac2fa493d7b9a074b84cf8c830a706688",
+      "image": "bf53fb114d85a90d5b31d237c6cd0098f2b63b886ca09180f12d40f505ffa683",
+      "origin": "rules-extra-screen"
+    },
+    "pydata__xarray-3151": {
+      "commit": "118f4d996e7711c9aced916e6049af9f28d5ec66",
+      "image": "bd99344c9fa502356646eb637c203344f2a4d08a633e8ea7e4d4645083b44d2c",
+      "origin": "rules-wide-screen"
+    },
+    "pydata__xarray-3677": {
+      "commit": "ef6e6a7b86f8479b9a1fecf15ad5b88a2326b31e",
+      "image": "bd99344c9fa502356646eb637c203344f2a4d08a633e8ea7e4d4645083b44d2c",
+      "origin": "rules-wide-screen"
+    },
+    "pydata__xarray-4075": {
+      "commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "image": "bd99344c9fa502356646eb637c203344f2a4d08a633e8ea7e4d4645083b44d2c",
+      "origin": "rules-wide-screen"
+    },
+    "pydata__xarray-4629": {
+      "commit": "a41edc7bf5302f2ea327943c0c48c532b12009bc",
+      "image": "bd99344c9fa502356646eb637c203344f2a4d08a633e8ea7e4d4645083b44d2c",
+      "origin": "rules-wide-screen"
+    },
+    "pydata__xarray-4966": {
+      "commit": "37522e991a32ee3c0ad1a5ff8afe8e3eb1885550",
+      "image": "bf53fb114d85a90d5b31d237c6cd0098f2b63b886ca09180f12d40f505ffa683",
+      "origin": "rules-extra-screen"
+    },
+    "pydata__xarray-6461": {
+      "commit": "851dadeb0338403e5021c3fbe80cbc9127ee672d",
+      "image": "bf53fb114d85a90d5b31d237c6cd0098f2b63b886ca09180f12d40f505ffa683",
+      "origin": "rules-extra-screen"
+    },
+    "pydata__xarray-7229": {
+      "commit": "3aa75c8d00a4a2d4acf10d80f76b937cadb666b7",
+      "image": "bf53fb114d85a90d5b31d237c6cd0098f2b63b886ca09180f12d40f505ffa683",
+      "origin": "rules-extra-screen"
+    },
+    "pydata__xarray-7233": {
+      "commit": "51d37d1be95547059251076b3fadaa317750aab3",
+      "image": "bf53fb114d85a90d5b31d237c6cd0098f2b63b886ca09180f12d40f505ffa683",
+      "origin": "rules-extra-screen"
+    },
+    "pydata__xarray-7393": {
+      "commit": "41fef6f1352be994cd90056d47440fe9aa4c068f",
+      "image": "bd99344c9fa502356646eb637c203344f2a4d08a633e8ea7e4d4645083b44d2c",
+      "origin": "rules-wide-screen"
+    },
+    "pylint-dev__pylint-4970": {
+      "commit": "40cc2ffd7887959157aaf469e09585ec2be7f528",
+      "image": "76ac669db0b7a59e1e4a24753e5b2f35a5498b2522597fa7b21ef6fd3b36a28e",
+      "origin": "rules-wide-screen"
+    },
+    "pylint-dev__pylint-6386": {
+      "commit": "754b487f4d892e3d4872b6fc7468a71db4e31c13",
+      "image": "9c9aac15c098f10d7dad2bd729d092614ce7433f604117979e40ab5d89fd978c",
+      "origin": "rules-extra-screen"
+    },
+    "pylint-dev__pylint-6903": {
+      "commit": "ca80f03a43bc39e4cc2c67dc99817b3c9f13b8a6",
+      "image": "9c9aac15c098f10d7dad2bd729d092614ce7433f604117979e40ab5d89fd978c",
+      "origin": "rules-extra-screen"
+    },
+    "pytest-dev__pytest-5631": {
+      "commit": "cb828ebe70b4fa35cd5f9a7ee024272237eab351",
+      "image": "fe3b1c9b0ef2091525447f0bc8456b33d07e50c476cd73c96e267db0b16c875f",
+      "origin": "rules-pytest-screen"
+    },
+    "pytest-dev__pytest-5809": {
+      "commit": "8aba863a634f40560e25055d179220f0eefabe9a",
+      "image": "fe3b1c9b0ef2091525447f0bc8456b33d07e50c476cd73c96e267db0b16c875f",
+      "origin": "rules-pytest-screen"
+    },
+    "pytest-dev__pytest-7571": {
+      "commit": "422685d0bdc110547535036c1ff398b5e1c44145",
+      "image": "fe3b1c9b0ef2091525447f0bc8456b33d07e50c476cd73c96e267db0b16c875f",
+      "origin": "rules-pytest-screen"
+    },
+    "pytest-dev__pytest-7982": {
+      "commit": "a7e38c5c61928033a2dc1915cbee8caa8544a4d0",
+      "image": "29a0d309736d3e92675c9e7226b85acac0362ee4b84d834b89146c9060e7f143",
+      "origin": "rules-pytest-screen"
+    },
+    "scikit-learn__scikit-learn-14141": {
+      "commit": "3d997697fdd166eff428ea9fd35734b6a8ba113e",
+      "image": "e1ad12462764454b0be40c10c8c9f76390e23b3b725329c2ae18b70f23efad6e",
+      "origin": "rules-wide-screen"
+    },
+    "scikit-learn__scikit-learn-25747": {
+      "commit": "2c867b8f822eb7a684f0d5c4359e4426e1c9cfe0",
+      "image": "e1ad12462764454b0be40c10c8c9f76390e23b3b725329c2ae18b70f23efad6e",
+      "origin": "rules-wide-screen"
+    },
+    "sphinx-doc__sphinx-7454": {
+      "commit": "aca3f825f2e4a8817190f3c885a242a285aa0dba",
+      "image": "a54c914d1169386ce55915d7c9913ed03df378fd0416cdb7ec9b330cfda051db",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-7889": {
+      "commit": "ec9af606c6cfa515f946d74da9b51574f2f9b16f",
+      "image": "a54c914d1169386ce55915d7c9913ed03df378fd0416cdb7ec9b330cfda051db",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-7910": {
+      "commit": "27ac10de04697e2372d31db5548e56a7c6d9265d",
+      "image": "a54c914d1169386ce55915d7c9913ed03df378fd0416cdb7ec9b330cfda051db",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-9230": {
+      "commit": "567ff22716ac258b9edd2c1711d766b440ac0b11",
+      "image": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-9258": {
+      "commit": "06107f838c28ab6ca6bfc2cc208e15997fcb2146",
+      "image": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-9281": {
+      "commit": "8ec06e9a1bd862cd713b9db748e039ccc7b3e15b",
+      "image": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-9320": {
+      "commit": "e05cef574b8f23ab1b57f57e7da6dee509a4e230",
+      "image": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "origin": "rules-nondjango-screen"
+    },
+    "sphinx-doc__sphinx-9591": {
+      "commit": "9ed054279aeffd5b1d0642e2d24a8800389de29f",
+      "image": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "origin": "bash-field-candidates"
+    },
+    "sphinx-doc__sphinx-9698": {
+      "commit": "f050a7775dfc9000f55d023d36d925a8d02ccfa8",
+      "image": "0a8f9051dfe17955816a9febc8f7b9825e452b1667df9b43ce947cd3da882b10",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-12419": {
+      "commit": "479939f8c65c8c2908bbedc959549a257a7c0b0b",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-12481": {
+      "commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-13031": {
+      "commit": "2dfa7457f20ee187fbb09b5b6a1631da4458388c",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-13372": {
+      "commit": "30379ea6e225e37833a764ac2da7b7fadf5fe374",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-13480": {
+      "commit": "f57fe3f4b3f2cab225749e1b3b38ae1bf80b62f0",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-13551": {
+      "commit": "9476425b9e34363c2d9ac38e9f04aa75ae54a775",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-14711": {
+      "commit": "c6753448b5c34f95e250105d76709fe4d349ca1f",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-15017": {
+      "commit": "6810dee426943c1a2fe85b5002dd0d4cf2246a05",
+      "image": "44a1711f956e0f6ea1a9e4519b30adbd62cce9523200a68f6d40f8bd785caf09",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-15345": {
+      "commit": "9ef28fba5b4d6d0168237c9c005a550e6dc27d81",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-15349": {
+      "commit": "768da1c6f6ec907524b8ebbf6bf818c92b56101b",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-15599": {
+      "commit": "5e17a90c19f7eecfa10c1ab872648ae7e2131323",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-15809": {
+      "commit": "28d913d3cead6c5646307ffa6540b21d65059dfd",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-15875": {
+      "commit": "b506169ad727ee39cb3d60c8b3ff5e315d443d8e",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-15976": {
+      "commit": "701441853569d370506514083b995d11f9a130bd",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-16766": {
+      "commit": "b8fe457a02cc24b3470ff678d0099c350b7fef43",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-16792": {
+      "commit": "09786a173e7a0a488f46dd6000177c23e5d24eed",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-16886": {
+      "commit": "c50643a49811e9fe2f4851adff4313ad46f7325e",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-17655": {
+      "commit": "f5e965947af2410ded92cfad987aaf45262ea434",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "bash-field-candidates"
+    },
+    "sympy__sympy-18189": {
+      "commit": "1923822ddf8265199dbd9ef9ce09641d3fd042b9",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-18698": {
+      "commit": "3dff1b98a78f28c953ae2140b69356b8391e399c",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-19040": {
+      "commit": "b9179e80d2daa1bb6cba1ffe35ca9e6612e115c9",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-19495": {
+      "commit": "25fbcce5b1a4c7e3956e6062930f4a44ce95a632",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-19954": {
+      "commit": "6f54459aa0248bf1467ad12ee6333d8bc924a642",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-20428": {
+      "commit": "c0e85160406f9bf2bcaa2992138587668a1cd0bc",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-20916": {
+      "commit": "82298df6a51491bfaad0c6d1980e7e3ca808ae93",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-21596": {
+      "commit": "110997fe18b9f7d5ba7d22f624d156a29bf40759",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-21847": {
+      "commit": "d9b18c518d64d0ebe8e35a98c2fb519938b9b151",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-22456": {
+      "commit": "a3475b3f9ac662cd425157dd3bdb93ad7111c090",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-22714": {
+      "commit": "3ff4717b6aef6086e78f01cdfa06f64ae23aed7e",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-22914": {
+      "commit": "c4e836cdf73fc6aa7bab6a86719a0f08861ffb1d",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-23534": {
+      "commit": "832c24fec1046eaa544a4cab4c69e3af3e651759",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-23824": {
+      "commit": "39de9a2698ad4bb90681c0fdb70b30a78233145f",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-23950": {
+      "commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-24066": {
+      "commit": "514579c655bf22e2af14f0743376ae1d7befe345",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-24443": {
+      "commit": "809c53c077485ca48a206cee78340389cb83b7f1",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-24539": {
+      "commit": "193e3825645d93c73e31cdceb6d742cc6919624d",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    },
+    "sympy__sympy-24562": {
+      "commit": "b1cb676cf92dd1a48365b731979833375b188bf2",
+      "image": "c8f0dd3674cb20f112cbeae1a30798869efcb367a74a5fd7b05104e925a6e305",
+      "origin": "rules-nondjango-screen"
+    }
+  }
+}

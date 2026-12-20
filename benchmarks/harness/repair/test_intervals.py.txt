@@ -1,0 +1,34 @@
+import pytest
+from intervals import merge_intervals, LRUCache, parse_duration
+
+
+def test_merge_basic():
+    assert merge_intervals([[1, 3], [2, 6], [8, 10]]) == [[1, 6], [8, 10]]
+
+def test_merge_unsorted_and_touching():
+    assert merge_intervals([[5, 7], [1, 2], [2, 4]]) == [[1, 4], [5, 7]]
+
+def test_merge_contained():
+    assert merge_intervals([[1, 10], [2, 3]]) == [[1, 10]]
+
+def test_lru_evicts_least_recently_used():
+    c = LRUCache(2)
+    c.put("a", 1); c.put("b", 2)
+    assert c.get("a") == 1
+    c.put("c", 3)
+    assert c.get("b") is None and c.get("a") == 1 and c.get("c") == 3
+
+def test_lru_update_existing():
+    c = LRUCache(2)
+    c.put("a", 1); c.put("b", 2); c.put("a", 10); c.put("c", 3)
+    assert c.get("a") == 10 and c.get("b") is None
+
+def test_duration():
+    assert parse_duration("1h30m") == 5400
+    assert parse_duration("1h5m10s") == 3910
+    assert parse_duration("45s") == 45
+
+def test_duration_rejects_garbage():
+    for bad in ["", "10", "5x", "h", "1h1h"]:
+        with pytest.raises(ValueError):
+            parse_duration(bad)

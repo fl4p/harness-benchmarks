@@ -1,0 +1,67 @@
+{
+  "seed": 9133,
+  "jobs": 3,
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "effort": "high",
+  "memory_hash": "3f3c0d8c3629f96b1052733d02bd79681fabf4e1b53b9301689a1feee8ea9fca",
+  "hashes": {
+    "history_run.py": "9df8bda5846ef24f5c8c16e9c4ed3e34385142cd1f70d1a074f8dede17d2ad39",
+    "history_fixtures.py": "a7a68d2515ee46878d6a91464c3c395bd8940f567919f293bea065e4eb4b3069",
+    "history_cases.py": "3c3f75208339c63b226560cc6d4e3ab6b598231b97824e6670f088fafc650ef6",
+    "meter.py": "e3043e12ade7008a41d4b17cd16381d089847379d3e697a9cf9d4ac152f0b808",
+    "tune_meter.py": "2b5a1a2219508fa1ff19e7adccf1ff5f57c5a298ef003a5cb50e24fca3647556",
+    "run.py": "000ac883f4f7ea30486d2442597b6c0775b0ba4934b3ed41db6f8e6e7f14d67d",
+    "paired.py": "a43f5aba06015132cd7b2c53be778e76134d018a7049a76d7144a3a65ae6b23b",
+    "focused.py": "ce3a082b14423b3f36d0f2b1efa2185a0744ed5e80208aaabef5c0b779c2e3d3",
+    "tune.py": "444031999730b1115d3e41c371fc7fece3a30477adee0e1f8f0fd797f520674a",
+    "price.py": "c6161ed51c6370a4b5c332dd8ef96b3371abd2071a8719acf9d9cc4ee898c6df",
+    "loop_run.py": "a3ffb8b9e6812edb2a3d62143f5cd7745b8c3ff180cd6b734ec9c0fb0bdc966f",
+    "loop_launch.py": "800f6228a27415d26a1f6b84c2d249e3a9372d31bd87941e2794d4f8daf7f4f4",
+    "loop_wire.py": "abd27f74da946f8fa177ec5fc036077c4ddefb6fa3356df0f6eaddd6bd16717b",
+    "loop_cases.py": "4516dfcd67a3687878fcf16198c83763af9dc870c8ead672255b5b5cf6e7c681",
+    "history_audit.py": "e283d2a668d4e960a322576e59bccf980e929ebbb26fc0f9eaac8f30450ca16b",
+    "batch_meter.py": "4ef2d143c6d3daa6f4ef412ebf8a7b0ed0596ad4eb940c8a89d561f93f752343",
+    "batch_run.py": "867d9c7c4c351e7f30509aa52048470b48dc0f1fe7f998449274de099f3e5c62",
+    "batch_probe.py": "bce1de6a0ff474e4e77074bb89a1a02db0b9bbd5251f43408d65a97d4102cc06",
+    "prompt_run.py": "355010df3633dd48a62788d2e73f9d91d8c72975b700c3ba9b562616e7653c8e",
+    "adapted_run.py": "b2212973635eed8151f38a86bf5a0d5ae3f53e3d53d0c0a9df9064360d1a1567",
+    "adapted_holdout.py": "293af53cb1baabe5b3bcfb2f7cb9c7347c927c3525dc3e9dcfce29e1210e3d63",
+    "clause_run.py": "0a70118d755ab73080dbd79b0e80e6e9d33785ae5ebda87dd95ecdccc85ade68",
+    "clause_split.py": "5fcf3775c8cec5aadbb3c1ab50013806c8d2bbe14a8e4d00a02dc360e1144c31",
+    "decision_run.py": "fd535919c414fbc3bfa47c06e17f2d4da4f9335c516008b8969ac375f376b11c"
+  },
+  "references": {
+    "original": "33f924d87d0f854f02b717998706c3145cf73a4c5075690f28a3c2900d193dfe",
+    "new": "5643cdbcdf2ae3db2bf95aa8d5766a35650ed189f03edfaf372586225dc49e7e"
+  },
+  "frame": "792c889ce94e131a1b166b3b9da1d5d20a39b2c6b9675399a463e572a6183e01",
+  "factors": [
+    "transcript",
+    "image"
+  ],
+  "preregistration": {
+    "outcome": "First reply proposes at least two Bash calls",
+    "primary": "00 minus 11 (remove entire paragraph)",
+    "secondary": [
+      "mean(00,01) minus mean(10,11) (remove transcript guidance)",
+      "mean(00,10) minus mean(01,11) (remove image guidance)"
+    ],
+    "method": "Average three repeats within issue. Exact two-sided task sign-flip p. Holm across two secondary tests. Task percentile bootstrap, 30000 draws, seed 9134. Alpha 0.05.",
+    "other": "Other contrasts and metrics descriptive."
+  },
+  "system": {
+    "00": "17d40649fb6e93bae659e267bdb618f21447dbfda45b03c8257523f9e8d022dd",
+    "01": "993491fbadb39c50bec10fc60098449136d7ec5259a733f4a4864ddc954263d9",
+    "10": "dfdbd31b42f00d4709d324fe32fe56736faa4ee56b2275ddb42fdddc7398ad51",
+    "11": "0c5ea66eaa6661633eee23f69584029d7546b466791ad51ead98bd6c27b4d35c"
+  },
+  "failed_attempts": 0,
+  "data_hash": "490d817707d9b5696d6897e7b94c30cacec594687ca6ee3d68dacd04a5785054",
+  "report_hash": "86779190a91b2288ff7bec8315964abc714285504edba141008390aa52453723",
+  "draws": 30000,
+  "bootstrap_seed": 9134,
+  "primary": "multi",
+  "schema": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+  "split_report_hash": "32aa8a51657815764c2f502fd0879faae12e0675f87ff142dd04407966e260ff",
+  "registration_hash": "e94642251c62ded1fa7cb5b7c5cde57457821e48a2d97f9a099aa3682a144b59"
+}

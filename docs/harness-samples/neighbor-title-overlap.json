@@ -1,0 +1,84 @@
+{
+  "primary": {
+    "omitted": [
+      "pytest-dev__pytest-5559"
+    ],
+    "tasks": 157,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": 0.424628450106157,
+      "ci95": [
+        -2.547770700636942,
+        3.397027600849256
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.8895912170410156
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 6.363636363636371,
+      "ci95": [
+        2.4443109147604187,
+        10.456640287995477
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "replication": {
+    "omitted": [
+      "pytest-dev__pytest-5555"
+    ],
+    "tasks": 90,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -1.1111111111111127,
+      "ci95": [
+        -4.074074074074074,
+        1.8518518518518545
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.6334228515625
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 3.7892923783551025,
+      "ci95": [
+        -2.664499079308925,
+        10.780385123035868
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "combined": {
+    "omitted": [
+      "pytest-dev__pytest-5555",
+      "pytest-dev__pytest-5559"
+    ],
+    "tasks": 247,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -0.13495276653171517,
+      "ci95": [
+        -2.2941970310391357,
+        2.024291497975711
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 1.0
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 5.353017411393468,
+      "ci95": [
+        1.8071464417855831,
+        9.071007567412753
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  }
+}

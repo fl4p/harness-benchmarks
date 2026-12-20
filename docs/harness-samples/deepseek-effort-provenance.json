@@ -1,0 +1,27 @@
+{
+  "archive_sha256": "798a83a765ca84129616661fb7963c0a78d68ade14bee4cb412c8fc83f2e8e4f",
+  "exports": {
+    "deepseek-effort.csv": "6efd66b0c9eb109c5d4a70810371d579ad08fcce3fde99421200166208f31d40",
+    "deepseek-transfer.json": "02770b0a6f877ac62e31f61a1a2f03612b6a9328fe059ac14613461dd6ae5d01",
+    "deepseek-usage.csv": "ee6e5ff1c50fe4d0a0056cf3c09e65e120ae3dee3c1ea4d5e1ce682aee558ba9",
+    "pi-effort.csv": "728a345185b9e7af9c32be2c65587d7ad69de008b1cce4c310d1abe561cbcaec",
+    "pi-effort.json": "4ff25ef63ac0bb175bfad15524f1c5b7f481b53e236fd8e1512f60a8754fa223"
+  },
+  "inputs": {
+    "analysis-plan.md": "ff3465dab6e93d98f76c2a1470c6265846ed2e0e42fa28f1c0acca0ed65a44e9",
+    "live/plan.json": "294cc56b0d757689b33ac3ca38c5d52ab7822e7906eccc1d857753631dea4281",
+    "recheck.py": "501ee6832b47afe3cfc648e87fa0b553e68479743652902bd3db2f79860d936e",
+    "smoke/plan.json": "294cc56b0d757689b33ac3ca38c5d52ab7822e7906eccc1d857753631dea4281",
+    "snapshot/benchmarks/harness/deepseek_effort.py": "cde2468b5a4d2f38ec8b00a3381b81f812c65dbe2e6bb3bfa96c5fcd7ba2ac1a",
+    "snapshot/benchmarks/harness/deepseek_transfer.py": "b074a7c17726803bbba6a75ce6a315d63af5f132405c2de2a7cd505c6309da0c",
+    "snapshot/benchmarks/harness/deepseek_usage.py": "0ac4341e9233e877706d48e03da754e42cb1edaa923067e6c7cb511e9e404cae",
+    "snapshot/benchmarks/harness/four_run.py": "f8e3a3967816cece2320d235e1891f52f072c9d6ccdd8286f0733595ebab164f",
+    "snapshot/benchmarks/harness/historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+    "snapshot/benchmarks/harness/neighbor_run.py": "838bb7c28095ef77fec6e761d9d5e644f1df7c590547ee04f6de3a88d07dcf5a",
+    "snapshot/benchmarks/harness/pi_effort_pairs.py": "8d6063a9a50ec0f8affe1af993a089e44631582362494dfa7d1e571e2040b595",
+    "snapshot/benchmarks/harness/pi_effort_report.py": "80af7b71c8db4640ccd17f75623d6b2312151d046c8f442d65c57afd7c33313f",
+    "snapshot/benchmarks/harness/swebench_container_runtime.py": "74ad78ce286727f2cbe9a5213859cb7ddd519d69f2950f8aa1a346e27fa258ac",
+    "snapshot/skills/delegate/scripts/runtime.py": "3779eb6c035e131e7745e078ab37b9cac202f25a79bef194468c9454a9a67aa2",
+    "snapshot/skills/delegate/scripts/telemetry.py": "f2181b95be94eda5560034970eca4b5edb104b8163834d17a689e6cf286ca9c5"
+  }
+}

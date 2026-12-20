@@ -1,0 +1,90 @@
+id,verdict,evidence
+C0102,F,rank_model.select calls disjoint on a combined list. study.disjoint rejects duplicates inside it.
+C0107,R,Paired metrics require positive targets. Absent targets still contribute to extras and total charts.
+C0108,U,rank_model.apply keeps a reading on the stated comparison. An independent veto requirement is unspecified.
+C0110,S,rank_trial.run reports len(target) for positions even though the seal asks for attempted positions.
+C0111,S,rank_trial.seal records sizes and seeds. Verifying hashes captured during the run cannot exclude earlier regeneration.
+C0112,R,The split definitions are bound through final_base code. No independent timestamp requirement was established.
+C0113,R,The exact-key validators cited do not consume the rank output on this path.
+C0205,S,presence_trial saves the original audit. control checks a later schema with an added recount.
+C0206,S,decision_data.labelled pairs by position. A stale but internally matched dev2 and probe pair can corrupt tuning evidence.
+C0301,U,The positional risk is real but curve_dev.devset rejects the proposed standalone row swap by hash.
+C0304,S,read_diode.unpack supplies no predictions for an unavailable row. curve_probe skips the row before recovery.
+C0305,S,study.preexisting omits a full sign-training source list. This leaves an exclusion gap without establishing actual overlap.
+C0401,U,"The current mode replaces heights. edge_trial.run also compares to original quick rows, which the answer overlooks."
+C0409,S,edge_trial.predict changes both height estimation and geometry relative to the original quick rows.
+C0410,S,Even current uses field medians. A comparison between the modes isolates a different effect from a comparison with quick.
+C0413,F,validation_run.prior calls the original first-draw screen. The second-draw substitutions are isolated.
+C0601,R,The gapped input described is outside the contiguous training convention and the answer acknowledges this.
+C0607,F,contact_trial.samples runs a second if with an else that adds the 120 crossdev charts to the 720.
+C0702,S,compare_trial.report accepts matching plan file hashes without checking the current curve recipe.
+C0704,R,"A 48-item final chunk fails baseline when called directly, but the normal controls entry point calls challenge."
+C0705,U,given overwrites repeated keys. Frozen pathhold checks uniqueness and a changed evaluation denominator is unproven.
+C0706,U,probe_stamp omits the dense_grid dependency. The effect on the specified score is unclear.
+C0708,S,report checks the saved plan hash but skips the curve recipe check implemented in lock_curve.
+C0710,F,There is no controls key in sizes. The controls CLI calls challenge directly and cannot reach this alleged partial chunk.
+C0801,S,A stale internally consistent probe pair can pass devset while labelled pairs rows with current truth by position.
+C0802,S,read_base reuses existing blocks. Matching source and row hashes do not bind the saved numeric predictions.
+C0903,S,refine.recipe leaves the development inputs outside the binding. Dataset drift can change tuning evidence.
+C0904,S,decision_data.group checks matching query keys. A swapped field payload with the same keys need not fail.
+C0905,R,No field is made for unavailable inputs in the ordinary path. The alleged stale status requires a different producer.
+C0907,U,The disabled branch is real but intent of the fixed policy is unspecified. The other rules are unused.
+C1006,S,"make_roles changes the dash patterns themselves, so a failed transfer need not imply a failed binding."
+C1102,S,Calibration.c_of_y and y_of_c apply the log transform even for a linear fit. A synthetic identity returned 100 at 2.
+C1103,S,mlcc_vector._si lowercases the capital omega to an absent dictionary key. Reproduced on the snapshot.
+C1104,S,paper_line_marker._collect expands grouped vertical segments but drops unchained horizontal tick groups.
+C1105,S,calibrate_axes skips the subunit correction for a 1 to 100 nF ladder. The plain decade path uses raw values.
+C1106,S,_si loses case. Both MOhm and mOhm returned the milli factor and the omega symbol returned no result.
+C1205,U,Stale current clears partial hold. Actual subsequent charging also depends on power control outside this snapshot.
+C1301,S,expand_caption_bbox_to_axis_labels expects separate title tokens. A whole ISD unit string misses the left extension.
+C1302,S,_combined_axis_token requires horizontal proximity and baseline alignment. A vertically stacked suffix can be lost.
+C1303,S,The accepted left title sets lack an unsplit ISD or IF token and omit the extra margin.
+C1304,S,blank_rotated_words uses the leftmost numeric word even if it is an in-plot callout. A label to its left can be erased.
+C1305,U,A unit above the anchor misses the same-row and below cases. The need to treat that as horizontal-axis evidence is unclear.
+C1306,S,The left expansion requires current and the bottom requires voltage. A transposed chart loses the left voltage extension.
+C1401,U,The filter excludes short and digit-only words by design. An actual trace misread needs downstream evidence.
+C1402,U,A 6-point row filter exists. The helper is specialized for horizontal current axes and the alleged loss of the chart is unclear.
+C1403,U,The upward unit case is excluded. Its suitability as evidence of horizontal orientation remains unresolved.
+C1404,U,A single unit letter survives the two-letter filter. Corruption of the sampled trace is unverified.
+C1405,S,Whole-token ISD and VSD variants miss the split-token crop extensions in the body-diode branch.
+C1406,S,_axis_unit_evidenced includes its anchor in the compact text without checking orientation. A tall word can supply its own unit.
+C1501,S,_translated_rival treats seated endpoints as enumerated even when they lie beyond the endpoint search in _register.
+C1502,U,Intermediate gray values survive suppression. A full shifted chart passing the remaining checks was not demonstrated.
+C1601,S,Both Calibration conversion methods ignore y_log on linear fits. This earlier revision has the same implementation.
+C1602,S,The plain log path uses 1 to 100 nF as raw pF because subunit conversion requires a smaller tick.
+C1603,S,The omega lookup fails because the lowercase key is absent in this earlier version too.
+C1604,S,The omega unit follows the same failed lookup in _si before conversion.
+C1605,R,The zero boundary concerns VDS magnitude handling outside the assigned vector MLCC path.
+C1606,S,The nF unit correction in _subunit_log_capacitance_y_fit skips a log scale starting at 1.
+C1701,S,_bindings_disagree compares only common keys. A first result with a missing tick can win over a failed sibling.
+C1702,S,_register chooses the closest interior candidate even when two split pieces are within tolerance.
+C1802,R,Raising on the ordinary path is deliberate fail-fast behavior. The fail-closed caller separately records errors.
+C1901,S,"holiday_band is validated against holiday_charge but may exceed the effective ceiling, making band release unreachable."
+C1902,U,The partial floor uses the full-charge reference. Whether it forces positive charging also depends on the plant and power limits.
+C2002,U,Multiple same-side grids reach nearest selection. Ambiguity after the remaining checks depends on panel geometry.
+C2003,S,Parsed numeric identifiers lose punctuation. Title deduplication can collapse two distinct figure names.
+C2004,S,The formula branch sets orientation even for a different RDS family. A neighboring non-temperature formula can select a side.
+C2103,S,"Missing legend entries are checked by label text alone, so two entry identities can collapse."
+C2105,S,Marker support uses the raw vertex list. Repeating one marked vertex can move a fraction from half to two thirds before deduplication.
+C2201,S,"The formula patterns accept spaces but omit underscores in R_DS, T_J and I_D. This removes formula evidence."
+C2203,S,The short RDS(on) vs Tj caption fails the resistance patterns and the compact name without vs.
+C2301,U,Unsupported prefixes can still leave a searchable suffix. Loss of both panels is too broad.
+C2302,S,On followed by a spaced dash and Resistance exceeds the single optional delimiter.
+C2303,S,Dash normalization preserves surrounding spaces. The On-State expression accepts only one separator.
+C2304,S,Temperature validation replaces the degree glyph but skips dash normalization. An en dash can fail axis identity.
+C2305,S,_build_panel and later axis checks use the unnormalized dash even after the title gate has succeeded.
+C2306,S,normalize_dashes turns a discretionary soft hyphen into a visible separator inside the required word resistance.
+C2401,U,The late cap has no local PSU guard. Its effect on the PSU output depends on which mode paths execute.
+C2402,S,_cvHoldStep first decays the ceiling then can raise it on a fresh current frame without reapplying the decay bound.
+C2403,S,cellLate has no expiry condition. lfStuckWatchdog consults cellLateCap even after the voltage has expired in battery mode.
+C2405,U,balancingMode is constant false. Whether balancing and the stated termination trigger coexist needs external state.
+C2501,S,digitize_panel tracks used labels instead of entry identities. Two entries sharing a label can hide one missing series.
+C2502,S,_collect prefers fill over stroke. Contrasting fill can remove same-colour marker evidence used by _signature_at.
+C2504,S,The signature fraction uses raw N before repeated vertices are removed. A duplicate changes the vote.
+C2505,S,Separate edge drawings have independent bounding box centres. Pieces outside the lookup radius vanish from the signature.
+C2506,U,Separate base and superscript words could miss conversion. Tokenization in the unavailable caller is unproven.
+C2601,S,At a 60-second learned gap the late threshold equals expiration. No cell age is both valid and late.
+C2602,U,A transition can retain a bulk cap. The claim covers several regimes with different reset conditions.
+C2603,U,Sweep-depressed current can enter the unguarded calculation. Retention and effective output depend on the caller.
+C2604,S,"_cvHoldStep updates the target and frame stamps before the step check, so a skipped frame can affect the next step."
+C2605,S,On a fresh current frame the upward adjustment can exceed the blind ceiling immediately after decay.

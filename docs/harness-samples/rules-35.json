@@ -1,0 +1,194 @@
+{
+  "seed": 20261218,
+  "draws": 10000,
+  "tasks": 35,
+  "reps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "raw_totals": {
+    "plain": {
+      "trials": 105,
+      "passes": 95,
+      "pass_rate": 0.9047619047619048,
+      "observed_usd": 1.1933080380000003,
+      "worker_s": 9134.201000000001,
+      "requests": 1603.0,
+      "tools": 1887.0,
+      "observed_usd_per_pass": 0.012561137242105266,
+      "worker_s_per_pass": 96.14948421052632,
+      "labels": 1887,
+      "multi": 377,
+      "tool_turns": 1498,
+      "extra": 389,
+      "unmetered": 0
+    },
+    "both": {
+      "trials": 105,
+      "passes": 95,
+      "pass_rate": 0.9047619047619048,
+      "observed_usd": 1.036860588,
+      "worker_s": 8695.225,
+      "requests": 1482.0,
+      "tools": 1709.0,
+      "observed_usd_per_pass": 0.010914321978947367,
+      "worker_s_per_pass": 91.52868421052632,
+      "labels": 1709,
+      "multi": 314,
+      "tool_turns": 1377,
+      "extra": 332,
+      "unmetered": 0
+    }
+  },
+  "comparisons": {
+    "both_vs_plain": {
+      "role": "primary",
+      "left": "both",
+      "right": "plain",
+      "observed_usd_per_pass": {
+        "pct_change": -13.110399412226236,
+        "pct_change_ci95": [
+          -25.13646127715069,
+          1.290281883054845
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "worker_s_per_pass": {
+        "pct_change": -4.8058500135917726,
+        "pct_change_ci95": [
+          -14.452219484501207,
+          4.839912229758987
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": -7.548346849656895,
+        "pct_change_ci95": [
+          -17.429768059308014,
+          3.2628581509264705
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": -9.432962374138842,
+        "pct_change_ci95": [
+          -18.929376856621158,
+          1.49061136281699
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 0.0,
+        "difference_pp_ci95": [
+          -2.857142857142858,
+          2.857142857142858
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  },
+  "cost_swap_p": 0.11710521014174446,
+  "excluding_prior_workers": {
+    "seed": 20261218,
+    "draws": 10000,
+    "tasks": 33,
+    "reps": [
+      "1",
+      "2",
+      "3"
+    ],
+    "raw_totals": {
+      "plain": {
+        "trials": 99,
+        "passes": 92,
+        "pass_rate": 0.9292929292929293,
+        "observed_usd": 0.9130491060000001,
+        "worker_s": 7581.302,
+        "requests": 1372.0,
+        "tools": 1572.0,
+        "observed_usd_per_pass": 0.009924446804347828,
+        "worker_s_per_pass": 82.40545652173913,
+        "labels": 1572,
+        "multi": 293,
+        "tool_turns": 1273,
+        "extra": 299,
+        "unmetered": 0
+      },
+      "both": {
+        "trials": 99,
+        "passes": 92,
+        "pass_rate": 0.9292929292929293,
+        "observed_usd": 0.83173104,
+        "worker_s": 7401.098000000002,
+        "requests": 1291.0,
+        "tools": 1435.0,
+        "observed_usd_per_pass": 0.009040554782608696,
+        "worker_s_per_pass": 80.44671739130436,
+        "labels": 1435,
+        "multi": 234,
+        "tool_turns": 1192,
+        "extra": 243,
+        "unmetered": 0
+      }
+    },
+    "comparisons": {
+      "both_vs_plain": {
+        "role": "primary",
+        "left": "both",
+        "right": "plain",
+        "observed_usd_per_pass": {
+          "pct_change": -8.906209476098004,
+          "pct_change_ci95": [
+            -16.968291870985066,
+            0.4159972565387789
+          ],
+          "reason": null,
+          "bootstrap_undefined_draws": 0
+        },
+        "worker_s_per_pass": {
+          "pct_change": -2.376953193527953,
+          "pct_change_ci95": [
+            -8.584329741893216,
+            3.8128978518638275
+          ],
+          "reason": null,
+          "bootstrap_undefined_draws": 0
+        },
+        "requests": {
+          "pct_change": -5.903790087463556,
+          "pct_change_ci95": [
+            -13.424264178033019,
+            1.7429250966372456
+          ],
+          "reason": null,
+          "bootstrap_undefined_draws": 0
+        },
+        "tools": {
+          "pct_change": -8.715012722646309,
+          "pct_change_ci95": [
+            -15.323842114482147,
+            -1.5667066212921645
+          ],
+          "reason": null,
+          "bootstrap_undefined_draws": 0
+        },
+        "pass_rate": {
+          "difference_pp": 0.0,
+          "difference_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "reason": null,
+          "bootstrap_undefined_draws": 0
+        }
+      }
+    },
+    "cost_swap_p": 0.09304113546386361
+  }
+}

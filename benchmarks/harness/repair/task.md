@@ -1,0 +1,1 @@
+Fix the bugs in src/intervals.py so the seven tests pass. Do not edit the tests. Keep the public API. The duration grammar is one or more integer segments with units h, m, s in that order, each optional and used at most once. Other input strings must raise ValueError. Run the tests and summarize.

@@ -1,0 +1,152 @@
+{
+  "seed": 2026121901,
+  "draws": 10000,
+  "arms": {
+    "plain": {
+      "usd": 0.025924872,
+      "passed": 12,
+      "requests": 83,
+      "tools": 77,
+      "unmetered": 0,
+      "usd_per_fix": 0.002160406
+    },
+    "edit": {
+      "usd": 0.026146512,
+      "passed": 12,
+      "requests": 89,
+      "tools": 85,
+      "unmetered": 0,
+      "usd_per_fix": 0.002178876
+    },
+    "group": {
+      "usd": 0.027000414,
+      "passed": 12,
+      "requests": 88,
+      "tools": 91,
+      "unmetered": 0,
+      "usd_per_fix": 0.0022500345
+    },
+    "both": {
+      "usd": 0.030305202,
+      "passed": 12,
+      "requests": 89,
+      "tools": 88,
+      "unmetered": 0,
+      "usd_per_fix": 0.0025254335
+    }
+  },
+  "effects": {
+    "edit": {
+      "cost_pct": {
+        "estimate": 6.663030597510611,
+        "level": 0.975,
+        "interval": [
+          -15.864588209010332,
+          30.40280722705799
+        ]
+      },
+      "pass_pp": {
+        "estimate": 0.0,
+        "level": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "requests_pct": {
+        "estimate": 4.093567251461994,
+        "level": 0.95,
+        "interval": [
+          -2.7472527472527486,
+          11.851851851851848
+        ]
+      },
+      "tools_pct": {
+        "estimate": 2.9761904761904656,
+        "level": 0.95,
+        "interval": [
+          -13.772455089820358,
+          19.402985074626855
+        ]
+      }
+    },
+    "group": {
+      "cost_pct": {
+        "estimate": 10.052031649475657,
+        "level": 0.975,
+        "interval": [
+          -0.864203301542843,
+          14.94578328311511
+        ]
+      },
+      "pass_pp": {
+        "estimate": 0.0,
+        "level": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "requests_pct": {
+        "estimate": 2.9069767441860517,
+        "level": 0.95,
+        "interval": [
+          -1.1834319526627168,
+          6.25
+        ]
+      },
+      "tools_pct": {
+        "estimate": 10.49382716049383,
+        "level": 0.95,
+        "interval": [
+          2.298850574712641,
+          22.142857142857153
+        ]
+      }
+    },
+    "both_vs_plain": {
+      "cost_pct": {
+        "estimate": 16.896245427942702,
+        "level": 0.95,
+        "interval": [
+          -8.207918235270338,
+          41.089601978777246
+        ]
+      },
+      "pass_pp": {
+        "estimate": 0.0,
+        "level": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "requests_pct": {
+        "estimate": 7.2289156626506035,
+        "level": 0.95,
+        "interval": [
+          -2.3809523809523836,
+          17.073170731707314
+        ]
+      },
+      "tools_pct": {
+        "estimate": 14.28571428571428,
+        "level": 0.95,
+        "interval": [
+          5.405405405405395,
+          25.0
+        ]
+      }
+    },
+    "interaction": {
+      "cost_pct": {
+        "estimate": 11.28832846139327,
+        "level": 0.95,
+        "interval": [
+          -16.66047784664383,
+          31.346294585256686
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "schedule": [
+    [
+      "django__django-11999",
+      "low"
+    ],
+    [
+      "django__django-15103",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-8593",
+      "high"
+    ],
+    [
+      "django__django-14007",
+      "test"
+    ],
+    [
+      "pytest-dev__pytest-7205",
+      "test"
+    ],
+    [
+      "django__django-15103",
+      "low"
+    ],
+    [
+      "sympy__sympy-14531",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-8548",
+      "high"
+    ],
+    [
+      "django__django-13449",
+      "low"
+    ],
+    [
+      "sympy__sympy-20438",
+      "high"
+    ],
+    [
+      "django__django-13837",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-10673",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-9229",
+      "high"
+    ],
+    [
+      "sympy__sympy-17630",
+      "test"
+    ],
+    [
+      "pytest-dev__pytest-5840",
+      "low"
+    ],
+    [
+      "django__django-13121",
+      "high"
+    ],
+    [
+      "django__django-12262",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-9658",
+      "test"
+    ],
+    [
+      "sympy__sympy-14531",
+      "low"
+    ],
+    [
+      "django__django-12708",
+      "low"
+    ],
+    [
+      "sympy__sympy-17630",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-10673",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-7757",
+      "high"
+    ],
+    [
+      "sympy__sympy-12489",
+      "test"
+    ],
+    [
+      "sympy__sympy-20154",
+      "low"
+    ],
+    [
+      "django__django-12965",
+      "high"
+    ],
+    [
+      "sympy__sympy-17318",
+      "test"
+    ],
+    [
+      "django__django-15103",
+      "test"
+    ],
+    [
+      "django__django-14007",
+      "high"
+    ],
+    [
+      "sympy__sympy-20438",
+      "test"
+    ],
+    [
+      "pytest-dev__pytest-7205",
+      "high"
+    ],
+    [
+      "django__django-12708",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-9658",
+      "low"
+    ],
+    [
+      "django__django-16032",
+      "high"
+    ],
+    [
+      "django__django-16032",
+      "test"
+    ],
+    [
+      "sympy__sympy-17630",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-8593",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-7757",
+      "test"
+    ],
+    [
+      "django__django-11400",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-8551",
+      "test"
+    ],
+    [
+      "sympy__sympy-20154",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-10673",
+      "low"
+    ],
+    [
+      "django__django-12965",
+      "low"
+    ],
+    [
+      "sympy__sympy-20590",
+      "low"
+    ],
+    [
+      "pytest-dev__pytest-10051",
+      "low"
+    ],
+    [
+      "django__django-13128",
+      "test"
+    ],
+    [
+      "sympy__sympy-12489",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-9658",
+      "high"
+    ],
+    [
+      "django__django-13449",
+      "test"
+    ],
+    [
+      "django__django-13837",
+      "test"
+    ],
+    [
+      "django__django-16032",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-7748",
+      "low"
+    ],
+    [
+      "django__django-12325",
+      "high"
+    ],
+    [
+      "django__django-14053",
+      "test"
+    ],
+    [
+      "sympy__sympy-21930",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-7757",
+      "low"
+    ],
+    [
+      "django__django-13449",
+      "high"
+    ],
+    [
+      "django__django-12262",
+      "high"
+    ],
+    [
+      "django__django-13128",
+      "high"
+    ],
+    [
+      "sympy__sympy-20438",
+      "low"
+    ],
+    [
+      "django__django-12708",
+      "test"
+    ],
+    [
+      "pytest-dev__pytest-10051",
+      "high"
+    ],
+    [
+      "django__django-12262",
+      "test"
+    ],
+    [
+      "sympy__sympy-20590",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-8638",
+      "low"
+    ],
+    [
+      "sympy__sympy-21930",
+      "test"
+    ],
+    [
+      "django__django-12325",
+      "low"
+    ],
+    [
+      "pytest-dev__pytest-5840",
+      "high"
+    ],
+    [
+      "django__django-11999",
+      "high"
+    ],
+    [
+      "pytest-dev__pytest-7205",
+      "low"
+    ],
+    [
+      "django__django-14007",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-7748",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-8551",
+      "low"
+    ],
+    [
+      "sympy__sympy-21930",
+      "low"
+    ],
+    [
+      "sympy__sympy-17318",
+      "high"
+    ],
+    [
+      "sympy__sympy-19783",
+      "low"
+    ],
+    [
+      "django__django-14053",
+      "high"
+    ],
+    [
+      "sphinx-doc__sphinx-7748",
+      "high"
+    ],
+    [
+      "pytest-dev__pytest-5840",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-8638",
+      "high"
+    ],
+    [
+      "sympy__sympy-19783",
+      "high"
+    ],
+    [
+      "sympy__sympy-19783",
+      "test"
+    ],
+    [
+      "django__django-11400",
+      "low"
+    ],
+    [
+      "django__django-12155",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-9229",
+      "test"
+    ],
+    [
+      "sympy__sympy-20590",
+      "high"
+    ],
+    [
+      "sympy__sympy-17318",
+      "low"
+    ],
+    [
+      "django__django-12155",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-8548",
+      "low"
+    ],
+    [
+      "django__django-11400",
+      "test"
+    ],
+    [
+      "django__django-12325",
+      "test"
+    ],
+    [
+      "django__django-12155",
+      "high"
+    ],
+    [
+      "pytest-dev__pytest-10051",
+      "test"
+    ],
+    [
+      "django__django-11999",
+      "test"
+    ],
+    [
+      "django__django-12965",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-9229",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-8593",
+      "low"
+    ],
+    [
+      "django__django-13837",
+      "low"
+    ],
+    [
+      "sympy__sympy-14531",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-8548",
+      "test"
+    ],
+    [
+      "sympy__sympy-20154",
+      "test"
+    ],
+    [
+      "sphinx-doc__sphinx-8551",
+      "high"
+    ],
+    [
+      "django__django-13121",
+      "low"
+    ],
+    [
+      "django__django-14053",
+      "low"
+    ],
+    [
+      "django__django-13121",
+      "test"
+    ],
+    [
+      "django__django-13128",
+      "low"
+    ],
+    [
+      "sympy__sympy-12489",
+      "low"
+    ],
+    [
+      "sphinx-doc__sphinx-8638",
+      "test"
+    ]
+  ],
+  "seed": 18122026,
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "timeout": 900,
+  "rules": "Flag a generated check only if it fails on the original and the candidate. Missing, unstable or invalid checks are unknown. Pi's explicit FLAG is an alarm. CLEAR is a negative decision, unparseable or UNKNOWN is an abstention. Compare with upstream acceptance after freezing decisions. Do not filter by reference results.",
+  "inputs": {
+    "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+    "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+    "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+    "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+    "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+    "verification_run.py": "21e196c950be4ac7442299269d7547cbb675a0d1f67e669002ab55a2b952a7d1",
+    "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+    "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+    "routing.py": "2af1a5f15650f7980aa710cd298387464c1c7bab511f11baa8e75920fec8121d"
+  },
+  "attempts": "60b1f99056f53ea23bc7cb607091a584de9998d902f4a048fee284764be256a4",
+  "routes": [
+    {
+      "role": "worker",
+      "harness": "freehand",
+      "prompt": "compact-both",
+      "provider": "fireworks",
+      "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "effort": "low",
+      "matched": [],
+      "web": "offline"
+    },
+    {
+      "role": "reviewer",
+      "harness": "pi-minimal",
+      "prompt": "native",
+      "provider": "fireworks",
+      "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "effort": "high",
+      "matched": [],
+      "web": "offline"
+    }
+  ],
+  "csv": "4be7b2f0acbb21aa92e935be99db8d79ed2d60813932ffa965ae16553536dad2",
+  "frozen": "a2153ed53e2a54824b74b2dd758ee91bb3df94e18f8dd01c1ceb76e3f43da7fc",
+  "analysis": {
+    "verification_replay.py": "da201199e0ebe5e62f74ae08a525d78bef5654a8d5a2db66602358b2c7b33da4",
+    "repair_public.py": "ef51e19ac1e612d419edfbce4aca2d0ba093a098aa57e1c6ddf725d8fdfeba9b",
+    "verification_report.py": "bc35524dd18085177e9950eea700cae3db83f76db39f5eaa2cb6aa9c54dee948",
+    "verification_stats.py": "4c9f79778b3e4f9de911aae3543f32bb04386a7a95bf40f18f740085ef827027"
+  },
+  "diagnostics": {
+    "django__django-11400": "777f71efb41174e1d34a8d8812c97fd3413a5008711888a7d093162f3df0a8b1",
+    "django__django-11999": "198c298978b1e37434709ee42322b7e0c86f4dbe1f013e42b65ab231e9a250aa",
+    "django__django-12155": "3d8e5063d10ad508866171e200c579ed241a32cd1a81dab67886e06f5e68ce2e",
+    "django__django-12262": "710a20a24c0aaed9d61b7e530327c1de281803744f462b122316a87d6c445f23",
+    "django__django-12325": "6fab260ace2c18fe3e403640b2ea3cc57f29bd723fed5be204c95ff119215b0a",
+    "django__django-12708": "62f3d2b351182e4acc25aa4f1fbc9800eae9820ad7fe4c8ea390553acc38d0d6",
+    "django__django-12965": "c7f00ff2ef4f45381d08958b054b94605181b5631c7cb772ac6292e2efcb7c17",
+    "django__django-13121": "e814997195a175d08d4f600f47ff8198333c2f59157465ba067b50902cc88600",
+    "django__django-13128": "e0bc4f81f9f702c7c32273af8881bfb7455a941f849d9ed707644e05cbdbd32a",
+    "django__django-13449": "d690bdc0cfa08bd77aa64a8153ead6cd443abb02d555dd9d115314a4176e918b",
+    "django__django-13837": "05e9a2b12ae7e2213a16bcf3dd42d07d8126bcffef5be7166ffa0f774a5ac01f",
+    "django__django-14007": "5ca3881ca4d71fdad6d418f17239b68812b5743c3766da9de8e6ee5bc27b4cbc",
+    "django__django-14053": "f3c7aad8012f82b5dea196dab4518410079c414076e95326451f3e19f9f52e59",
+    "django__django-15103": "9b38e1cf979cf2b9e7b8e1061d1667a081878630d371884f29565ba48c57b4ed",
+    "django__django-16032": "09f29600028f55057306d5315e60dbd040c2b09fa3b57cd6794409e6658e44de",
+    "pytest-dev__pytest-5840": "1b0b57c7f9073cf38caefdc50f08ce2faac53388cd5f467d6c32b22184f4422d",
+    "pytest-dev__pytest-7205": "e39a923d85c2e1688d170e8bf3b17fe34e46843a9be1767d44496f4bf8ba5530",
+    "pytest-dev__pytest-10051": "1ac70f7bc697fd25c24cbc5516b3b836eb26030bc3167eb2a78df3b96f8cccfb",
+    "sphinx-doc__sphinx-7748": "7ce927398697a8a83d8289dda7ad50da928213f71092f32ea085dacde830a7cd",
+    "sphinx-doc__sphinx-7757": "30528099dec1c99fecbb3cf160b790e6a2fe90674bc685cebc1811fe0ec766a8",
+    "sphinx-doc__sphinx-8548": "cc6ddf115be5462f284534eed65ef53c30ff9ee23f6b194e9603091a79c911f2",
+    "sphinx-doc__sphinx-8551": "8768b064bef06ffe310323b19f0c8a9fc0851f0cef97d046cbd01314be523972",
+    "sphinx-doc__sphinx-8593": "7b25c1ec810a4d1243981846b4fbade9eb0f55fbba0bcf9805c2001b7d329907",
+    "sphinx-doc__sphinx-8638": "97ac082fcd13943d2a75162affeda7e8fd03ebf960de63f0b656ad9d64a60ae3",
+    "sphinx-doc__sphinx-9229": "a620242b4b4231b64199f40ab38c2960de329c57c25ed5cd6433691f3d011e8a",
+    "sphinx-doc__sphinx-9658": "a7d7b9cff56b45a290de777cacedf3f21328cc84213663185f2eab196514f1ac",
+    "sphinx-doc__sphinx-10673": "40a7973bdc149c5138aa89610206d28a45fab491d61b259ef358e5f4dc585256",
+    "sympy__sympy-12489": "c552984c4e6c8e037b9fac4423c58c00b76988037c9e6570b5e7e53890d68837",
+    "sympy__sympy-14531": "3d6d8e6aaa8146a6c265d3a2eee9b12cf4bf941eee109fb3f26c5e2fe8d95277",
+    "sympy__sympy-17318": "72766918cd810186d90f1ee504662d1bb07fcb1dae1351e53b09f7cbcb49bc66",
+    "sympy__sympy-17630": "bccba95c912192dc62456a449ac25408f8a4141b59ff85e5ec3d69e2b0f20d11",
+    "sympy__sympy-19783": "146b838d140ea44b20486c1d042d205b57b2768cc9b70c728b3b5f2052053259",
+    "sympy__sympy-20154": "2c04b9e778e89d44c31d77a989c63e40157cc35ca37c233ab5b8b2a9627c6c8e",
+    "sympy__sympy-20438": "818624e1c19456be7a3675c38ff22db3255ae2a639a2a77f1e7358e8cf65cc06",
+    "sympy__sympy-20590": "47c1fac0c25bfa901acd58c754b5cdf683a5f2cdab428aeb1828d1a48ea29e86",
+    "sympy__sympy-21930": "88a98438bab4f640970400d1b44dcc8d5f1a3c0978b45c818badad9bc25f53e8"
+  }
+}

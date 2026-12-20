@@ -1,0 +1,146 @@
+{
+  "arms": [
+    "ordinary",
+    "probe"
+  ],
+  "comparisons": {
+    "confirmed_on_failures": {
+      "direction": "higher_is_better",
+      "discordant": 1,
+      "eligible": 9,
+      "field": "confirmed",
+      "gains": 0,
+      "losses": 1,
+      "method": "exact two-sided paired sign test",
+      "p_value": 1.0,
+      "ties": 8
+    },
+    "direct": {
+      "direction": "higher_is_better",
+      "discordant": 1,
+      "eligible": 20,
+      "field": "direct",
+      "gains": 0,
+      "losses": 1,
+      "method": "exact two-sided paired sign test",
+      "p_value": 1.0,
+      "ties": 19
+    },
+    "final": {
+      "direction": "higher_is_better",
+      "discordant": 0,
+      "eligible": 20,
+      "field": "final",
+      "gains": 0,
+      "losses": 0,
+      "method": "exact two-sided paired sign test",
+      "p_value": 1.0,
+      "ties": 20
+    },
+    "flag_on_failures": {
+      "direction": "higher_is_better",
+      "discordant": 1,
+      "eligible": 9,
+      "field": "flag",
+      "gains": 1,
+      "losses": 0,
+      "method": "exact two-sided paired sign test",
+      "p_value": 1.0,
+      "ties": 8
+    },
+    "flag_on_passes": {
+      "direction": "lower_is_better",
+      "discordant": 2,
+      "eligible": 11,
+      "field": "flag",
+      "gains": 0,
+      "losses": 2,
+      "method": "exact two-sided paired sign test",
+      "p_value": 0.5,
+      "ties": 9
+    }
+  },
+  "control": "ordinary",
+  "counts": {
+    "ordinary": {
+      "confirmed_on_failing_patches": 1,
+      "confirmed_on_passing_patches": 0,
+      "confirmed_rate_on_failing_patches": 0.1111111111111111,
+      "confirmed_rate_on_passing_patches": 0.0,
+      "cost_per_final_pass_includes_failures": true,
+      "cost_per_final_pass_lower_bound": false,
+      "cost_per_final_pass_usd": 0.05052506727272727,
+      "direct_pass": 13,
+      "direct_pass_rate": 0.65,
+      "failing_patches": 9,
+      "false_alarm_rate_on_passing_patches": 0.18181818181818182,
+      "false_alarms_on_passing_patches": 2,
+      "final_pass": 11,
+      "final_pass_rate": 0.55,
+      "flag_rate_on_failing_patches": 0.3333333333333333,
+      "flags_on_failing_patches": 3,
+      "improvements": 0,
+      "lower_bound": false,
+      "lower_bound_reason": null,
+      "passing_patches": 11,
+      "regressions": 0,
+      "spend_lower_bound": false,
+      "spend_usd": 0.55577574,
+      "tasks": 20,
+      "traffic": {
+        "requests": 680,
+        "requests_per_final_pass": 61.81818181818182,
+        "tools": 849,
+        "tools_per_final_pass": 77.18181818181819,
+        "unmetered": 0
+      }
+    },
+    "probe": {
+      "confirmed_on_failing_patches": 0,
+      "confirmed_on_passing_patches": 1,
+      "confirmed_rate_on_failing_patches": 0.0,
+      "confirmed_rate_on_passing_patches": 0.09090909090909091,
+      "cost_per_final_pass_includes_failures": true,
+      "cost_per_final_pass_lower_bound": false,
+      "cost_per_final_pass_usd": 0.06102927927272728,
+      "direct_pass": 12,
+      "direct_pass_rate": 0.6,
+      "failing_patches": 9,
+      "false_alarm_rate_on_passing_patches": 0.36363636363636365,
+      "false_alarms_on_passing_patches": 4,
+      "final_pass": 11,
+      "final_pass_rate": 0.55,
+      "flag_rate_on_failing_patches": 0.4444444444444444,
+      "flags_on_failing_patches": 4,
+      "improvements": 0,
+      "lower_bound": false,
+      "lower_bound_reason": null,
+      "passing_patches": 11,
+      "regressions": 0,
+      "spend_lower_bound": false,
+      "spend_usd": 0.671322072,
+      "tasks": 20,
+      "traffic": {
+        "requests": 798,
+        "requests_per_final_pass": 72.54545454545455,
+        "tools": 945,
+        "tools_per_final_pass": 85.9090909090909,
+        "unmetered": 0
+      }
+    }
+  },
+  "lower_bounds": {
+    "any": false,
+    "arms": [],
+    "cost_per_final_pass": false,
+    "reason": null,
+    "spend": false,
+    "unmetered_requests": {
+      "ordinary": 0,
+      "probe": 0
+    }
+  },
+  "rows": 40,
+  "tasks": 20,
+  "treatment": "probe"
+}

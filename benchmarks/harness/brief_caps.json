@@ -1,0 +1,152 @@
+{
+  "bank-common-esl-bases": {
+    "path": "mlcc/bank.py",
+    "function": "Bank.bases",
+    "body": "\"\"\"Impedance bases every part in the bank supports -- the honest comparison set.\"\"\"\ncommon = set()\nfor p, _ in self.items:\n    common.update(p.esl_bases())\nreturn sorted(common)",
+    "issue": "Bank.bases() must return the sorted intersection of the impedance bases supported by every capacitor in the bank, not a union. A mixed bank where one part supports both 'model' and 'curve' and another supports only 'curve' must report ['curve']; parts with no shared basis must yield [].",
+    "setup": "from mlcc.bank import Bank\n\nclass BasisPart:\n    def __init__(self, bases):\n        self._bases = tuple(bases)\n    def esl_bases(self):\n        return self._bases",
+    "examples": [
+      "p_full = BasisPart(('model', 'curve'))\np_curve = BasisPart(('curve',))\nassert Bank([(p_full, 1), (p_curve, 2)]).bases() == ['curve']",
+      "p_model = BasisPart(('model',))\np_curve = BasisPart(('curve',))\nassert Bank([(p_model, 1), (p_curve, 1)]).bases() == []\nassert Bank([]).bases() == []"
+    ],
+    "hidden": [
+      "a,b,c = (BasisPart(x) for x in [('z','b','a'),('b','z'),('z','a')])\nassert Bank([(a,3),(b,1),(c,5)]).bases()==['z']",
+      "assert Bank([(BasisPart(['curve']),1),(BasisPart([]),1)]).bases()==[]"
+    ]
+  },
+  "budget-log-fsw-grid": {
+    "path": "mlcc/budget.py",
+    "function": "fsw_grid",
+    "body": "lo, hi = band\nif not (0 < lo <= hi):\n    raise Unevaluable(f\"switching-frequency band {band!r} is not a valid range\")\nif lo == hi:\n    return [lo]\nreturn [lo + (hi - lo) * i / (points - 1) for i in range(points)]",
+    "issue": "fsw_grid() must sample a switching-frequency band geometrically, so successive points have a constant ratio and a wide band keeps useful resolution at both ends. It must still reject non-positive or reversed bands and return a single value for a zero-width band.",
+    "setup": "from mlcc.budget import fsw_grid\nfrom mlcc.part import Unevaluable\n\ndef expect_unevaluable(fn, *args, **kwargs):\n    try:\n        fn(*args, **kwargs)\n    except Unevaluable:\n        return True\n    raise AssertionError(\"expected Unevaluable\")",
+    "examples": [
+      "grid = fsw_grid((1e3, 1e6), points=4)\nassert grid[0] == 1e3 and grid[-1] == 1e6\nratios = [grid[i + 1] / grid[i] for i in range(3)]\nassert all(abs(r - ratios[0]) < 1e-12 for r in ratios)\nassert abs(ratios[0] - 1000 ** (1 / 3)) < 1e-12",
+      "assert fsw_grid((2.5e5, 2.5e5), points=41) == [2.5e5]\nassert expect_unevaluable(fsw_grid, (1e6, 1e3))\nassert expect_unevaluable(fsw_grid, (0.0, 1e6))"
+    ],
+    "hidden": [
+      "from math import isclose\ngrid=fsw_grid((2,32),points=5)\nassert len(grid)==5 and all(isclose(v,w) for v,w in zip(grid,[2,4,8,16,32]))",
+      "assert fsw_grid((50,50))==[50]\nexpect_unevaluable(fsw_grid,(0,1))\nexpect_unevaluable(fsw_grid,(10,2))"
+    ]
+  },
+  "budget-missing-cap-reading": {
+    "path": "mlcc/budget.py",
+    "function": "_cap_verdict",
+    "body": "if r.basis == \"any\":\n    raise ValueError(\n        f\"{r.name!r} is a capacitance requirement with basis 'any', but \"\n        f\"nameplate and effective are not interchangeable here -- they differ \"\n        f\"by the whole DC-bias derate. State which the source means, or \"\n        f\"'disputed' if it does not settle it\")\nnameplate = bank.c_nameplate()\neffective = bank.c_eff(vin_max)\nreadings = {\"nameplate\": nameplate, \"effective\": effective}\nwanted = ((\"nameplate\", \"effective\") if r.basis == \"disputed\" else (r.basis,))\nverdicts = {}\nfor k in wanted:\n    got = readings[k]\n    verdicts[k] = got is not None and got >= r.value\nvs = set(verdicts.values())\nverdict = vs.pop() if len(vs) == 1 else None\nreturn {\"requirement\": r, \"readings\": {k: readings[k] for k in wanted},\n        \"verdicts\": verdicts,\n        \"margins\": {k: (None if readings[k] is None else readings[k] / r.value)\n                    for k in wanted},\n        \"pass\": verdict}",
+    "issue": "When a nameplate or effective capacitance reading is unavailable (None), _cap_verdict() must report that reading and its per-basis verdict as None and leave the overall pass undecided. A missing reading is absent evidence, not a measured shortfall against the requirement.",
+    "setup": "import math\nfrom mlcc.budget import Requirement, _cap_verdict\n\nclass CapBank:\n    def __init__(self, nameplate, effective):\n        self._nameplate = nameplate\n        self._effective = effective\n    def c_nameplate(self):\n        return self._nameplate\n    def c_eff(self, volts):\n        return self._effective",
+    "examples": [
+      "req = Requirement('C_in', 10e-6, 'F', 'synthetic datasheet', 'disputed')\nbank = CapBank(nameplate=None, effective=4e-6)\nout = _cap_verdict(req, bank, 12.0)\nassert out['verdicts']['nameplate'] is None\nassert out['pass'] is None",
+      "req = Requirement('C_in', 10e-6, 'F', 'synthetic datasheet', 'disputed')\nbank = CapBank(nameplate=12e-6, effective=4e-6)\nout = _cap_verdict(req, bank, 12.0)\nassert out['verdicts'] == {'nameplate': True, 'effective': False}\nassert out['pass'] is None\nassert math.isclose(out['margins']['nameplate'], 1.2)"
+    ],
+    "hidden": [
+      "req=Requirement('C',5.,'F','bench','effective')\nv=_cap_verdict(req,CapBank(5.,None),10)\nassert v['pass'] is None and v['margins']=={'effective':None}\nassert v['verdicts']=={'effective':None}",
+      "req=Requirement('C',1.,'F','bench','disputed')\nv=_cap_verdict(req,CapBank(1.,1.),10)\nassert v['pass'] is True\nassert _cap_verdict(req,CapBank(0.,2.),10)['pass'] is None"
+    ]
+  },
+  "part-log-interpolation": {
+    "path": "mlcc/part.py",
+    "function": "_interp",
+    "body": "\"\"\"Interpolate, REFUSING to extrapolate -- off the end is unevaluable.\"\"\"\nx = _number(x, what)\nif xs is None:\n    xs = [p[0] for p in pts]\nif x < xs[0] or x > xs[-1]:\n    raise Unevaluable(f\"{what} {x:g} is outside the published range \"\n                      f\"{xs[0]:g}..{xs[-1]:g}\")\ni = bisect.bisect_left(xs, x)\nif i and xs[i - 1] == x:\n    return pts[i - 1][1]\nif i >= len(pts):\n    return pts[-1][1]\nif xs[i] == x:\n    return pts[i][1]\n(x0, y0), (x1, y1) = pts[i - 1], pts[i]\nreturn y0 + (y1 - y0) * (x - x0) / (x1 - x0)",
+    "issue": "Interpolation with log=True must be logarithmic in both x and y whenever all four bracketing coordinates are positive, so a decade in frequency yields the geometric mean of the bracketing y values. Linear interpolation remains required when log is false or a log-space input is non-positive, and extrapolation must still raise Unevaluable.",
+    "setup": "import math\nfrom mlcc.part import _interp, Unevaluable\n\ndef expect_unevaluable(fn, *args, **kwargs):\n    try:\n        fn(*args, **kwargs)\n    except Unevaluable:\n        return True\n    raise AssertionError(\"expected Unevaluable\")",
+    "examples": [
+      "pts = [(1.0, 1.0), (100.0, 1000.0)]\nassert math.isclose(_interp(pts, 10.0, log=True), math.sqrt(1000.0), rel_tol=1e-12)",
+      "pts = [(10.0, 2.0), (20.0, 4.0), (30.0, 8.0)]\nassert _interp(pts, 20.0, log=True) == 4.0\nassert _interp(pts, 15.0) == 3.0\nassert expect_unevaluable(_interp, pts, 9.9)\nassert expect_unevaluable(_interp, pts, 30.1)"
+    ],
+    "hidden": [
+      "p=[(1,1),(2,9),(16,576)]\nassert math.isclose(_interp(p,4,xs=[1,2,16],log=True),36)\nassert _interp(p,2,log=True)==9",
+      "p=[(2,-2),(6,2)]\nassert _interp(p,3,log=True)==-1\nexpect_unevaluable(_interp,p,7,log=True)"
+    ]
+  },
+  "part-temp-ratio-anchor": {
+    "path": "mlcc/part.py",
+    "function": "Part.temp_ratio",
+    "body": "\"\"\"C(T)/C(T_anchor) from the vendor's temperature curve.\"\"\"\nt_c = _number(t_c, \"temperature\")\nfound = [n for n in TEMP_CURVES if n in self.curves]\nif not found:\n    raise Unevaluable(f\"{self} publishes no unbiased temperature curve\")\nif len(found) > 1:\n    raise Unevaluable(f\"{self} has both {found[0]} and {found[1]}; \"\n                      f\"refusing to pick one\")\nname = found[0]\nta = self._anchor_temp()\nq = self.curves[name].get(\"y_quantity\")\nif q == \"capacitance_change_pct\":\n    num = 1.0 + self._at(name, q, t_c, what=\"temperature\") / 100.0\n    den = 1.0\nelif q in (\"capacitance_F\", \"capacitance\"):\n    num = self._at(name, q, t_c, what=\"temperature\")\n    den = self._at(name, q, ta, what=\"anchor temperature\")\nelse:\n    raise Unevaluable(f\"{self} temperature curve is {q!r}, neither percent \"\n                      f\"nor farads\")\nif not (num > 0 and den > 0):\n    raise Unevaluable(f\"{self}: temperature curve gives a non-positive \"\n                      f\"capacitance ({num:g} / {den:g})\")\nreturn num / den",
+    "issue": "temp_ratio() must normalize a percent temperature curve to the curve's value at the impedance anchor temperature, not to the curve's zero-change reference. At a temperature equal to the anchor temperature it must return exactly 1.0, even when the published curve is offset at that temperature.",
+    "setup": "import math\nfrom mlcc.part import Part\n\nclass TempPart:\n    curves = {\"capacitance_change_pct_vs_temperature\": {\n        \"y_quantity\": \"capacitance_change_pct\"}}\n    def _anchor_temp(self):\n        return 20.0\n    def _at(self, name, quantity, x, *, log=False, what=\"value\"):\n        return {0.0: -5.0, 20.0: -10.0, 80.0: -20.0}[float(x)]",
+    "examples": [
+      "part = TempPart()\nassert Part.temp_ratio(part, 20.0) == 1.0",
+      "part = TempPart()\nassert math.isclose(Part.temp_ratio(part, 80.0),\n                    (1.0 - 0.20) / (1.0 - 0.10), rel_tol=1e-12)\nassert math.isclose(Part.temp_ratio(part, 0.0),\n                    (1.0 - 0.05) / (1.0 - 0.10), rel_tol=1e-12)"
+    ],
+    "hidden": [
+      "p=TempPart()\np._anchor_temp=lambda:80.\nassert math.isclose(Part.temp_ratio(p,0.),0.95/0.8)",
+      "p=TempPart()\np.curves={'capacitance_change_pct_vs_temperature':{'y_quantity':'capacitance_F'}}\np._at=lambda n,q,x,**kw: 100+x\nassert math.isclose(Part.temp_ratio(p,80.),1.5)"
+    ]
+  },
+  "select-combine-evidence": {
+    "path": "mlcc/select.py",
+    "function": "combine",
+    "body": "\"\"\"Fold a {basis: bool|None} map into one verdict.\"\"\"\nif not per_basis:\n    return UNEVALUABLE\nvals = set(per_basis.values())\nif None in vals:\n    return UNEVALUABLE\nif vals == {True}:\n    return PASS\nif vals == {False}:\n    return FAIL\nreturn UNDECIDED",
+    "issue": "combine() must distinguish a single-basis pass from a corroborated pass. With corroborating=True, a {basis: True} map has only one independent artifact and must be PASS_UNCORROBORATED, while a settled check (corroborating=False) with one passing basis is PASS. Empty maps and maps containing None remain UNEVALUABLE, and mixed pass/fail remains UNDECIDED.",
+    "setup": "from mlcc.select import (combine, PASS, PASS_UNCORROBORATED, FAIL,\n                         UNDECIDED, UNEVALUABLE)",
+    "examples": [
+      "assert combine({'curve': True}) == PASS_UNCORROBORATED\nassert combine({'curve': True}, corroborating=True) == PASS_UNCORROBORATED",
+      "assert combine({'effective': True}, corroborating=False) == PASS\nassert combine({'model': True, 'curve': True}) == PASS\nassert combine({}) == UNEVALUABLE\nassert combine({'model': True, 'curve': None}) == UNEVALUABLE\nassert combine({'model': True, 'curve': False}) == UNDECIDED"
+    ],
+    "hidden": [
+      "assert combine({'simulation':True},True)==PASS_UNCORROBORATED\nassert combine({'simulation':True},False)==PASS\nassert combine({'x':True,'y':True,'z':True})==PASS",
+      "assert combine({})==UNEVALUABLE\nassert combine({'m':None,'n':False},False)==UNEVALUABLE\nassert combine({'m':True,'n':False})==UNDECIDED"
+    ]
+  },
+  "select-rank-evidence-tiers": {
+    "path": "mlcc/select.py",
+    "function": "rank",
+    "body": "\"\"\"Order candidates into evidence tiers by their build metrics.\"\"\"\nkeys = keys or [k for k, _fn in KEYS]\nranked, unranked = [], []\nfor c in candidates:\n    if c.verdict not in RANKABLE:\n        continue\n    got, why = c.metrics()\n    missing = [k for k in keys if k not in got]\n    if missing:\n        unranked.append((c, {k: why.get(k, \"not measured\") for k in missing}))\n    else:\n        ranked.append((c, got))\nranked.sort(key=lambda row: tuple(row[1][k] for k in keys))\nreturn [{\"verdict\": PASS, \"ranked\": ranked, \"unranked\": unranked}]",
+    "issue": "rank() must return one tier per rankable verdict, best first (PASS before PASS_UNCORROBORATED), and sort candidates only within their own tier; non-rankable verdicts are omitted. Candidates missing a requested metric belong in that tier's unranked list with the reason, not in ranked.",
+    "setup": "from mlcc.select import rank, PASS, PASS_UNCORROBORATED\n\nclass FakeCandidate:\n    def __init__(self, label, verdict, got, why=None):\n        self.label = label\n        self.verdict = verdict\n        self._got = got\n        self._why = why or {}\n    def metrics(self):\n        return dict(self._got), dict(self._why)",
+    "examples": [
+      "cheap = FakeCandidate('cheap', PASS_UNCORROBORATED,\n                      {'count': 1.0, 'area_mm2': 1.0})\nsolid = FakeCandidate('solid', PASS, {'count': 3.0, 'area_mm2': 5.0})\ntiers = rank([cheap, solid])\nassert [t['verdict'] for t in tiers] == [PASS, PASS_UNCORROBORATED]\nassert tiers[0]['ranked'][0][0] is solid\nassert tiers[1]['ranked'][0][0] is cheap",
+      "a = FakeCandidate('a', PASS, {'count': 2.0, 'area_mm2': 4.0})\nb = FakeCandidate('b', PASS, {'count': 1.0, 'area_mm2': 8.0})\nc = FakeCandidate('c', PASS_UNCORROBORATED, {'count': 0.5, 'area_mm2': 0.5})\nthin = FakeCandidate('thin', PASS, {'count': 1.0},\n                     {'area_mm2': 'no dimensions'})\ntiers = rank([a, b, c, thin])\nassert [[row[0].label for row in t['ranked']] for t in tiers] == [['b', 'a'], ['c']]\nassert tiers[0]['unranked'][0][0] is thin\nassert tiers[0]['unranked'][0][1] == {'area_mm2': 'no dimensions'}"
+    ],
+    "hidden": [
+      "a=FakeCandidate('a',PASS,{'x':2})\nb=FakeCandidate('b',PASS_UNCORROBORATED,{}, {'x':'absent'})\nc=FakeCandidate('c',PASS,{'x':1})\ntiers=rank([b,a,c],keys=['x'])\nassert [r[0] for r in tiers[0]['ranked']]==[c,a]\nassert tiers[1]['unranked']==[(b,{'x':'absent'})]",
+      "from mlcc.select import FAIL\nbad=FakeCandidate('bad',FAIL,{'n':0})\ntiers=rank([bad],keys=['n'])\nassert len(tiers)==2 and all(not t['ranked'] and not t['unranked'] for t in tiers)"
+    ]
+  },
+  "copper-log-r-calibration": {
+    "path": "mlcc/copper.py",
+    "function": "Copper.r_scale",
+    "body": "pts = self.r_points\nlo, hi = self.f_span\nif f < lo:\n    return pts[0][1]\nif f > hi:\n    return pts[-1][1]\nfor (f0, s0), (f1, s1) in zip(pts, pts[1:]):\n    if f0 <= f <= f1:\n        if f1 == f0:\n            return s0\n        t = (f - f0) / (f1 - f0)\n        return s0 + (s1 - s0) * t\nreturn pts[-1][1]",
+    "issue": "Copper.r_scale() must interpolate the resistance calibration scale logarithmically in both frequency and scale. It must raise Unevaluable for frequencies outside the calibrated span rather than holding the nearest endpoint; a scale of 1 at 1 kHz and 4 at 100 kHz must evaluate to 2 at 10 kHz.",
+    "setup": "import math\nfrom mlcc.copper import Copper\nfrom mlcc.part import Unevaluable\n\ndef expect_unevaluable(fn, *args, **kwargs):\n    try:\n        fn(*args, **kwargs)\n    except Unevaluable:\n        return True\n    raise AssertionError(\"expected Unevaluable\")",
+    "examples": [
+      "c = Copper(1e-9, 1e-3, {}, [(1e3, 1.0), (1e5, 4.0)], {})\nassert math.isclose(c.r_scale(1e4), 2.0, rel_tol=1e-12)\nassert math.isclose(c.r_scale(1e3), 1.0, rel_tol=1e-12)\nassert math.isclose(c.r_scale(1e5), 4.0, rel_tol=1e-12)",
+      "c = Copper(1e-9, 1e-3, {}, [(1e3, 1.0), (1e5, 4.0)], {})\nassert expect_unevaluable(c.r_scale, 999.0)\nassert expect_unevaluable(c.r_scale, 100001.0)"
+    ],
+    "hidden": [
+      "c=Copper(0.,2.,{},[(1.,1.),(4.,2.),(64.,8.)],{})\nassert math.isclose(c.trunk(16).real,8.)\nassert math.isclose(c.trunk(64).real,16.)",
+      "c=Copper(1.,1.,{},[(4.,1.),(4.,1.)],{})\nassert c.r_scale(4.)==1.\nexpect_unevaluable(c.r_scale,3.999)"
+    ]
+  },
+  "copper-matrix-partial-pivot": {
+    "path": "mlcc/copper_matrix.py",
+    "function": "_solve",
+    "body": "\"\"\"Solve A x = b for complex A.\"\"\"\nn = len(b)\nm = [list(row) + [b[i]] for i, row in enumerate(a)]\nfor col in range(n):\n    if m[col][col] == 0:\n        raise Unevaluable(\"the copper matrix is singular at this frequency\")\n    for r in range(col + 1, n):\n        fac = m[r][col] / m[col][col]\n        if fac != 0:\n            for c in range(col, n + 1):\n                m[r][c] -= fac * m[col][c]\nx = [0j] * n\nfor r in range(n - 1, -1, -1):\n    s = m[r][n] - sum(m[r][c] * x[c] for c in range(r + 1, n))\n    x[r] = s / m[r][r]\nreturn x",
+    "issue": "_solve() must solve a nonsingular complex linear system even when the leading diagonal entry is zero or much smaller than another row, and remain accurate when a pivot is badly scaled. It must raise Unevaluable only when the remaining system is singular, not merely because a leading diagonal entry is zero.",
+    "setup": "from mlcc.copper_matrix import _solve",
+    "examples": [
+      "a = [[0j, 1.0 + 0j], [1.0 + 0j, 0j]]\nx = _solve(a, [2.0 + 0j, 3.0 + 0j])\nassert x == [3.0 + 0j, 2.0 + 0j]",
+      "a = [[1e-18 + 0j, 1.0 + 0j], [1.0 + 0j, 1.0 + 0j]]\nx = _solve(a, [1.0 + 0j, 2.0 + 0j])\nassert all(abs(got - want) < 1e-9 for got, want in zip(x, [1.0, 1.0]))"
+    ],
+    "hidden": [
+      "a=[[1,1,1],[0,0,2j],[0,3,0]]\nb=[6,6j,6]\nx=_solve(a,b)\nassert all(abs(i-j)<1e-10 for i,j in zip(x,[1,2,3])) and len(x)==3\nassert a[1][1]==0 and b[1]==6j",
+      "from mlcc.part import Unevaluable\nimport pytest\nwith pytest.raises(Unevaluable): _solve([[1,1],[2,2]],[3,6])"
+    ]
+  },
+  "transient-area-preserving-edge": {
+    "path": "mlcc/transient.py",
+    "function": "_edge_current",
+    "body": "\"\"\"Trapezoidal input current, A, at time t within a cycle.\"\"\"\nt = t % period\nif t_on <= 0 or t_edge <= 0:\n    return 0.0\nif t < t_edge:\n    return iout * t / t_edge\nif t < t_on - t_edge:\n    return iout\nif t < t_on:\n    return iout * (t_on - t) / t_edge\nreturn 0.0",
+    "issue": "_edge_current() must return an area-preserving trapezoid: the rising and falling edges each last t_edge, the falling edge ends at t_on + t_edge, and the charge over a period is exactly iout*t_on. It must wrap times modulo the period and return 0 when t_on or t_edge is non-positive.",
+    "setup": "from mlcc.transient import _edge_current",
+    "examples": [
+      "assert _edge_current(4.5, 10.0, 4.0, 0.5, 2.0) == 0.0\nassert _edge_current(4.0, 10.0, 4.0, 0.5, 2.0) == 2.0\nassert _edge_current(4.25, 10.0, 4.0, 0.5, 2.0) == 1.0",
+      "dt = 0.001\nsamples = [_edge_current(i * dt, 10.0, 4.0, 0.5, 2.0) for i in range(10000)]\ncharge = sum(samples) * dt\nassert abs(charge - 8.0) < 1e-2\nassert _edge_current(10.25, 10.0, 4.0, 0.5, 2.0) == 1.0\nassert _edge_current(1.0, 10.0, 0.0, 0.5, 2.0) == 0.0"
+    ],
+    "hidden": [
+      "for t in (0,0.5,2.,5.,5.25,5.5,6.):\n    assert _edge_current(t,8,5,.5,4)==_edge_current(t-8,8,5,.5,4)\nassert _edge_current(-2.75,8,5,.5,4)==2",
+      "for edge in (.25,1,2):\n    total=sum(_edge_current(t/16,12,4,edge,3) for t in range(192))/16\n    assert abs(total-12)<1e-10"
+    ]
+  }
+}

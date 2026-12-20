@@ -1,0 +1,741 @@
+{
+  "design": {
+    "arms": [
+      "both",
+      "neighbor"
+    ],
+    "control": "both",
+    "treatment": "neighbor",
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "tasks": 158,
+    "trials": 948,
+    "draws": 10000,
+    "seed": 20261218,
+    "repositories": [
+      "astropy",
+      "matplotlib",
+      "mwaskom",
+      "pallets",
+      "pydata",
+      "pylint-dev",
+      "pytest-dev",
+      "scikit-learn",
+      "sphinx-doc",
+      "sympy"
+    ]
+  },
+  "primary": {
+    "contrast": "neighbor_vs_both",
+    "metric": "pass_rate",
+    "unit": "percentage_points",
+    "difference_pp": 0.4219409282700426,
+    "ci95": [
+      -2.5316455696202556,
+      3.3755274261603354
+    ],
+    "bootstrap_undefined_draws": 0,
+    "p_sign_flip": 0.8895912170410156
+  },
+  "secondary": {
+    "model_spend_per_pass": {
+      "pct_change": null,
+      "ci95": null,
+      "reason": "Unmetered timeout calls. Recorded spend is a lower bound."
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 6.446540880503138,
+      "ci95": [
+        2.5527392600559744,
+        10.475819896413958
+      ],
+      "bootstrap_undefined_draws": 0
+    },
+    "worker_time_per_pass": {
+      "metric": "worker_s_per_pass",
+      "pct_change": 9.389553394484928,
+      "ci95": [
+        1.1029503737884612,
+        18.101174651426682
+      ],
+      "bootstrap_undefined_draws": 0
+    },
+    "tool_counts": {
+      "metric": "tools",
+      "pct_change": 6.415516598284232,
+      "ci95": [
+        2.8593758960871725,
+        10.265853397880978
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "paired_pass_counts": {
+    "tasks": 158,
+    "neighbor_wins": 11,
+    "both_wins": 10,
+    "wins": 11,
+    "losses": 10,
+    "ties": 137,
+    "sum_difference": 2,
+    "p_sign_flip": 0.8895912170410156,
+    "method": "exact two-sided issue-level sign-flip via integer DP"
+  },
+  "repositories": {
+    "astropy": {
+      "tasks": 11,
+      "trials": 66,
+      "raw_totals": {
+        "both": {
+          "trials": 33,
+          "passes": 6,
+          "pass_rate": 0.18181818181818182,
+          "observed_usd": 0.727632378,
+          "worker_s": 4941.605999999999,
+          "requests": 727.0,
+          "tools": 978.0,
+          "observed_usd_per_pass": 0.121272063,
+          "worker_s_per_pass": 823.6009999999998
+        },
+        "neighbor": {
+          "trials": 33,
+          "passes": 8,
+          "pass_rate": 0.24242424242424243,
+          "observed_usd": 0.763988586,
+          "worker_s": 5260.7609999999995,
+          "requests": 788.0,
+          "tools": 1019.0,
+          "observed_usd_per_pass": 0.09549857325,
+          "worker_s_per_pass": 657.5951249999999
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 6.0606060606060606,
+      "observed_usd_per_pass_pct_change": -21.252619203814483,
+      "worker_s_per_pass_pct_change": -20.156104108664252,
+      "requests_pct_change": 8.390646492434662,
+      "tools_pct_change": 4.192229038854811,
+      "paired_pass_counts": {
+        "tasks": 11,
+        "neighbor_wins": 2,
+        "both_wins": 0,
+        "wins": 2,
+        "losses": 0,
+        "ties": 9,
+        "sum_difference": 2,
+        "p_sign_flip": 0.5,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "matplotlib": {
+      "tasks": 5,
+      "trials": 30,
+      "raw_totals": {
+        "both": {
+          "trials": 15,
+          "passes": 8,
+          "pass_rate": 0.5333333333333333,
+          "observed_usd": 0.287010492,
+          "worker_s": 2121.202,
+          "requests": 362.0,
+          "tools": 454.0,
+          "observed_usd_per_pass": 0.0358763115,
+          "worker_s_per_pass": 265.15025
+        },
+        "neighbor": {
+          "trials": 15,
+          "passes": 5,
+          "pass_rate": 0.3333333333333333,
+          "observed_usd": 0.24019056,
+          "worker_s": 1742.177,
+          "requests": 312.0,
+          "tools": 380.0,
+          "observed_usd_per_pass": 0.048038112,
+          "worker_s_per_pass": 348.43539999999996
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": -20.0,
+      "observed_usd_per_pass_pct_change": 33.89924992707236,
+      "worker_s_per_pass_pct_change": 31.41054930176379,
+      "requests_pct_change": -13.812154696132595,
+      "tools_pct_change": -16.299559471365644,
+      "paired_pass_counts": {
+        "tasks": 5,
+        "neighbor_wins": 0,
+        "both_wins": 2,
+        "wins": 0,
+        "losses": 2,
+        "ties": 3,
+        "sum_difference": -3,
+        "p_sign_flip": 0.5,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "mwaskom": {
+      "tasks": 13,
+      "trials": 78,
+      "raw_totals": {
+        "both": {
+          "trials": 39,
+          "passes": 29,
+          "pass_rate": 0.7435897435897436,
+          "observed_usd": 0.49734825,
+          "worker_s": 5459.679000000001,
+          "requests": 724.0,
+          "tools": 873.0,
+          "observed_usd_per_pass": 0.017149939655172412,
+          "worker_s_per_pass": 188.2647931034483
+        },
+        "neighbor": {
+          "trials": 39,
+          "passes": 32,
+          "pass_rate": 0.8205128205128205,
+          "observed_usd": 0.593261178,
+          "worker_s": 6066.8460000000005,
+          "requests": 773.0,
+          "tools": 999.0,
+          "observed_usd_per_pass": 0.0185394118125,
+          "worker_s_per_pass": 189.58893750000001
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 7.692307692307687,
+      "observed_usd_per_pass_pct_change": 8.10190697614801,
+      "worker_s_per_pass_pct_change": 0.7033414876588706,
+      "requests_pct_change": 6.767955801104963,
+      "tools_pct_change": 14.432989690721643,
+      "paired_pass_counts": {
+        "tasks": 13,
+        "neighbor_wins": 1,
+        "both_wins": 0,
+        "wins": 1,
+        "losses": 0,
+        "ties": 12,
+        "sum_difference": 3,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "pallets": {
+      "tasks": 1,
+      "trials": 6,
+      "raw_totals": {
+        "both": {
+          "trials": 3,
+          "passes": 1,
+          "pass_rate": 0.3333333333333333,
+          "observed_usd": 0.011977404,
+          "worker_s": 124.868,
+          "requests": 28.0,
+          "tools": 26.0,
+          "observed_usd_per_pass": 0.011977404,
+          "worker_s_per_pass": 124.868
+        },
+        "neighbor": {
+          "trials": 3,
+          "passes": 3,
+          "pass_rate": 1.0,
+          "observed_usd": 0.009888024,
+          "worker_s": 99.242,
+          "requests": 20.0,
+          "tools": 19.0,
+          "observed_usd_per_pass": 0.003296008,
+          "worker_s_per_pass": 33.080666666666666
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 66.66666666666667,
+      "observed_usd_per_pass_pct_change": -72.48144923557727,
+      "worker_s_per_pass_pct_change": -73.50749057671568,
+      "requests_pct_change": -28.57142857142857,
+      "tools_pct_change": -26.923076923076927,
+      "paired_pass_counts": {
+        "tasks": 1,
+        "neighbor_wins": 1,
+        "both_wins": 0,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "sum_difference": 2,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "pydata": {
+      "tasks": 16,
+      "trials": 96,
+      "raw_totals": {
+        "both": {
+          "trials": 48,
+          "passes": 24,
+          "pass_rate": 0.5,
+          "observed_usd": 0.917273088,
+          "worker_s": 6090.207000000001,
+          "requests": 924.0,
+          "tools": 1176.0,
+          "observed_usd_per_pass": 0.038219711999999996,
+          "worker_s_per_pass": 253.75862500000005
+        },
+        "neighbor": {
+          "trials": 48,
+          "passes": 24,
+          "pass_rate": 0.5,
+          "observed_usd": 1.023538494,
+          "worker_s": 6925.978999999999,
+          "requests": 988.0,
+          "tools": 1318.0,
+          "observed_usd_per_pass": 0.04264743725,
+          "worker_s_per_pass": 288.5824583333333
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 0.0,
+      "observed_usd_per_pass_pct_change": 11.584925731517837,
+      "worker_s_per_pass_pct_change": 13.72321170692552,
+      "requests_pct_change": 6.926406926406936,
+      "tools_pct_change": 12.074829931972797,
+      "paired_pass_counts": {
+        "tasks": 16,
+        "neighbor_wins": 1,
+        "both_wins": 1,
+        "wins": 1,
+        "losses": 1,
+        "ties": 14,
+        "sum_difference": 0,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "pylint-dev": {
+      "tasks": 17,
+      "trials": 102,
+      "raw_totals": {
+        "both": {
+          "trials": 51,
+          "passes": 27,
+          "pass_rate": 0.5294117647058824,
+          "observed_usd": 1.019218188,
+          "worker_s": 7355.4580000000005,
+          "requests": 1310.0,
+          "tools": 1622.0,
+          "observed_usd_per_pass": 0.037748821777777775,
+          "worker_s_per_pass": 272.4243703703704
+        },
+        "neighbor": {
+          "trials": 51,
+          "passes": 28,
+          "pass_rate": 0.5490196078431373,
+          "observed_usd": 1.077137238,
+          "worker_s": 8586.189,
+          "requests": 1334.0,
+          "tools": 1686.0,
+          "observed_usd_per_pass": 0.038469187071428566,
+          "worker_s_per_pass": 306.6496071428572
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 1.9607843137254943,
+      "observed_usd_per_pass_pct_change": 1.908311994190126,
+      "worker_s_per_pass_pct_change": 12.563206707959495,
+      "requests_pct_change": 1.8320610687022842,
+      "tools_pct_change": 3.9457459926017346,
+      "paired_pass_counts": {
+        "tasks": 17,
+        "neighbor_wins": 1,
+        "both_wins": 0,
+        "wins": 1,
+        "losses": 0,
+        "ties": 16,
+        "sum_difference": 1,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "pytest-dev": {
+      "tasks": 28,
+      "trials": 168,
+      "raw_totals": {
+        "both": {
+          "trials": 84,
+          "passes": 45,
+          "pass_rate": 0.5357142857142857,
+          "observed_usd": 1.473456396,
+          "worker_s": 9871.291000000001,
+          "requests": 1603.0,
+          "tools": 1966.0,
+          "observed_usd_per_pass": 0.032743475466666665,
+          "worker_s_per_pass": 219.36202222222224
+        },
+        "neighbor": {
+          "trials": 84,
+          "passes": 44,
+          "pass_rate": 0.5238095238095238,
+          "observed_usd": 1.707169434,
+          "worker_s": 11005.419,
+          "requests": 1793.0,
+          "tools": 2125.0,
+          "observed_usd_per_pass": 0.03879930531818182,
+          "worker_s_per_pass": 250.1231590909091
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 1,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": -1.1904761904761862,
+      "observed_usd_per_pass_pct_change": 18.494768088012158,
+      "worker_s_per_pass_pct_change": 14.023000224498583,
+      "requests_pct_change": 11.852776044915792,
+      "tools_pct_change": 8.087487283825023,
+      "paired_pass_counts": {
+        "tasks": 28,
+        "neighbor_wins": 1,
+        "both_wins": 1,
+        "wins": 1,
+        "losses": 1,
+        "ties": 26,
+        "sum_difference": -1,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "scikit-learn": {
+      "tasks": 5,
+      "trials": 30,
+      "raw_totals": {
+        "both": {
+          "trials": 15,
+          "passes": 6,
+          "pass_rate": 0.4,
+          "observed_usd": 0.199842204,
+          "worker_s": 1529.268,
+          "requests": 248.0,
+          "tools": 258.0,
+          "observed_usd_per_pass": 0.033307034,
+          "worker_s_per_pass": 254.87800000000001
+        },
+        "neighbor": {
+          "trials": 15,
+          "passes": 8,
+          "pass_rate": 0.5333333333333333,
+          "observed_usd": 0.220140198,
+          "worker_s": 1571.149,
+          "requests": 251.0,
+          "tools": 283.0,
+          "observed_usd_per_pass": 0.02751752475,
+          "worker_s_per_pass": 196.393625
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 13.33333333333333,
+      "observed_usd_per_pass_pct_change": -17.382241991286286,
+      "worker_s_per_pass_pct_change": -22.946027118856872,
+      "requests_pct_change": 1.2096774193548487,
+      "tools_pct_change": 9.689922480620151,
+      "paired_pass_counts": {
+        "tasks": 5,
+        "neighbor_wins": 1,
+        "both_wins": 0,
+        "wins": 1,
+        "losses": 0,
+        "ties": 4,
+        "sum_difference": 2,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    },
+    "sphinx-doc": {
+      "tasks": 33,
+      "trials": 198,
+      "raw_totals": {
+        "both": {
+          "trials": 99,
+          "passes": 54,
+          "pass_rate": 0.5454545454545454,
+          "observed_usd": 2.4754698540000004,
+          "worker_s": 15784.440000000002,
+          "requests": 2570.0,
+          "tools": 3320.0,
+          "observed_usd_per_pass": 0.045842034333333344,
+          "worker_s_per_pass": 292.30444444444447
+        },
+        "neighbor": {
+          "trials": 99,
+          "passes": 50,
+          "pass_rate": 0.5050505050505051,
+          "observed_usd": 2.526266466,
+          "worker_s": 16679.682,
+          "requests": 2687.0,
+          "tools": 3425.0,
+          "observed_usd_per_pass": 0.05052532932,
+          "worker_s_per_pass": 333.59364
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 1,
+          "unmetered": 1
+        }
+      },
+      "pass_rate_difference_pp": -4.040404040404033,
+      "observed_usd_per_pass_pct_change": null,
+      "worker_s_per_pass_pct_change": 14.125408060089551,
+      "requests_pct_change": 4.5525291828793835,
+      "tools_pct_change": 3.1626506024096335,
+      "paired_pass_counts": {
+        "tasks": 33,
+        "neighbor_wins": 2,
+        "both_wins": 5,
+        "wins": 2,
+        "losses": 5,
+        "ties": 26,
+        "sum_difference": -4,
+        "p_sign_flip": 0.46875,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      },
+      "reason": "Unmetered timeout calls. Recorded spend is a lower bound."
+    },
+    "sympy": {
+      "tasks": 29,
+      "trials": 174,
+      "raw_totals": {
+        "both": {
+          "trials": 87,
+          "passes": 33,
+          "pass_rate": 0.3793103448275862,
+          "observed_usd": 2.032720362,
+          "worker_s": 16773.831,
+          "requests": 2316.0,
+          "tools": 2732.0,
+          "observed_usd_per_pass": 0.06159758672727273,
+          "worker_s_per_pass": 508.29790909090906
+        },
+        "neighbor": {
+          "trials": 87,
+          "passes": 33,
+          "pass_rate": 0.3793103448275862,
+          "observed_usd": 2.295112277999999,
+          "worker_s": 19349.725000000002,
+          "requests": 2563.0,
+          "tools": 3011.0,
+          "observed_usd_per_pass": 0.06954885690909088,
+          "worker_s_per_pass": 586.355303030303
+        }
+      },
+      "accounting": {
+        "both": {
+          "timeouts": 0,
+          "unmetered": 0
+        },
+        "neighbor": {
+          "timeouts": 0,
+          "unmetered": 0
+        }
+      },
+      "pass_rate_difference_pp": 0.0,
+      "observed_usd_per_pass_pct_change": 12.908411845780421,
+      "worker_s_per_pass_pct_change": 15.356623063628106,
+      "requests_pct_change": 10.664939550949914,
+      "tools_pct_change": 10.212298682284038,
+      "paired_pass_counts": {
+        "tasks": 29,
+        "neighbor_wins": 1,
+        "both_wins": 1,
+        "wins": 1,
+        "losses": 1,
+        "ties": 27,
+        "sum_difference": 0,
+        "p_sign_flip": 1.0,
+        "method": "exact two-sided issue-level sign-flip via integer DP"
+      }
+    }
+  },
+  "raw_totals": {
+    "both": {
+      "trials": 474,
+      "passes": 233,
+      "pass_rate": 0.49156118143459915,
+      "observed_usd": 9.641948615999997,
+      "worker_s": 70051.84999999998,
+      "requests": 10812.0,
+      "tools": 13405.0,
+      "observed_usd_per_pass": 0.04138175371673818,
+      "worker_s_per_pass": 300.6517167381973
+    },
+    "neighbor": {
+      "trials": 474,
+      "passes": 235,
+      "pass_rate": 0.4957805907172996,
+      "observed_usd": 10.456692456,
+      "worker_s": 77287.169,
+      "requests": 11509.0,
+      "tools": 14265.0,
+      "observed_usd_per_pass": 0.044496563642553194,
+      "worker_s_per_pass": 328.88157021276595
+    }
+  },
+  "accounting": {
+    "both": {
+      "timeouts": 0,
+      "unmetered": 0
+    },
+    "neighbor": {
+      "timeouts": 2,
+      "unmetered": 1
+    }
+  },
+  "comparisons": {
+    "neighbor_vs_both": {
+      "role": "primary",
+      "left": "neighbor",
+      "right": "both",
+      "observed_usd_per_pass": {
+        "pct_change": null,
+        "pct_change_ci95": null,
+        "reason": "Unmetered timeout calls. Recorded spend is a lower bound."
+      },
+      "worker_s_per_pass": {
+        "pct_change": 9.389553394484928,
+        "pct_change_ci95": [
+          1.1029503737884612,
+          18.101174651426682
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "requests": {
+        "pct_change": 6.446540880503138,
+        "pct_change_ci95": [
+          2.5527392600559744,
+          10.475819896413958
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "tools": {
+        "pct_change": 6.415516598284232,
+        "pct_change_ci95": [
+          2.8593758960871725,
+          10.265853397880978
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      },
+      "pass_rate": {
+        "difference_pp": 0.4219409282700426,
+        "difference_pp_ci95": [
+          -2.5316455696202556,
+          3.3755274261603354
+        ],
+        "reason": null,
+        "bootstrap_undefined_draws": 0
+      }
+    }
+  },
+  "provenance": {
+    "offline": true,
+    "roster": {
+      "path": "neighbor-roster.csv",
+      "sha256": "bcf9df008c0295d6d7fed32f0e6eb500fead43ce778f2601fde4468549311d86",
+      "verified_tasks": 158
+    },
+    "trials": [
+      {
+        "path": "neighbor-1.csv",
+        "sha256": "67b45d0efd25bdb58df1d382aef2ce3bb27312fc67df25d16e404f79f4f1a973",
+        "rows": 432
+      },
+      {
+        "path": "neighbor-2.csv",
+        "sha256": "6ca5f35e1ce7e635ff3f27b63b63123d6244eabe429c179d5b898e3ac3b7b801",
+        "rows": 318
+      },
+      {
+        "path": "neighbor-3.csv",
+        "sha256": "34eb014a5109aed4c0d208284284234ed347915f07ad9ce10e0e4c963862b3fa",
+        "rows": 198
+      }
+    ],
+    "bootstrap": "field_effects.summarize",
+    "sign_flip": "exact two-sided issue-level integer DP",
+    "measured_model_cost_usd": 0.0
+  }
+}

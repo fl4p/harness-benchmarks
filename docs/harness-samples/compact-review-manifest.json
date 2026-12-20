@@ -1,0 +1,227 @@
+{
+  "plan": [
+    {
+      "pair": 1,
+      "task": "frame-edges",
+      "mutant": true,
+      "repeat": 1,
+      "arms": [
+        "pi",
+        "base",
+        "mini"
+      ]
+    },
+    {
+      "pair": 2,
+      "task": "frame-edges",
+      "mutant": false,
+      "repeat": 1,
+      "arms": [
+        "mini",
+        "pi",
+        "base"
+      ]
+    },
+    {
+      "pair": 3,
+      "task": "cap-rise",
+      "mutant": false,
+      "repeat": 1,
+      "arms": [
+        "pi",
+        "base",
+        "mini"
+      ]
+    },
+    {
+      "pair": 4,
+      "task": "cap-rise",
+      "mutant": true,
+      "repeat": 1,
+      "arms": [
+        "base",
+        "mini",
+        "pi"
+      ]
+    },
+    {
+      "pair": 5,
+      "task": "cap-rise",
+      "mutant": false,
+      "repeat": 2,
+      "arms": [
+        "base",
+        "mini",
+        "pi"
+      ]
+    },
+    {
+      "pair": 6,
+      "task": "frame-edges",
+      "mutant": false,
+      "repeat": 2,
+      "arms": [
+        "pi",
+        "base",
+        "mini"
+      ]
+    },
+    {
+      "pair": 7,
+      "task": "frame-edges",
+      "mutant": true,
+      "repeat": 2,
+      "arms": [
+        "base",
+        "mini",
+        "pi"
+      ]
+    },
+    {
+      "pair": 8,
+      "task": "cap-rise",
+      "mutant": true,
+      "repeat": 2,
+      "arms": [
+        "mini",
+        "pi",
+        "base"
+      ]
+    },
+    {
+      "pair": 9,
+      "task": "cap-rise",
+      "mutant": false,
+      "repeat": 3,
+      "arms": [
+        "mini",
+        "pi",
+        "base"
+      ]
+    },
+    {
+      "pair": 10,
+      "task": "frame-edges",
+      "mutant": false,
+      "repeat": 3,
+      "arms": [
+        "base",
+        "mini",
+        "pi"
+      ]
+    },
+    {
+      "pair": 11,
+      "task": "frame-edges",
+      "mutant": true,
+      "repeat": 3,
+      "arms": [
+        "mini",
+        "pi",
+        "base"
+      ]
+    },
+    {
+      "pair": 12,
+      "task": "cap-rise",
+      "mutant": true,
+      "repeat": 3,
+      "arms": [
+        "pi",
+        "base",
+        "mini"
+      ]
+    }
+  ],
+  "jobs": 18,
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "effort": "high",
+  "runtime": {
+    "freehand": "freehand 0.1.3",
+    "installed": {
+      "runtime/agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+      "runtime/providers.py": "1e76c8e359d3fa04a79ae2b5aebe2a8a402df46b77c7f059462e7398a3d2b968",
+      "session.py": "d600d48c8fee7e9124eac8d248060305be1d149cead324b40085a3781e8b5f96",
+      "cli.py": "5e20ee26ad89e85e8ad5ca49759736359540ab19ada5fd02386e42aa620328f9"
+    },
+    "python": "3.11.15 (main, May 10 2026, 19:23:07) [Clang 22.1.3 ] 9.1.1 2.4.6 1.17.1 5.0.0 1.28.0 12.3.0",
+    "pi": "1.10.0",
+    "pi_bundle": "bd3b56ff2069aaa01d00f36bfef5a0697bb38607dcb048e1df82990c8db38a94",
+    "node": "v26.8.2"
+  },
+  "calibration": {
+    "frame-edges-0": {
+      "fix": "e43eda31405369164f3d133e334f622e6f207fbc",
+      "hidden": {
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_over_a_stacked_neighbour_is_bound_to_the_rules": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_past_the_frame_is_pulled_onto_it": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_edge_inside_the_labelled_range_grows_to_the_rule": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_neighbour_frame_one_pitch_out_but_separated_is_not_kept": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_qg_edges_follow_the_qg_rules": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unlabelled_terminal_intervals_on_the_frame_are_kept": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unseated_axes_leave_the_box_alone": "passed"
+      },
+      "test_hash": "9670e27cc4ccbaf878b2274fdfe813c004cec1ec594fbc92fcbc5186bbd73ea1",
+      "source": "65654f2bd5a77c2b956666c65b24ccf99f98fd4a4578e139994282b4aa70960a"
+    },
+    "frame-edges-1": {
+      "fix": "e43eda31405369164f3d133e334f622e6f207fbc",
+      "hidden": {
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_over_a_stacked_neighbour_is_bound_to_the_rules": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_box_past_the_frame_is_pulled_onto_it": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_edge_inside_the_labelled_range_grows_to_the_rule": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_neighbour_frame_one_pitch_out_but_separated_is_not_kept": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_qg_edges_follow_the_qg_rules": "passed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unlabelled_terminal_intervals_on_the_frame_are_kept": "failed",
+        "tests/test_gate_charge_plot_box.py::GateChargePlotBoxTests::test_unseated_axes_leave_the_box_alone": "passed"
+      },
+      "test_hash": "9670e27cc4ccbaf878b2274fdfe813c004cec1ec594fbc92fcbc5186bbd73ea1",
+      "source": "c7915f831cc220c47dadc7ef39ea1373ac59e0963ca40ad314784e9c72698a4b"
+    },
+    "cap-rise-0": {
+      "fix": "2e2444b03ec891f8525742888ae4f80d3fda3601",
+      "hidden": {
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_capacitance_title_confirmation": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_fractions_measures_shape": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_needs_confirmed_capacitance_titles": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_other_axis_variables_and_inverse_units_do_not_confirm": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_above_cap_flags_even_after_larger_fall": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_without_prior_fall_still_flags": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_superjunction_crss_fall_then_rise_passes": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_units_that_contain_c_do_not_confirm": "passed"
+      },
+      "test_hash": "41f4b9321144fdff225a44ad8499b96172670cb1cb2800add3db931ea0932ee3",
+      "source": "e750e5323804355738167b09c3bec06229052a102031188499bb8f30aeb68eeb"
+    },
+    "cap-rise-1": {
+      "fix": "2e2444b03ec891f8525742888ae4f80d3fda3601",
+      "hidden": {
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_capacitance_title_confirmation": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_fractions_measures_shape": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_fall_then_rise_needs_confirmed_capacitance_titles": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_other_axis_variables_and_inverse_units_do_not_confirm": "failed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_above_cap_flags_even_after_larger_fall": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_rise_without_prior_fall_still_flags": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_superjunction_crss_fall_then_rise_passes": "passed",
+        "tests/test_capacitance_rise_guard.py::RiseGuardTests::test_units_that_contain_c_do_not_confirm": "passed"
+      },
+      "test_hash": "41f4b9321144fdff225a44ad8499b96172670cb1cb2800add3db931ea0932ee3",
+      "source": "26adc73cc6ccb63a21ae874c09f7ae392480848abd805c3181221c66492cd9fd"
+    }
+  },
+  "script": "b37691803e98e3d3bb3f18c36ef4d48422ce3d95c7e039c9c8c2ce3b7f01364f",
+  "prompt_hash": {
+    "frame-edges": "5540a5b24eb708eabec2153e68da3fc3c5a7907e038d889b5008ef3e60d0879e",
+    "cap-rise": "233b505932130947190c871b136b92ed8452ede7bcf2b3e4e4865a4b9e763e77"
+  },
+  "systems": {
+    "pi": "c0d3e8dada2cf3ba59c53cb22be882fd4ae749678c2516dbd4a81693a44e8e4e",
+    "base": "aea7a9a804c2c1fa32fc42b90b36dd4cc49cc320afddf1f8ea624766e010802c",
+    "mini": "176f328b785321c6177b030c4e457c86c10904969d1301158da3fb4015411374"
+  },
+  "schemas": {
+    "pi": "8996e99bcd20a73d5174ff8bfe712fd6db64e8951103bd553dd9298a6a417231",
+    "base": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21",
+    "mini": "087dcb8d2b68101cf5c53d63f82db118d130b52affc92b453785b8176d7afd21"
+  }
+}

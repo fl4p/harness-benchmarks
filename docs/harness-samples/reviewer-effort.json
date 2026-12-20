@@ -1,0 +1,229 @@
+{
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "provider": "fireworks",
+  "pi": "1.10.0",
+  "provider_settings": "Requested effort validated by runtime relay. Internal mapping unknown.",
+  "rates_per_million_usd": {
+    "uncached": 0.15,
+    "cached": 0.003,
+    "output": 0.6
+  },
+  "runner_files_at_export": {
+    "benchmarks/harness/fresh_probes.py": "533884b05e28e9e5d3a551d1aab8d039db97a83a7c5562fe5a972fc479e0ea6b",
+    "benchmarks/harness/fresh_cases.py": "5fcf33cfd3c4ce86ecb3d24868c02e64fcbff4b21daf9abae55c6cce75a55fe9",
+    "benchmarks/harness/reviewer_instructions.py": "6dbf2eb614d4f37f827df046caf378d93032b1788f8cc99c9a16ca86a1f57384",
+    "benchmarks/harness/patch_cases.py": "3f6eb505dbe8d427e447da5722d7cafcf30d699b7168ddc02a74cd8672a60605",
+    "benchmarks/harness/patch_score.py": "afdd24e692bb9fc07615ceca28c67e03194818e608b9e136411d700acc3077e8",
+    "benchmarks/harness/patch_review.py": "6bb84bc5f1b035e0b3709d97f8b1c649bdb0f0a38a2e3fa375956a2b09584c0d",
+    "benchmarks/harness/patch-grading.md": "369fcfcd2f14bc511c550effb1283ff57b3706c257984a23ec8c7ad16c724ca1",
+    "benchmarks/harness/fresh-grading.md": "3428158a8dd8959d5ff5f5f55cf19534476228df587d783036cef575e0241472",
+    "skills/delegate/scripts/runtime.py": "382041c5f54258910227bdbb7b68599afb1ec6e41abd21379b8b67a2f80e97b5",
+    "skills/delegate/scripts/telemetry.py": "02d95852c196e6bfca18a85ca8426a9c5b5c2dbd3da056fa31e95d707ad7b2fb",
+    "skills/delegate/scripts/routing.py": "8b785a0ccc047cc2cedec2f3d2cba1725c65944b50890088d4e732fb4412d6f1",
+    "skills/delegate/scripts/delegate.py": "0ad3c0ac6b3a9d79a021e69ffa8dc668cbecaf965ee8edbf98c629d68bd0e09e"
+  },
+  "task": "Review only. Do not edit the project. Give concrete findings with locations, trigger, evidence and uncertainties. Say if no issues are found. Use /bin/bash. Work inside the repository. Use $TMPDIR for scratch. No network, commits, delegation or access to secrets.\n\nPerform an independent correctness review of the production changes in change.diff.\nThe entire post-change Python source tree is in src/. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Follow\ncall sites when needed. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+  "extra": "Batch independent read-only checks in one response. Wait for results before dependent steps. Scope searches to relevant paths and sources.\n\nFor investigations, check the most direct evidence first. If essential external evidence is unavailable, stop equivalent searches. Report only relevant, verified local facts. Leave the cause open and ask for the smallest redacted observation that would distinguish the possibilities. Never request credentials. Complete any requested work you can verify locally.",
+  "fresh_example": "Review only. Do not edit the project. Give concrete findings with locations, trigger, evidence and uncertainties. Say if no issues are found. Use /bin/bash. Work inside the repository. Use $TMPDIR for scratch. No network, commits, delegation or access to secrets.\n\nPerform an independent correctness review of the production changes in change.diff.\nThe changed source file is included. Focus on submitting question forms. Review only behavior introduced\nor modified by this patch. Look for wrong numerical results, missed or ambiguous\ndata, and cases where the implementation contradicts its own contract. Dependencies outside the supplied file are unavailable. A patch can be correct. Avoid speculative issues and style.\nThis is a static review. Use /bin/bash and read-only inspection within this directory.\nDo not edit files, run the project, access external files, credentials, history or\nthe network, or delegate. You may use at most 12 inspection commands.\nReport up to five distinct actionable findings in descending importance, one concise\nline each, with file and line, concrete trigger, faulty behavior and consequence.\nIf you find no such defect, return exactly CLEAN. No preamble or closing remarks.",
+  "original_cases": {
+    "registration-0": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9baf8a748a80b44d190653527733794e6498c05b",
+      "sha256": "a47ed5e9800e422ff716793ff017efb8f725a114be1ca198c8c6fa75c2720c8c",
+      "lines": 513
+    },
+    "registration-1": {
+      "base": "2261720d618d97b418e27b84ffef74c2553039df",
+      "revision": "9c46a16c825a76e019f986fcaea255ece761a37c",
+      "sha256": "0cf959bb1e53774d274c059cadff90b0e670d30ed8b326191c5fda3faa241871",
+      "lines": 774
+    },
+    "recovery-0": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "sha256": "743fc1d276e9d72fd42e0e21a7a77d3964c69d1e1b096ee0bf68bedc3acbfcde",
+      "lines": 484
+    },
+    "recovery-1": {
+      "base": "5a35ae074ff51ddc7020c7f6626172f7c7bad0aa",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "sha256": "8008a42ca8bd99f0a913d86d2a6039fdb29c973d3021e1778c8a219d402d8169",
+      "lines": 511
+    },
+    "ownership-0": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "6aeca53300b4bc2e4d7081e4707c87ebc21159a3",
+      "sha256": "93ee081ad4f6ffa78edaabe9fbad54f4d092e72412966bec60f1fa3b525e60a7",
+      "lines": 101
+    },
+    "ownership-1": {
+      "base": "5036fbe4efdf224797e45b6d48dc0a2dd3997197",
+      "revision": "13d15695b3be0d025d10556a108cb935b0d97e61",
+      "sha256": "03f68c5009a9ebae244f54e1ef18097a7c46c6bc61c5bd7afb7ddeb99ad22bb6",
+      "lines": 123
+    },
+    "origin-0": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "807eee250b7159e4f8f81c2ea9c8e0052553d110",
+      "sha256": "a45486f7a6e46929879f8a270855013cf93eba7171a7bc0c168da33eb205f7d4",
+      "lines": 521
+    },
+    "origin-1": {
+      "base": "edeecbc8244e54b4e2eb6022b56f42c12812a7ff",
+      "revision": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "sha256": "5441b536089d7d15e08051d25c6fe1a56a72922c6405cb818b6c0031bb3be568",
+      "lines": 654
+    },
+    "uncertainty-0": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "sha256": "7a9bc34d4d547f37be5f5829337d0da0e0afb0bfe766f14b20c7717f92b9d0f6",
+      "lines": 433
+    },
+    "uncertainty-1": {
+      "base": "4bcc26caf1ed1012b707d05b5301f7212dab6f0d",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "sha256": "fabb83057a5e7c815a35e5b2cddf7aceb2daf6d0018efd03bc339cd08070a801",
+      "lines": 577
+    },
+    "integrals-0": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "358bb9d13d1c77d7a947c17b7d918566e7901101",
+      "sha256": "4925e9a0c3d5b447fef560300041d095f1cb9bfeb09fa87c21cabd4f6365f055",
+      "lines": 394
+    },
+    "integrals-1": {
+      "base": "0d3516ba25a6efd0914117d27a2c38166f6b1128",
+      "revision": "f850e207b6ce62f86a3010aea8282a522479f973",
+      "sha256": "13be62ea38a419873c1912149465c73c5369618fc7296d8fe696b164e2e6f04e",
+      "lines": 522
+    }
+  },
+  "fresh_cases": {
+    "forms-0": {
+      "revision": "a9f727e779286963717cf562c44b405b42511d2e",
+      "base": null,
+      "sha256": "33a9f497c22d368ccd5d637f60b6dbd905aee2221dbb1d152c4b7e0b83d03331",
+      "lines": 156
+    },
+    "forms-1": {
+      "revision": "15aea04c73402a4f55549443e87a630e4e9792ee",
+      "base": null,
+      "sha256": "9f2eb57dd0c7880cb6045534e7b9cc35d38ec8cc0af0633b7e835d28ad43b931",
+      "lines": 161
+    },
+    "gitlab-0": {
+      "revision": "8e6744aca17658151d11ba4025dd599acd333efd",
+      "base": null,
+      "sha256": "71ed336c411e652153288be45664ee1701e353b0cc4f9ca77a9b9fa715f638c7",
+      "lines": 1604
+    },
+    "gitlab-1": {
+      "revision": "73a8d84626ee1d7335fca94d2e3b4e1168b731a1",
+      "base": null,
+      "sha256": "2d0c57e237d82869e83d60d6df5b910de8ca2a1b541ac7f3c48d2503732f72d8",
+      "lines": 1605
+    },
+    "links-0": {
+      "revision": "8d7676a5af79c0702317082b59c2c01344ca0fdb",
+      "base": "fa70b215a8^",
+      "sha256": "925b0f86c38a512a8a6e6a45936f37ee3a4e52b3e186206b8e2da190a225cf9f",
+      "lines": 138
+    },
+    "links-1": {
+      "revision": "0d9e960d10793da3c9e7aaa38d99aa3c4da251ac",
+      "base": "fa70b215a8^",
+      "sha256": "0037e255191402e4a2f0b1ddf2f29cbdfdfa0ba21caeee68f0b9cef21293e237",
+      "lines": 142
+    },
+    "math-0": {
+      "revision": "bc70f0ad601b05014b376ad7f9f6945c49ab354d",
+      "base": "6e6ef71913^",
+      "sha256": "195334cdadf679f649dd3f34f4eb48241193b00d259807cbbe2372ee38ca8369",
+      "lines": 1181
+    },
+    "math-1": {
+      "revision": "d97b51c21ba7135556c83c4f90aab81ce23bb204",
+      "base": "6e6ef71913^",
+      "sha256": "0b87aa496e0a1790bbd98604ecd05e61eb552200d1bea4afbe0e9555528f215e",
+      "lines": 1185
+    },
+    "tracker-0": {
+      "revision": "34b73548a46f27e491e8d29397901b813da08cb5",
+      "base": "3afc334aa^",
+      "sha256": "0d688588a43c1762c496ce1b9ebedcfeaf21a8044208e290529d506160b28103",
+      "lines": 34
+    },
+    "tracker-1": {
+      "revision": "2789fc27f64b4f8aebf16a71f1f558ddb4e616c5",
+      "base": "3afc334aa^",
+      "sha256": "2a52b61171154ebfce2cc44d7fd873e9a2427c6e2a9573d305fc8967b17b1801",
+      "lines": 45
+    },
+    "limit-0": {
+      "revision": "04a33fb94fccb984292a7d538c3fe486bc72ad31",
+      "base": "ca68afebb^",
+      "sha256": "6e8e8cb3a53a372024c68395d06f2ea6e3e8c5a209066ff4c5d291a38078dc84",
+      "lines": 327
+    },
+    "limit-1": {
+      "revision": "6c77eb66a54512cdd8fb9609c5f24c6c650f17f1",
+      "base": "ca68afebb^",
+      "sha256": "b8a6be46bb1a4a1fefab91e44c00e9a36c7b2ac8476071c78db16300d15107c8",
+      "lines": 337
+    },
+    "restore-0": {
+      "revision": "aa9df69f5faf29469a59b42da95c1814e5093b1d",
+      "base": "64b8498af^",
+      "sha256": "56995345597790e02162758706733f292381c2c07226ae5fb7c2a339225c78b6",
+      "lines": 1763
+    },
+    "restore-1": {
+      "revision": "04a33fb94fccb984292a7d538c3fe486bc72ad31",
+      "base": "64b8498af^",
+      "sha256": "43eb32f9023fa9ddbb1a0f528859459fab9bb924beb231788ffcdef16fa258d4",
+      "lines": 1764
+    },
+    "chains-0": {
+      "revision": "d7cab3606b23bb6b9251d43262cc3ca4deb20a56",
+      "base": "36d5a15c^",
+      "sha256": "fd3d65c09ef24024bea214b3845d62129aef263aa004ff55c7885c1702e69773",
+      "lines": 2440
+    },
+    "chains-1": {
+      "revision": "a9e59f5240ed4e9dd2b8315fc6961d20faf87ff9",
+      "base": "36d5a15c^",
+      "sha256": "6bd96dfc5e8f59ecc16e24e63b01696db862d79ecd764c1a34bcb1e549ec4587",
+      "lines": 2481
+    },
+    "ticks-0": {
+      "revision": "79c178329947cfa9405a8a1d4059d6d1b9152500",
+      "base": "5b36717b^",
+      "sha256": "23fbfb1286f5f4651d94cbd9878d3dbc44db7fe08c0a2a6fe0962155b5b6c804",
+      "lines": 487
+    },
+    "ticks-1": {
+      "revision": "e21940ac8f209fc52e38f1ca7ddde03ef2108620",
+      "base": "5b36717b^",
+      "sha256": "0999c37eab0e632710c3d63e8696e490779f956cb8d5e5c454594280d2e3c12d",
+      "lines": 503
+    },
+    "units-0": {
+      "revision": "da6ba672f110bc37352a85b74f62fb200c709d02",
+      "base": "2dd6914f^",
+      "sha256": "245a127bcc50d67a1b0cfd4fa6e0ef099ddd0f8eca480b3514ba236836a40f65",
+      "lines": 422
+    },
+    "units-1": {
+      "revision": "79c178329947cfa9405a8a1d4059d6d1b9152500",
+      "base": "2dd6914f^",
+      "sha256": "d36c0c37294be26a66489ffe7b13e60988c836dc5c7106727bf7c57b2b3735dd",
+      "lines": 595
+    }
+  },
+  "csv_sha256": {
+    "reviewer-effort.csv": "f628213921e11e9712819085266448723c02da257975276c6552c6d85fef9b6a",
+    "reviewer-fresh.csv": "d6be23e3b0f05cbf18788ded9424445f6e4666cea511aa2b5eebb51d19ea971b",
+    "agy-handoff.csv": "0ffac76299a041939151a4fb718c6b0a83cf3233fb92740b6d2dd55420ecb54a"
+  }
+}

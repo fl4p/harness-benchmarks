@@ -1,0 +1,57 @@
+{
+  "tasks": 91,
+  "commits": 89,
+  "draws": 10000,
+  "seed": 20261218,
+  "shared": [
+    [
+      "pytest-dev__pytest-7499",
+      "pytest-dev__pytest-7500"
+    ],
+    [
+      "sympy__sympy-16331",
+      "sympy__sympy-16334"
+    ]
+  ],
+  "commit_bootstrap_ci95_pp": [
+    -3.942652329749104,
+    1.8518518518518519
+  ],
+  "commit_flip_p": 0.6334228515625,
+  "gains_by_round": {
+    "1": 0,
+    "2": -3,
+    "3": 0
+  },
+  "pairs": {
+    "gained": 10,
+    "lost": 13,
+    "tied": 250
+  },
+  "issues_missing_prices": [
+    "sphinx-doc__sphinx-10353"
+  ],
+  "fully_priced_issues_only": {
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -1.1111111111111127,
+      "ci95": [
+        -4.074074074074074,
+        1.8518518518518545
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.6334228515625
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 6.164782576369743,
+      "ci95": [
+        -5.239054464275917,
+        19.018832842086805
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  }
+}

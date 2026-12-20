@@ -1,0 +1,302 @@
+{
+  "primary_omit_interrupted": {
+    "omitted": [
+      "sympy__sympy-13624"
+    ],
+    "tasks": 157,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": 0.424628450106157,
+      "ci95": [
+        -2.547770700636942,
+        3.397027600849256
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.8895912170410156
+    },
+    "cost": {
+      "pct_change": null,
+      "ci95": null,
+      "reason": "Unmetered timeout calls. Recorded spend is a lower bound."
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 6.202343314115688,
+      "ci95": [
+        2.2915538291275017,
+        10.251396046114156
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "primary_clean": {
+    "omitted": [
+      "pytest-dev__pytest-9780",
+      "sphinx-doc__sphinx-7923",
+      "sympy__sympy-13624"
+    ],
+    "tasks": 155,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": 0.2150537634408589,
+      "ci95": [
+        -2.7956989247311825,
+        3.2258064516129057
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 1.0
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 7.0577619489114785,
+      "ci95": [
+        -0.7274134672169557,
+        15.62087430030698
+      ],
+      "bootstrap_undefined_draws": 0
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 5.578732899970884,
+      "ci95": [
+        1.539235371259219,
+        9.680271574458539
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "replication_omit_interrupted": {
+    "omitted": [
+      "pytest-dev__pytest-5404",
+      "pytest-dev__pytest-5555",
+      "pytest-dev__pytest-7985",
+      "pytest-dev__pytest-9709",
+      "sphinx-doc__sphinx-10353",
+      "sphinx-doc__sphinx-10807",
+      "sphinx-doc__sphinx-7395",
+      "sphinx-doc__sphinx-7670",
+      "sphinx-doc__sphinx-8075",
+      "sphinx-doc__sphinx-8481",
+      "sphinx-doc__sphinx-8611",
+      "sphinx-doc__sphinx-9207",
+      "sympy__sympy-16331",
+      "sympy__sympy-16334",
+      "sympy__sympy-16988",
+      "sympy__sympy-17720",
+      "sympy__sympy-20476",
+      "sympy__sympy-21527",
+      "sympy__sympy-23117",
+      "sympy__sympy-23560",
+      "sympy__sympy-24455"
+    ],
+    "tasks": 70,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -0.952380952380949,
+      "ci95": [
+        -4.761904761904756,
+        2.857142857142858
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.806640625
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 9.984879568418513,
+      "ci95": [
+        -1.5773312485743534,
+        23.64832700188232
+      ],
+      "bootstrap_undefined_draws": 0
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 6.7040265670402555,
+      "ci95": [
+        0.01929884963378874,
+        14.009068821918806
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "replication_clean": {
+    "omitted": [
+      "pytest-dev__pytest-5404",
+      "pytest-dev__pytest-5555",
+      "pytest-dev__pytest-7985",
+      "pytest-dev__pytest-9709",
+      "sphinx-doc__sphinx-10353",
+      "sphinx-doc__sphinx-10807",
+      "sphinx-doc__sphinx-7395",
+      "sphinx-doc__sphinx-7670",
+      "sphinx-doc__sphinx-8075",
+      "sphinx-doc__sphinx-8481",
+      "sphinx-doc__sphinx-8611",
+      "sphinx-doc__sphinx-9207",
+      "sympy__sympy-12214",
+      "sympy__sympy-16331",
+      "sympy__sympy-16334",
+      "sympy__sympy-16988",
+      "sympy__sympy-17720",
+      "sympy__sympy-20476",
+      "sympy__sympy-21271",
+      "sympy__sympy-21527",
+      "sympy__sympy-22383",
+      "sympy__sympy-23117",
+      "sympy__sympy-23560",
+      "sympy__sympy-24455"
+    ],
+    "tasks": 67,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -0.9950248756218971,
+      "ci95": [
+        -4.975124378109452,
+        2.985074626865669
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 0.806640625
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 10.939297293088867,
+      "ci95": [
+        -1.0098261703805829,
+        25.207879179344225
+      ],
+      "bootstrap_undefined_draws": 0
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 7.547169811320753,
+      "ci95": [
+        0.2802225435998957,
+        15.405737888797239
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "pooled_omit_interrupted": {
+    "omitted": [
+      "pytest-dev__pytest-5404",
+      "pytest-dev__pytest-5555",
+      "pytest-dev__pytest-7985",
+      "pytest-dev__pytest-9709",
+      "sphinx-doc__sphinx-10353",
+      "sphinx-doc__sphinx-10807",
+      "sphinx-doc__sphinx-7395",
+      "sphinx-doc__sphinx-7670",
+      "sphinx-doc__sphinx-8075",
+      "sphinx-doc__sphinx-8481",
+      "sphinx-doc__sphinx-8611",
+      "sphinx-doc__sphinx-9207",
+      "sympy__sympy-13624",
+      "sympy__sympy-16331",
+      "sympy__sympy-16334",
+      "sympy__sympy-16988",
+      "sympy__sympy-17720",
+      "sympy__sympy-20476",
+      "sympy__sympy-21527",
+      "sympy__sympy-23117",
+      "sympy__sympy-23560",
+      "sympy__sympy-24455"
+    ],
+    "tasks": 227,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": 0.0,
+      "ci95": [
+        -2.3494860499265746,
+        2.34948604992658
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 1.0
+    },
+    "cost": {
+      "pct_change": null,
+      "ci95": null,
+      "reason": "Unmetered timeout calls. Recorded spend is a lower bound."
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 6.357564860005138,
+      "ci95": [
+        2.8557598362193026,
+        9.933600688531198
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  },
+  "pooled_clean": {
+    "omitted": [
+      "pytest-dev__pytest-5404",
+      "pytest-dev__pytest-5555",
+      "pytest-dev__pytest-7985",
+      "pytest-dev__pytest-9709",
+      "pytest-dev__pytest-9780",
+      "sphinx-doc__sphinx-10353",
+      "sphinx-doc__sphinx-10807",
+      "sphinx-doc__sphinx-7395",
+      "sphinx-doc__sphinx-7670",
+      "sphinx-doc__sphinx-7923",
+      "sphinx-doc__sphinx-8075",
+      "sphinx-doc__sphinx-8481",
+      "sphinx-doc__sphinx-8611",
+      "sphinx-doc__sphinx-9207",
+      "sympy__sympy-12214",
+      "sympy__sympy-13624",
+      "sympy__sympy-16331",
+      "sympy__sympy-16334",
+      "sympy__sympy-16988",
+      "sympy__sympy-17720",
+      "sympy__sympy-20476",
+      "sympy__sympy-21271",
+      "sympy__sympy-21527",
+      "sympy__sympy-22383",
+      "sympy__sympy-23117",
+      "sympy__sympy-23560",
+      "sympy__sympy-24455"
+    ],
+    "tasks": 222,
+    "primary": {
+      "contrast": "neighbor_vs_both",
+      "metric": "pass_rate",
+      "unit": "percentage_points",
+      "difference_pp": -0.15015015015015232,
+      "ci95": [
+        -2.552552552552545,
+        2.2522522522522515
+      ],
+      "bootstrap_undefined_draws": 0,
+      "p_sign_flip": 1.0
+    },
+    "cost": {
+      "metric": "observed_usd_per_pass",
+      "pct_change": 8.266448650498702,
+      "ci95": [
+        1.543051887485907,
+        15.411067851100945
+      ],
+      "bootstrap_undefined_draws": 0
+    },
+    "requests": {
+      "metric": "requests",
+      "pct_change": 6.177423710505003,
+      "ci95": [
+        2.7046687473730864,
+        9.813039309205907
+      ],
+      "bootstrap_undefined_draws": 0
+    }
+  }
+}

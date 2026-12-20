@@ -112,4 +112,29 @@ Low effort lost 165 passes on DeepSWE and gained seven on Terminal-Bench. The ha
 
 From the repository root, run `python3 report.py` with Python 3.10 or later. It prints [the tables](RESULTS.md) and regenerates both SVG plots using only the standard library. No API key or network access is required.
 
-This release contains measurements and the analysis. The [data dictionary](data/README.md) explains every column. The release omits the original execution environment, patches, transcripts and private task content. You can recompute the comparisons from the recorded outcomes. Rerunning the agents or independently grading their patches requires additional materials.
+The [data dictionary](data/README.md) explains every column. You can recompute the comparisons from the recorded outcomes.
+
+## Full record
+
+This page summarizes a selection of the work. The repository also holds the working record behind it.
+
+| Path | Contents |
+|---|---|
+| [docs/](docs/harness-tuning.md) | 87 study write-ups named `harness-*.md`, including studies this summary leaves out. Start with the [overview](docs/harness-tuning.md). |
+| [docs/harness-samples/](docs/harness-samples) | Per-study tables, manifests and plots cited by the write-ups |
+| [benchmarks/harness/](benchmarks/harness) | Runners, graders, report scripts and their tests, with [reproduction notes](benchmarks/harness/README.md) |
+| [freehand/](freehand/README.md) | Local FreeHand worker settings and patches |
+
+| Study in this summary | Write-up |
+|---|---|
+| Harness comparison | [Four harnesses on historical repairs](docs/harness-four.md) |
+| System prompt crossover | [Pi and FreeHand prompt crossover](docs/harness-prompt-crossover.md) |
+| File tools | [SWE-bench slice](docs/harness-swebench-bench.md) and [standalone tasks](docs/harness-dsdig-review-bench.md) |
+| Global instructions | [Startup context](docs/harness-startup.md) |
+| Reasoning effort | [Pi and the public board](docs/harness-deepseek-effort.md), [FreeHand on 102 issues](docs/harness-repair-effort-transfer.md) |
+| Extra neighboring check | [Neighbor instruction](docs/harness-neighbor.md) |
+| Evidence and review | [Independent checks](docs/harness-evidence.md) |
+| Terminal tasks | [Terminal-Bench 2.1](docs/harness-tbench-bench.md) |
+| Public leaderboard | [Effort savings across harnesses](docs/harness-deepseek-effort.md), [what four harnesses send the model](docs/harness-leaderboard-source.md) |
+
+The write-ups and runners are working notes from a larger private workspace and are published as they were written. About 60 of their 1,500 links point to files outside this repository and do not resolve here. Most of those lead to the launcher in `skills/delegate`, which the runners import. The runners also need local container images, datasets and a provider key, so they do not run from a fresh clone. Raw transcripts and patches are not published.

@@ -1,0 +1,292 @@
+{
+  "initial": {
+    "requests": 0,
+    "tools": 0,
+    "unmetered": 0,
+    "invalid": 0,
+    "revision_usd": "0",
+    "review_usd": "0",
+    "usd": "0",
+    "independent": {
+      "n": 17,
+      "passed": 17
+    },
+    "full": {
+      "n": 20,
+      "passed": 11
+    },
+    "joint": {
+      "n": 17,
+      "passed": 11
+    },
+    "direct": {
+      "n": 20,
+      "passed": 13
+    }
+  },
+  "old_ordinary": {
+    "requests": 680,
+    "tools": 849,
+    "unmetered": 0,
+    "invalid": 0,
+    "revision_usd": "0.237037428",
+    "review_usd": "0.318738312",
+    "usd": "0.555775740",
+    "independent": {
+      "n": 17,
+      "passed": 17,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "full": {
+      "n": 20,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "joint": {
+      "n": 17,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "direct": {
+      "n": 20,
+      "passed": 13,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    }
+  },
+  "old_probe": {
+    "requests": 798,
+    "tools": 945,
+    "unmetered": 0,
+    "invalid": 0,
+    "revision_usd": "0.208531374",
+    "review_usd": "0.462790698",
+    "usd": "0.671322072",
+    "independent": {
+      "n": 17,
+      "passed": 17,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "full": {
+      "n": 20,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "joint": {
+      "n": 17,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "direct": {
+      "n": 20,
+      "passed": 12,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      }
+    }
+  },
+  "alone": {
+    "requests": 280,
+    "tools": 340,
+    "unmetered": 0,
+    "invalid": 0,
+    "revision_usd": "0.203680368",
+    "review_usd": "0",
+    "usd": "0.203680368",
+    "independent": {
+      "n": 17,
+      "passed": 17,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "full": {
+      "n": 20,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "joint": {
+      "n": 17,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "direct": {
+      "n": 20,
+      "passed": 13,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    }
+  },
+  "ordinary": {
+    "requests": 621,
+    "tools": 751,
+    "unmetered": 0,
+    "invalid": 0,
+    "revision_usd": "0.171687900",
+    "review_usd": "0.318738312",
+    "usd": "0.490426212",
+    "independent": {
+      "n": 17,
+      "passed": 16,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      }
+    },
+    "full": {
+      "n": 20,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "joint": {
+      "n": 17,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "direct": {
+      "n": 20,
+      "passed": 13,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    }
+  },
+  "probe": {
+    "requests": 766,
+    "tools": 904,
+    "unmetered": 0,
+    "invalid": 0,
+    "revision_usd": "0.189996636",
+    "review_usd": "0.462790698",
+    "usd": "0.652787334",
+    "independent": {
+      "n": 17,
+      "passed": 16,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      }
+    },
+    "full": {
+      "n": 20,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "joint": {
+      "n": 17,
+      "passed": 11,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 0,
+        "p": 1.0
+      }
+    },
+    "direct": {
+      "n": 20,
+      "passed": 12,
+      "vs_initial": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      },
+      "vs_alone": {
+        "gains": 0,
+        "losses": 1,
+        "p": 1.0
+      }
+    }
+  }
+}

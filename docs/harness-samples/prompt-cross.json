@@ -1,0 +1,2664 @@
+{
+  "plan": [
+    [
+      1,
+      "sphinx-doc__sphinx-7757",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-12489",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-10673",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-14007",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7757",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-12489",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-10673",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-14007",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7757",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-12489",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-10673",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-14007",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7757",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-12489",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-10673",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-14007",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8593",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-13837",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-11999",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-12262",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8593",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-13837",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-11999",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-12262",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8593",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-13837",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-11999",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-12262",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8593",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-13837",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-11999",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-12262",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-12708",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-13121",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-17630",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7748",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-12708",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-13121",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-17630",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7748",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-12708",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-13121",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-17630",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7748",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-12708",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-13121",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-17630",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-7748",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9658",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-19783",
+      "pi-pi"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-5840",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-17318",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9658",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-19783",
+      "fh-pi"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-5840",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-17318",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9658",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-19783",
+      "pi-compact"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-5840",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-17318",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9658",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-19783",
+      "fh-compact"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-5840",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-17318",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-21930",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-20590",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-20154",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-12965",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-21930",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-20590",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-20154",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-12965",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-21930",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-20590",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-20154",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-12965",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-21930",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-20590",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-20154",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-12965",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-15103",
+      "pi-compact"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-10051",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-14053",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-13128",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-15103",
+      "pi-pi"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-10051",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-14053",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-13128",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-15103",
+      "fh-pi"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-10051",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-14053",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-13128",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-15103",
+      "fh-compact"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-10051",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-14053",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-13128",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-12325",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8551",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-14531",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8548",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-12325",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8551",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-14531",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8548",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-12325",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8551",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-14531",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8548",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-12325",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8551",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-14531",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8548",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-16032",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-13449",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9229",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-12155",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-16032",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-13449",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9229",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-12155",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-16032",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-13449",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9229",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-12155",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-16032",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-13449",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-9229",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-12155",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-20438",
+      "fh-pi"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-7205",
+      "pi-compact"
+    ],
+    [
+      1,
+      "django__django-11400",
+      "pi-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8638",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-20438",
+      "pi-compact"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-7205",
+      "pi-pi"
+    ],
+    [
+      1,
+      "django__django-11400",
+      "fh-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8638",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sympy__sympy-20438",
+      "pi-pi"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-7205",
+      "fh-compact"
+    ],
+    [
+      1,
+      "django__django-11400",
+      "fh-pi"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8638",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sympy__sympy-20438",
+      "fh-compact"
+    ],
+    [
+      1,
+      "pytest-dev__pytest-7205",
+      "fh-pi"
+    ],
+    [
+      1,
+      "django__django-11400",
+      "pi-compact"
+    ],
+    [
+      1,
+      "sphinx-doc__sphinx-8638",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-12155",
+      "fh-pi"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-7205",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-15103",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-12325",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-12155",
+      "fh-compact"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-7205",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-15103",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-12325",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-12155",
+      "pi-compact"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-7205",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-15103",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-12325",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-12155",
+      "pi-pi"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-7205",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-15103",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-12325",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-12708",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8548",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8638",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-12965",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-12708",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8548",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8638",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-12965",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-12708",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8548",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8638",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-12965",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-12708",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8548",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8638",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-12965",
+      "pi-compact"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-10051",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-11999",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-14053",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-20154",
+      "fh-pi"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-10051",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-11999",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-14053",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-20154",
+      "fh-compact"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-10051",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-11999",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-14053",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-20154",
+      "pi-pi"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-10051",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-11999",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-14053",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-20154",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9229",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-13449",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-10673",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7748",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9229",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-13449",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-10673",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7748",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9229",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-13449",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-10673",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7748",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9229",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-13449",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-10673",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7748",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-14007",
+      "pi-compact"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-5840",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-21930",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-20438",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-14007",
+      "fh-pi"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-5840",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-21930",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-20438",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-14007",
+      "pi-pi"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-5840",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-21930",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-20438",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-14007",
+      "fh-compact"
+    ],
+    [
+      2,
+      "pytest-dev__pytest-5840",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-21930",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-20438",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9658",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-13121",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-12489",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-16032",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9658",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-13121",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-12489",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-16032",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9658",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-13121",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-12489",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-16032",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-9658",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-13121",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-12489",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-16032",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-19783",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-20590",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7757",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-13837",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-19783",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-20590",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7757",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-13837",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-19783",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-20590",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7757",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-13837",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-19783",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-20590",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-7757",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-13837",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8551",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-14531",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-17630",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-17318",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8551",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-14531",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-17630",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-17318",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8551",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-14531",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-17630",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-17318",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8551",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-14531",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sympy__sympy-17630",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sympy__sympy-17318",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-12262",
+      "fh-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8593",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-13128",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-11400",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-12262",
+      "fh-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8593",
+      "pi-compact"
+    ],
+    [
+      2,
+      "django__django-13128",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-11400",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-12262",
+      "pi-compact"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8593",
+      "pi-pi"
+    ],
+    [
+      2,
+      "django__django-13128",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-11400",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-12262",
+      "pi-pi"
+    ],
+    [
+      2,
+      "sphinx-doc__sphinx-8593",
+      "fh-compact"
+    ],
+    [
+      2,
+      "django__django-13128",
+      "fh-pi"
+    ],
+    [
+      2,
+      "django__django-11400",
+      "pi-compact"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-10051",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-14007",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-19783",
+      "fh-compact"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-7205",
+      "pi-compact"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-10051",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-14007",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-19783",
+      "pi-compact"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-7205",
+      "pi-pi"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-10051",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-14007",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-19783",
+      "pi-pi"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-7205",
+      "fh-pi"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-10051",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-14007",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-19783",
+      "fh-pi"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-7205",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20590",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-12155",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8551",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9229",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20590",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-12155",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8551",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9229",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-20590",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-12155",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8551",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9229",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20590",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-12155",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8551",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9229",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-13128",
+      "fh-compact"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-5840",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-14053",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7757",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-13128",
+      "fh-pi"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-5840",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-14053",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7757",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-13128",
+      "pi-compact"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-5840",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-14053",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7757",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-13128",
+      "pi-pi"
+    ],
+    [
+      3,
+      "pytest-dev__pytest-5840",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-14053",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7757",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20438",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-17318",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-10673",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8638",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20438",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-17318",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-10673",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8638",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20438",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-17318",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-10673",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8638",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-20438",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-17318",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-10673",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8638",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9658",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-11400",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-11999",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-12325",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9658",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-11400",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-11999",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-12325",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9658",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-11400",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-11999",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-12325",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-9658",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-11400",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-11999",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-12325",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-14531",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-17630",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-12708",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20154",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-14531",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-17630",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-12708",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-20154",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-14531",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-17630",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-12708",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-20154",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-14531",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-17630",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-12708",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-20154",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-12489",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8593",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8548",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-21930",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-12489",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8593",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8548",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-21930",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-12489",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8593",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8548",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sympy__sympy-21930",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-12489",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8593",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-8548",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sympy__sympy-21930",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-13449",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-13837",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-12262",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-12965",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-13449",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-13837",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-12262",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-12965",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-13449",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-13837",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-12262",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-12965",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-13449",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-13837",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-12262",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-12965",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-15103",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-13121",
+      "pi-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7748",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-16032",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-15103",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-13121",
+      "fh-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7748",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-16032",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-15103",
+      "fh-pi"
+    ],
+    [
+      3,
+      "django__django-13121",
+      "pi-pi"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7748",
+      "fh-compact"
+    ],
+    [
+      3,
+      "django__django-16032",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-15103",
+      "pi-pi"
+    ],
+    [
+      3,
+      "django__django-13121",
+      "fh-compact"
+    ],
+    [
+      3,
+      "sphinx-doc__sphinx-7748",
+      "pi-compact"
+    ],
+    [
+      3,
+      "django__django-16032",
+      "fh-pi"
+    ]
+  ],
+  "pi": "1.10.0",
+  "freehand": "freehand_ai-0.1.3.dist-info",
+  "options": {
+    "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "max_tokens": 384000,
+    "reasoning_effort": "high"
+  },
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "bash",
+        "description": "Execute a Bash command in /testbed and return its output.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "command": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "command"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "prompts": {
+    "pi": "1b5908928500fd7ffd1bbebaa0775af6d1cffe190bab2f0c1a18c0c2a835e29c",
+    "compact": "74c413cbea5b8a0948d7129e17bdb60e5148e3d9cccc410a6d315b47f8a6a011"
+  },
+  "hashes": {
+    "historical_repairs.json": "c6a492bed6a84490d482230491efde92ca68440e99bc01febafed722a843ff40",
+    "historical_suite.py": "37eb8328db24009f045b72b6ce66e9bf9da5599df7e5130d444a31e904de8a6a",
+    "historical_results.py": "1c4e51f9053eaf16904801fc959b8486ac7f3032ca9f44f5de81e3b43d3bbcfb",
+    "swebench_container_runtime.py": "3a4051d07326ad22c5b664c5ed4b92df8bc3a8752e9e462c33ec250cea5a8f61",
+    "swebench_bench.py": "17ab4dc3a5baa0b89b4c9e4aada75418da9a5e2531121f7b7001ea7e2b0e208a",
+    "cli.js": "e79626f2dd6f94aa45d30f3fa63cd84319a6eefcd150b353cfaf274366926774",
+    "agent.py": "ec97cefc1429bcc85b195eec63581084577cf4bcd8c0ed346ee64c090ddc4a36",
+    "cross_run.py": "f93750612adb480c27f5cbd16d2c2d3c54a17b64379fac80853c40b6e27a88e5",
+    "cross_wire.py": "4984d95cf9e67cae75e8328cac93af4873cf5ddb5765d8006d3489d4bceed4d2",
+    "four_run.py": "f8e3a3967816cece2320d235e1891f52f072c9d6ccdd8286f0733595ebab164f",
+    "telemetry.py": "3a4e4d00136a82b7e5bcc6b1a4086cb25eb87632acef8ff1f0f18b8a530320d0",
+    "runtime.py": "fb42f45a56ca2056d44992f3533795c42ed80af97740a07b172516528bb6773d",
+    "freehand_client.py": "ee23c50662556773bbff1a037d01d618c914f23dc7724f5c07d9c1bd7874decb",
+    "prompt-cross.csv": "621a7855e388dce6f6c2c30c543c86a97eb98f99b781706a338822ae8f5a9990",
+    "cross_report.py": "5b7b199b2250a1dc39dbd13d41d4bfb9f20dadc689028ce6059ea55843db6a55",
+    "cross_stats.py": "4cc02abc04f46cb0cc631f18e6a20c92dc87489fee945e481275574612f4c16c"
+  },
+  "summary": {
+    "observed": {
+      "seed": 20261218,
+      "draws": 20000,
+      "design": {
+        "arms": [
+          "pi-pi",
+          "pi-compact",
+          "fh-pi",
+          "fh-compact"
+        ],
+        "tasks": 36,
+        "reps": [
+          1,
+          2,
+          3
+        ],
+        "trials_per_arm": 108,
+        "total_trials": 432
+      },
+      "arms": {
+        "pi-pi": {
+          "n": 108,
+          "passes": 85,
+          "pass_rate": 0.7870370370370371,
+          "estimated_usd": 1.660383336,
+          "usd_per_verified_repair": 0.0195339216,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 11535.911,
+          "mean_seconds": 106.81399074074073,
+          "requests": 2058.0,
+          "mean_requests": 19.055555555555557,
+          "tools": 2638.0,
+          "mean_tools": 24.425925925925927
+        },
+        "pi-compact": {
+          "n": 108,
+          "passes": 82,
+          "pass_rate": 0.7592592592592593,
+          "estimated_usd": 1.707696624,
+          "usd_per_verified_repair": 0.020825568585365852,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 12228.238,
+          "mean_seconds": 113.22442592592591,
+          "requests": 2358.0,
+          "mean_requests": 21.833333333333332,
+          "tools": 2763.0,
+          "mean_tools": 25.583333333333332
+        },
+        "fh-pi": {
+          "n": 108,
+          "passes": 86,
+          "pass_rate": 0.7962962962962963,
+          "estimated_usd": 1.704226212,
+          "usd_per_verified_repair": 0.019816583860465118,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 10757.133,
+          "mean_seconds": 99.60308333333333,
+          "requests": 2043.0,
+          "mean_requests": 18.916666666666668,
+          "tools": 2554.0,
+          "mean_tools": 23.64814814814815
+        },
+        "fh-compact": {
+          "n": 108,
+          "passes": 84,
+          "pass_rate": 0.7777777777777778,
+          "estimated_usd": 1.826979546,
+          "usd_per_verified_repair": 0.021749756500000002,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 12018.899,
+          "mean_seconds": 111.28610185185185,
+          "requests": 2348.0,
+          "mean_requests": 21.74074074074074,
+          "tools": 2752.0,
+          "mean_tools": 25.48148148148148
+        }
+      },
+      "comparisons": {
+        "prompt_effect_runtime_pi": {
+          "left": "pi-compact",
+          "right": "pi-pi",
+          "usd_per_verified_repair": {
+            "left": 0.020825568585365852,
+            "right": 0.0195339216,
+            "ratio": 0.9379778285490129,
+            "pct_change": -6.202217145098709,
+            "pct_change_ci95": [
+              -16.045514781050873,
+              3.3899322328536625
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7592592592592593,
+            "right": 0.7870370370370371,
+            "difference_pp": 2.777777777777779,
+            "difference_pp_ci95": [
+              0.0,
+              6.481481481481482
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "prompt_effect_runtime_fh": {
+          "left": "fh-compact",
+          "right": "fh-pi",
+          "usd_per_verified_repair": {
+            "left": 0.021749756500000002,
+            "right": 0.019816583860465118,
+            "ratio": 0.9111175042564323,
+            "pct_change": -8.888249574356767,
+            "pct_change_ci95": [
+              -16.047917825181617,
+              -1.16070379784583
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7777777777777778,
+            "right": 0.7962962962962963,
+            "difference_pp": 1.851851851851849,
+            "difference_pp_ci95": [
+              -1.8518518518518519,
+              5.555555555555555
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "runtime_effect_prompt_pi": {
+          "left": "fh-pi",
+          "right": "pi-pi",
+          "usd_per_verified_repair": {
+            "left": 0.019816583860465118,
+            "right": 0.0195339216,
+            "ratio": 0.985736075276373,
+            "pct_change": -1.426392472362703,
+            "pct_change_ci95": [
+              -10.369583695155452,
+              8.21692462123228
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7962962962962963,
+            "right": 0.7870370370370371,
+            "difference_pp": -0.9259259259259189,
+            "difference_pp_ci95": [
+              -3.7037037037037037,
+              1.8518518518518519
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "runtime_effect_prompt_compact": {
+          "left": "fh-compact",
+          "right": "pi-compact",
+          "usd_per_verified_repair": {
+            "left": 0.021749756500000002,
+            "right": 0.020825568585365852,
+            "ratio": 0.9575081259123913,
+            "pct_change": -4.249187408760868,
+            "pct_change_ci95": [
+              -14.971228987443247,
+              9.091573405832628
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7777777777777778,
+            "right": 0.7592592592592593,
+            "difference_pp": -1.851851851851849,
+            "difference_pp_ci95": [
+              -5.555555555555555,
+              1.8518518518518519
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "interaction": {
+          "usd_per_verified_repair": {
+            "ratio_of_ratios": 1.0294806368740566,
+            "pct_change": 2.9480636874056554,
+            "pct_change_ci95": [
+              -8.810852081517002,
+              13.892931948903716
+            ],
+            "prompt_ratio_runtime_pi": 0.9379778285490129,
+            "prompt_ratio_runtime_fh": 0.9111175042564323,
+            "runtime_ratio_prompt_pi": 0.985736075276373,
+            "runtime_ratio_prompt_compact": 0.9575081259123913,
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "difference_in_differences_pp": 0.92592592592593,
+            "difference_in_differences_pp_ci95": [
+              -3.7037037037037037,
+              6.481481481481482
+            ],
+            "prompt_difference_pp_runtime_pi": 2.777777777777779,
+            "prompt_difference_pp_runtime_fh": 1.851851851851849,
+            "runtime_difference_pp_prompt_pi": -0.9259259259259189,
+            "runtime_difference_pp_prompt_compact": -1.851851851851849,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        }
+      }
+    },
+    "stress": {
+      "seed": 20261218,
+      "draws": 20000,
+      "design": {
+        "arms": [
+          "pi-pi",
+          "pi-compact",
+          "fh-pi",
+          "fh-compact"
+        ],
+        "tasks": 36,
+        "reps": [
+          1,
+          2,
+          3
+        ],
+        "trials_per_arm": 108,
+        "total_trials": 432
+      },
+      "arms": {
+        "pi-pi": {
+          "n": 108,
+          "passes": 85,
+          "pass_rate": 0.7870370370370371,
+          "estimated_usd": 1.660383336,
+          "usd_per_verified_repair": 0.0195339216,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 11535.911,
+          "mean_seconds": 106.81399074074073,
+          "requests": 2058.0,
+          "mean_requests": 19.055555555555557,
+          "tools": 2638.0,
+          "mean_tools": 24.425925925925927
+        },
+        "pi-compact": {
+          "n": 108,
+          "passes": 82,
+          "pass_rate": 0.7592592592592593,
+          "estimated_usd": 2.095383024,
+          "usd_per_verified_repair": 0.025553451512195124,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 12228.238,
+          "mean_seconds": 113.22442592592591,
+          "requests": 2358.0,
+          "mean_requests": 21.833333333333332,
+          "tools": 2763.0,
+          "mean_tools": 25.583333333333332
+        },
+        "fh-pi": {
+          "n": 108,
+          "passes": 86,
+          "pass_rate": 0.7962962962962963,
+          "estimated_usd": 1.704226212,
+          "usd_per_verified_repair": 0.019816583860465118,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 10757.133,
+          "mean_seconds": 99.60308333333333,
+          "requests": 2043.0,
+          "mean_requests": 18.916666666666668,
+          "tools": 2554.0,
+          "mean_tools": 23.64814814814815
+        },
+        "fh-compact": {
+          "n": 108,
+          "passes": 84,
+          "pass_rate": 0.7777777777777778,
+          "estimated_usd": 1.826979546,
+          "usd_per_verified_repair": 0.021749756500000002,
+          "usd_per_verified_repair_reason": null,
+          "seconds": 12018.899,
+          "mean_seconds": 111.28610185185185,
+          "requests": 2348.0,
+          "mean_requests": 21.74074074074074,
+          "tools": 2752.0,
+          "mean_tools": 25.48148148148148
+        }
+      },
+      "comparisons": {
+        "prompt_effect_runtime_pi": {
+          "left": "pi-compact",
+          "right": "pi-pi",
+          "usd_per_verified_repair": {
+            "left": 0.025553451512195124,
+            "right": 0.0195339216,
+            "ratio": 0.7644337826801062,
+            "pct_change": -23.55662173198938,
+            "pct_change_ci95": [
+              -47.111754527926514,
+              1.9396032277283324
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7592592592592593,
+            "right": 0.7870370370370371,
+            "difference_pp": 2.777777777777779,
+            "difference_pp_ci95": [
+              0.0,
+              6.481481481481482
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "prompt_effect_runtime_fh": {
+          "left": "fh-compact",
+          "right": "fh-pi",
+          "usd_per_verified_repair": {
+            "left": 0.021749756500000002,
+            "right": 0.019816583860465118,
+            "ratio": 0.9111175042564323,
+            "pct_change": -8.888249574356767,
+            "pct_change_ci95": [
+              -16.047917825181617,
+              -1.16070379784583
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7777777777777778,
+            "right": 0.7962962962962963,
+            "difference_pp": 1.851851851851849,
+            "difference_pp_ci95": [
+              -1.8518518518518519,
+              5.555555555555555
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "runtime_effect_prompt_pi": {
+          "left": "fh-pi",
+          "right": "pi-pi",
+          "usd_per_verified_repair": {
+            "left": 0.019816583860465118,
+            "right": 0.0195339216,
+            "ratio": 0.985736075276373,
+            "pct_change": -1.426392472362703,
+            "pct_change_ci95": [
+              -10.369583695155452,
+              8.21692462123228
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7962962962962963,
+            "right": 0.7870370370370371,
+            "difference_pp": -0.9259259259259189,
+            "difference_pp_ci95": [
+              -3.7037037037037037,
+              1.8518518518518519
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "runtime_effect_prompt_compact": {
+          "left": "fh-compact",
+          "right": "pi-compact",
+          "usd_per_verified_repair": {
+            "left": 0.021749756500000002,
+            "right": 0.025553451512195124,
+            "ratio": 1.1748844871985176,
+            "pct_change": 17.488448719851757,
+            "pct_change_ci95": [
+              -8.95582355807022,
+              55.446593674117125
+            ],
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "left": 0.7777777777777778,
+            "right": 0.7592592592592593,
+            "difference_pp": -1.851851851851849,
+            "difference_pp_ci95": [
+              -5.555555555555555,
+              1.8518518518518519
+            ],
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        },
+        "interaction": {
+          "usd_per_verified_repair": {
+            "ratio_of_ratios": 0.8390068011084527,
+            "pct_change": -16.099319889154728,
+            "pct_change_ci95": [
+              -39.869503285988415,
+              10.540214137029073
+            ],
+            "prompt_ratio_runtime_pi": 0.7644337826801062,
+            "prompt_ratio_runtime_fh": 0.9111175042564323,
+            "runtime_ratio_prompt_pi": 0.985736075276373,
+            "runtime_ratio_prompt_compact": 1.1748844871985176,
+            "reason": null,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          },
+          "pass_rate": {
+            "difference_in_differences_pp": 0.92592592592593,
+            "difference_in_differences_pp_ci95": [
+              -3.7037037037037037,
+              6.481481481481482
+            ],
+            "prompt_difference_pp_runtime_pi": 2.777777777777779,
+            "prompt_difference_pp_runtime_fh": 1.851851851851849,
+            "runtime_difference_pp_prompt_pi": -0.9259259259259189,
+            "runtime_difference_pp_prompt_compact": -1.851851851851849,
+            "bootstrap_valid_draws": 20000,
+            "bootstrap_undefined_draws": 0
+          }
+        }
+      }
+    }
+  }
+}

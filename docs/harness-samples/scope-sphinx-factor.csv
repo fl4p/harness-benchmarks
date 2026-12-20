@@ -1,0 +1,9 @@
+task,rep,winner,take_js,take_shared,hash,passed,missing,preservation_missing
+sphinx-doc__sphinx-7906,1,scope,0,0,2561dcfc8abc1542732b4021ac4903ca4d447a4bda51987ec63ef1c7919cc39b,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,0,1,ef58f5335a56d5b88da4f6092714cee4054180a9dcdc93c85397348f6f73886d,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,1,0,f1162548479c23113ecdf4f42c58651207bc8dfd6d525ee03cd747b91180c540,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,1,scope,1,1,ec5378285ab42208d6258d197116b89bb420057eb4eeb5f7d001bf10d391dc5d,1,,0
+sphinx-doc__sphinx-7906,3,both,0,0,9dadae528f90e0021d3f1762b3370541786eeea628f3eebcd49d674886b7b9e7,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,0,1,c5c556400c9d3a6ff1fe807e541c2cb0f97caaef4f53538eec1b8323a234d5e3,1,,0
+sphinx-doc__sphinx-7906,3,both,1,0,e4ad4d04dfe9a5af5d9bc9a5db87f9a1e2edc5d55deee9312ede6ab48bf8f62c,0,tests/test_domain_js.py::test_noindexentry,0
+sphinx-doc__sphinx-7906,3,both,1,1,d5879389b1329d3260db2e046e5ecdf19c8c0cce39ad04b50ec3dce3bb7f597e,1,,0

@@ -1,0 +1,6 @@
+task,source,variant,hash,passed,missing,preservation_missing
+pydata__xarray-4750,scope,remove_header,0c07f0edc893045d64babf72cebef6ff99ca95def9dbed2958a3877501492b1b,1,,0
+pydata__xarray-4750,scope,round_up_tail,d6615e7ff52e05987e10e313bc2e3e4198a589d0171f3247bd1254aaa04a91ca,0,xarray/tests/test_formatting.py::test__mapping_repr[35-40-30]|xarray/tests/test_formatting.py::test__mapping_repr[11-40-30],0
+pydata__xarray-4750,both,add_header_only,a8e1e4da4534ed96641975a6101cfc6ce83b0f4d284609f48f3248b66bd4e604,0,xarray/tests/test_formatting.py::test__mapping_repr[35-40-30]|xarray/tests/test_formatting.py::test__mapping_repr[11-40-30]|xarray/tests/test_formatting.py::test__mapping_repr[1-40-30],0
+pydata__xarray-4750,both,adjust_tail_only,92c2281a947fd14313b9718f2ec89ae10a12b538e49a0f34908ca137e0d4ae9f,1,,0
+pydata__xarray-4750,both,header_and_tail,183ea6abbce7d1b0ebcf8769583dd24a208b04dad0b89f8e3560dbd53d2e69fe,1,,0
