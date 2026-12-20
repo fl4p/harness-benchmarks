@@ -56,7 +56,8 @@ def bootstrap(arms):
 
 def summaries(groups, public, ci):
     print('# Results by study\n')
-    print('Costs include scored failures. ≥ marks incomplete usage. See [methods](METHODS.md).\n')
+    print('Costs include scored failures. ≥ marks incomplete usage. See [methods](METHODS.md). '
+          'Study and arm labels are defined in the [glossary](GLOSSARY.md#arm-names-by-study).\n')
     print('| Study | Arm | Passed | Rate | Requests | Tools | USD | Cents per solve |')
     print('|---|---|---:|---:|---:|---:|---:|---:|')
     for study, arms in groups.items():

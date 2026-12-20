@@ -14,7 +14,7 @@ The four-harness study used Fireworks Standard `accounts/fireworks/models/deepse
 
 The runner provided isolation outside Pi. It ran the model client on the host and routed shell commands into a disposable offline Linux container. The flags alone do not provide that isolation. The relay handled model access and token accounting. The model received the original issue statement and a common brief to change source only, run a focused check, leave tests untouched and report verification. It could run existing tests. The grading patch was withheld.
 
-FreeHand used its compact text prompt plus two instructions about when to edit and grouping related edits, labeled `compact-both`. It also ran Bash in the container from a host client. DeepSeek Harness 0.2.2-rc.1 (`dsh`) and OpenHands SDK 1.62.0 ran inside the container with their own adapters. All four had the same task and model. Their tool definitions, system prompts, request options and execution overhead could differ. The measurements compare complete setups.
+FreeHand used our compact text prompt plus two instructions about when to edit and grouping related edits, labeled [`compact-both`](GLOSSARY.md#compact-both). The glossary prints the full prompt. It also ran Bash in the container from a host client. DeepSeek Harness 0.2.2-rc.1 (`dsh`) and OpenHands SDK 1.62.0 ran inside the container with their own adapters. All four had the same task and model. Their tool definitions, system prompts, request options and execution overhead could differ. The measurements compare complete setups.
 
 ## Grades and uncertainty
 
@@ -28,7 +28,7 @@ For the main comparison, [report.py](report.py) draws 36 issue IDs with replacem
 
 ## Local data
 
-[local.csv](data/local.csv) has one row per study, task, round and configuration. The review strategy reuses the first patch and includes the cost and requests of both stages. Summing strategies would charge its baseline twice.
+[local.csv](data/local.csv) has one row per study, task, round and configuration. The [data dictionary](data/README.md) lists every column of the three files, and the [glossary](GLOSSARY.md#arm-names-by-study) defines each arm label. The review strategy reuses the first patch and includes the cost and requests of both stages. Summing strategies would charge its baseline twice.
 
 - `passed` is the binary outcome used in the report. `original_passed` retains the initial grade for the checkout correction below.
 - `requests` counts model calls. `tools` counts tool calls. Their granularity varies across harnesses.
@@ -40,6 +40,8 @@ For the main comparison, [report.py](report.py) draws 36 issue IDs with replacem
 [swe6.csv](data/swe6.csv) records a separate six-issue pilot with three rounds. The workers edited from the host without access to the full in-container test environment. Nine of 54 attempts timed out, eight without recorded prices. We report only outcomes and missingness for this pilot. Five issues also appear in the later eight-issue sample.
 
 ### Other local comparisons
+
+The [glossary](GLOSSARY.md#added-instructions) gives the exact text of the neighbor, evidence and review instructions.
 
 | Study | Design and limits |
 |---|---|

@@ -1,6 +1,6 @@
 # Results by study
 
-Costs include scored failures. ≥ marks incomplete usage. See [methods](METHODS.md).
+Costs include scored failures. ≥ marks incomplete usage. See [methods](METHODS.md). Study and arm labels are defined in the [glossary](GLOSSARY.md#arm-names-by-study).
 
 | Study | Arm | Passed | Rate | Requests | Tools | USD | Cents per solve |
 |---|---|---:|---:|---:|---:|---:|---:|

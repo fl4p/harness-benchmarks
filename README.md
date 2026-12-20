@@ -23,11 +23,13 @@ We ran paired experiments on the same tasks to compare complete harnesses, then 
 
 **Pass rate** is the fraction of attempts that passed the independent grader. **Cost per solve** divides estimated model spend on all scored attempts, including failures, by the number of passes. Several studies reuse issues, so compare configurations within each experiment.
 
-[Methods and configurations](METHODS.md) · [Results and intervals](RESULTS.md) · [Data](data/) · [Analysis script](report.py)
+[Methods and configurations](METHODS.md) · [Glossary and arm names](GLOSSARY.md) · [Results and intervals](RESULTS.md) · [Data and columns](data/README.md) · [Analysis script](report.py)
 
 ## Harness comparison
 
 Each harness attempted the same 36 Python issues from Django, pytest, Sphinx and SymPy three times. We used Fireworks Standard at high effort with a 900-second limit per attempt. All 9,122 model requests were metered. Bash-only Pi had the lowest cost per solve in each round.
+
+**Bash-only Pi** is Pi with its native system prompt and Bash as its only tool. **FreeHand compact-both** is FreeHand with our short Bash-only system prompt plus two added rules, one on when to start editing and one on grouping related edits. DeepSeek Harness and OpenHands SDK ran with their own prompts and tools. The [glossary](GLOSSARY.md#harnesses) describes all four setups and prints the [full compact-both prompt](GLOSSARY.md#compact-both).
 
 ![Cost per verified fix in US cents. Pi 2.07, DeepSeek Harness 2.50, FreeHand 2.55, OpenHands 2.77.](plots/cost.svg)
 
@@ -110,4 +112,4 @@ Low effort lost 165 passes on DeepSWE and gained seven on Terminal-Bench. The ha
 
 From the repository root, run `python3 report.py` with Python 3.10 or later. It prints [the tables](RESULTS.md) and regenerates both SVG plots using only the standard library. No API key or network access is required.
 
-This release contains measurements and the analysis. It omits the original execution environment, patches, transcripts and private task content. You can recompute the comparisons from the recorded outcomes. Rerunning the agents or independently grading their patches requires additional materials.
+This release contains measurements and the analysis. The [data dictionary](data/README.md) explains every column. The release omits the original execution environment, patches, transcripts and private task content. You can recompute the comparisons from the recorded outcomes. Rerunning the agents or independently grading their patches requires additional materials.
