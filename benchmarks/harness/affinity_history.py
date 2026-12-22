@@ -7,6 +7,8 @@ import hashlib
 import json
 from pathlib import Path
 
+import archive
+from archive import open_text
 from boundary_report import digest, read, require
 from cache_exposure import exposure
 import focus_trace
@@ -50,8 +52,9 @@ def profile(turns):
 def audit(row, record):
     root = focus_trace.ARCHIVE / row["run_id"] / "trace"
     path = root / "requests.jsonl"
-    require(digest(path) == record["trace"]["trace/requests.jsonl"], "altered trace")
-    events = [json.loads(line) for line in path.read_text().splitlines()]
+    require(archive.digest(path) == record["trace"]["trace/requests.jsonl"], "altered trace")
+    with open_text(path) as stream:
+        events = list(map(json.loads, stream))
     focus_trace.timing(events, record)
     state = focus_trace.cache(events)
     require(
@@ -61,7 +64,7 @@ def audit(row, record):
     req = [e for e in events if e["kind"] == "request"]
     res = [e for e in events if e["kind"] == "response"]
     require(req[0]["key"] == "messages", "unexpected message format")
-    with (root / "blobs.jsonl").open() as fp:
+    with open_text(root / "blobs.jsonl") as fp:
         frame = next(e["v"] for e in map(json.loads, fp) if e["h"] == req[0]["frame"])
     encoded = json.dumps(frame, ensure_ascii=False, separators=(",", ":")).encode()
     require(hashlib.sha256(encoded).hexdigest() == req[0]["frame"], "altered frame")

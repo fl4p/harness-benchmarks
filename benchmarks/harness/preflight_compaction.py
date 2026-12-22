@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 from unittest.mock import patch
 
+from archive import open_text
 from boundary_report import digest, require, read
 import focus_trace as ft
 import preflight_native as runner
@@ -125,7 +126,8 @@ def audit(attempt, row, assigned, memory):
     )
 
     def records(name):
-        return list(map(json.loads, (home / name).read_text().splitlines()))
+        with open_text(home / name) as stream:
+            return list(map(json.loads, stream))
 
     tr = records("trace/requests.jsonl")
     events = records("events.jsonl")

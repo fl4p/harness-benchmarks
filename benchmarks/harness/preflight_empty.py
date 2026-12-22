@@ -11,6 +11,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 import preflight_launch as launch
+import archive
+from archive import open_text
 from boundary_report import digest, require
 
 EMPTY = {"sphinx-doc__sphinx-9104", "pydata__xarray-3905"}
@@ -47,12 +49,13 @@ def empty_wire(root, folder, item, w):
     home = ft.ARCHIVE / stats["run_id"]
 
     def hashes():
-        return {k: digest(home / k) for k in audit.FILES}
+        return {k: archive.digest(home / k) for k in audit.FILES}
 
     before = hashes()
 
     def lines(name):
-        return list(map(json.loads, (home / name).read_text().splitlines()))
+        with open_text(home / name) as stream:
+            return list(map(json.loads, stream))
 
     tr = lines("trace/requests.jsonl")
     timing = ft.timing(tr, stats)

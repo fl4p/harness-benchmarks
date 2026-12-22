@@ -8,6 +8,7 @@ import math
 from pathlib import Path
 import statistics
 
+from archive import open_text
 from boundary_report import digest, require
 from verify2_report import COUNT, DATA, write
 
@@ -40,7 +41,8 @@ def trace_data(attempt, row, assigned, memory):
     )
 
     def records(name):
-        return map(json.loads, (home / name).read_text().splitlines())
+        with open_text(home / name) as stream:
+            return list(map(json.loads, stream))
 
     trace = list(records("trace/requests.jsonl"))
     timing = ft.timing(trace, attempt)

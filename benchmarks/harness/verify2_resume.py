@@ -6,6 +6,8 @@ from pathlib import Path
 import runpy
 from unittest.mock import patch
 
+import archive
+from archive import open_text
 import verify2_grade as grade
 import verify2_run as run
 from verify2_run import digest, read, require
@@ -90,10 +92,11 @@ def timeout_data(home, t, i, stage, note, run_id):
 
 
 def partial(tr, u, effort):
-    hashes = {name: digest(tr / name) for name in (*grade.audit.FILES, "meta.json")}
+    hashes = {name: archive.digest(tr / name) for name in (*grade.audit.FILES, "meta.json")}
 
     def lines(name):
-        return list(map(json.loads, (tr / name).read_text().splitlines()))
+        with open_text(tr / name) as stream:
+            return list(map(json.loads, stream))
 
     events = lines("events.jsonl")
     cnt = Counter(e["type"] for e in events)

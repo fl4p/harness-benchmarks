@@ -8,6 +8,8 @@ from pathlib import Path
 import sys
 
 from affinity_history import DATA, PANELS
+import archive
+from archive import open_text
 from boundary_report import digest, read, require
 from focus_trace import ARCHIVE
 from output_volume import body_text, summarize
@@ -54,10 +56,10 @@ def replay(roots, encode=None):
             require(rec["run_id"] == ident and ident not in seen, "unexpected attempt")
             seen.add(ident)
             events = ARCHIVE / ident / "events.jsonl"
-            require(digest(events) == rec["trace"]["events.jsonl"], "changed events")
+            require(archive.digest(events) == rec["trace"]["events.jsonl"], "changed events")
             data, uses = [], []
             remaining = int(row["requests"])
-            with events.open() as fp:
+            with open_text(events) as fp:
                 for e in map(json.loads, fp):
                     if e["type"] == "model_call":
                         remaining -= 1

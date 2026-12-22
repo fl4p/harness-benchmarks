@@ -11,6 +11,8 @@ import math
 from pathlib import Path
 import re
 
+import archive
+from archive import open_text
 from boundary_report import digest, require, read
 from focus_trace import ARCHIVE
 import preflight_data as data
@@ -120,10 +122,11 @@ def partial(trace):
 def audit(base, task, arm, run, trace):
     home = ARCHIVE / run if run else base / task
     path = home / "trace/requests.jsonl"
-    require(digest(path) == trace, "wrong interrupted trace")
+    require(archive.digest(path) == trace, "wrong interrupted trace")
 
     def lines(name):
-        return list(map(json.loads, (home / name).read_text().splitlines()))
+        with open_text(home / name) as stream:
+            return list(map(json.loads, stream))
 
     wire = lines("trace/requests.jsonl")
     stats = partial(wire)

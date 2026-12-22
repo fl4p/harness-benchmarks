@@ -7,13 +7,14 @@ import json
 from pathlib import Path
 
 import field_run as field
+from archive import open_text
 from field_run import run
 from four_report import METRICS
 
 
 def trace(stats):
     path = run.rt.telemetry.transcript_dir(stats["run_id"], create=False)
-    with (path / "trace/requests.jsonl").open() as stream:
+    with open_text(path / "trace/requests.jsonl") as stream:
         calls = [
             e
             for e in map(json.loads, stream)
@@ -41,7 +42,7 @@ def trace(stats):
         raise ValueError(f"Different cost {path}")
     batches = Counter()
     turn = labels = label_words = 0
-    with (path / "events.jsonl").open() as stream:
+    with open_text(path / "events.jsonl") as stream:
         for event in map(json.loads, stream):
             if event["type"] == "model_call":
                 turn += 1

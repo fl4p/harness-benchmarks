@@ -6,6 +6,8 @@ import csv
 import json
 from pathlib import Path
 
+from archive import open_text
+
 
 def measure(folder):
     result = json.loads((folder / "result.json").read_text())
@@ -18,7 +20,7 @@ def measure(folder):
     )
     batches = Counter()
     turns = 0
-    with log.open() as stream:
+    with open_text(log) as stream:
         for line in stream:
             if not any(
                 k in line
