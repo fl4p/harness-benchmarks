@@ -67,7 +67,8 @@ Everything through `</cwd>` is `compact`. The last two paragraphs are the edit r
 | `pi-minimal`, minimal Pi, Bash-only Pi | Pi with its native prompt and Bash as the only tool. See [Harnesses](#harnesses). |
 | `pi-4tool` | Pi with its native prompt and four tools: Bash, read, edit and write |
 | Pi prompt, as in `pi-pi` and `fh-pi` | Pi's native system prompt, captured from minimal Pi and sent by either runtime |
-| stock Pi | A default Pi installation with all of its tools and features. We did not test it locally. |
+| `pi-stock`, Pi with default tools | Pi in a clean agent directory with its built-in read, Bash, edit and write tools. It ran only in the [500-issue study](METHODS.md#five-harnesses-on-500-issues). |
+| stock Pi | A default Pi installation with all of its tools and features. `pi-stock` is the closest setup we tested. |
 | `pi` in [leaderboard.csv](data/leaderboard.csv) | The public board's own four-tool Pi configuration. It is a different setup from `pi-minimal`. |
 
 ## Arm names by study
@@ -88,7 +89,7 @@ An arm is one configuration within a study. The `study` and `arm` columns of [lo
 | `terminal8` | `pi-minimal`, `freehand-compact-both` | Eight Terminal-Bench 2.1 tasks |
 | `terminal6` | `pi-minimal`, `freehand-compact-both`, `freehand-stock` | Six harder Terminal-Bench 2.1 tasks |
 
-[swe6.csv](data/swe6.csv) uses `pi-minimal`, `pi-4tool` and `freehand-compact-both` with the same meanings.
+[swe6.csv](data/swe6.csv) uses `pi-minimal`, `pi-4tool` and `freehand-compact-both` with the same meanings. [ultra500.csv](data/ultra500.csv) uses `pi-minimal`, `pi-stock`, `freehand-compact-both`, `dsh` and `openhands`.
 
 ## Added instructions
 
@@ -129,7 +130,7 @@ A `review` row reports the final patch after review. Its requests and cost cover
 
 ### Model and provider
 
-The local studies in the summary and data files used DeepSeek V4.1 Flash 1214 served by Fireworks, model ID `accounts/fireworks/models/deepseek-v4p1-flash-1214`. "Standard" means this regular model route. Fireworks serves the same model through a separate Ultrafast router with a different ID. [Methods](METHODS.md#local-data) lists the token prices behind every cost estimate.
+The local studies in the summary and data files used DeepSeek V4.1 Flash 1214 served by Fireworks, model ID `accounts/fireworks/models/deepseek-v4p1-flash-1214`. "Standard" means this regular model route. Fireworks serves the same model through a separate Ultrafast router with a different ID, `accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast`. The 500-issue study used that route, at 2.5 times the Standard token prices. [Methods](METHODS.md#local-data) lists the token prices behind every cost estimate.
 
 ### Benchmarks
 

@@ -72,3 +72,24 @@ Costs include scored failures. ≥ marks incomplete usage. See [methods](METHODS
 | all | deep-swe | 4,826/8,100 | 4,991/8,100 | 0.1393 / 0.1698 | 18.0% |
 | all | terminal-bench-2.1 | 4,832/6,525 | 4,825/6,525 | 0.0325 / 0.0443 | 26.5% |
 | all | both | 9,658/14,625 | 9,816/14,625 | 0.0859 / 0.1081 | 20.6% |
+
+## Five harnesses on 500 issues · DeepSeek Ultrafast
+
+498 of 500 issues have a grade for all 15 attempts and are counted here. 30 attempts on the other issues are left out. ≥ marks incomplete usage. Intervals are 95% issue bootstrap intervals.
+
+| Harness | Passed | Rate | Requests | USD | Cents per solve | Passes vs Bash-only Pi | Saving with Bash-only Pi |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Pi · Bash only | 833/1494 | 55.8% (51.7–59.8%) | 26,741 | ≥77.50 | ≥9.30 (8.22–10.55) | — | — |
+| Pi · default tools | 822/1494 | 55.0% (50.9–59.0%) | 26,417 | ≥76.87 | ≥9.35 (8.24–10.64) | -11 (-2.4 to +0.9 points) | 0.5% (-4.1 to 4.9%) |
+| DeepSeek Harness | 821/1494 | 55.0% (50.9–59.0%) | 29,018 | ≥86.46 | ≥10.53 (9.31–11.95) | -12 (-2.3 to +0.7 points) | 11.7% (7.9 to 15.2%) |
+| FreeHand | 820/1494 | 54.9% (50.8–59.0%) | 31,440 | 88.09 | 10.74 (9.45–12.21) | -13 (-2.4 to +0.7 points) | 13.4% (9.3 to 17.4%) |
+| OpenHands SDK | 827/1494 | 55.4% (51.3–59.4%) | 31,884 | ≥87.77 | ≥10.61 (9.34–12.10) | -6 (-1.9 to +1.2 points) | 12.3% (8.1 to 16.5%) |
+
+### By cohort
+
+| Cohort | Issues | Pi · Bash only | Pi · default tools | DeepSeek Harness | FreeHand | OpenHands SDK |
+|---|---:|---:|---:|---:|---:|---:|
+| archive | 248 | 362/744 · 12.60¢ | 359/744 · 12.46¢ | 363/744 · 13.95¢ | 351/744 · 14.56¢ | 364/744 · 14.22¢ |
+| new | 250 | 471/750 · 6.77¢ | 463/750 · 6.94¢ | 458/750 · 7.82¢ | 469/750 · 7.88¢ | 463/750 · 7.77¢ |
+
+197 issues passed all 15 attempts and 141 passed none. The issues come from 11 repositories. 12 attempts timed out.

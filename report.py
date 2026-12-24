@@ -108,6 +108,75 @@ def summaries(groups, public, ci):
                   f'| {1-low/high:.1%} |')
 
 
+ULTRA = {PI: 'Pi · Bash only', 'pi-stock': 'Pi · default tools', 'dsh': 'DeepSeek Harness',
+         FH: 'FreeHand', 'openhands': 'OpenHands SDK'}
+
+
+def ultra():
+    """500 issues on the Ultrafast route: totals and issue-paired intervals against Bash-only Pi."""
+    rows = read('ultra500.csv')
+    cells = defaultdict(list)
+    for r in rows:
+        cells[r['task']].append(r)
+    done = {t for t, rs in cells.items() if all(r['status'] != 'ungraded' for r in rs)}
+    tasks = sorted(done)
+    arms = defaultdict(list)
+    for r in rows:
+        if r['task'] in done:
+            arms[r['arm']].append(r)
+    cost = lambda rs: sum(float(r['usd'] or 0) for r in rs)
+    per = lambda rs: 100 * cost(rs) / passes(rs)
+    columns = {}
+    for arm, rs in arms.items():
+        by_task = defaultdict(list)
+        for r in rs:
+            by_task[r['task']].append(r)
+        columns[arm] = ([passes(by_task[t]) for t in tasks], [cost(by_task[t]) for t in tasks])
+    rng = random.Random(20261224)
+    draws = defaultdict(list)
+    for _ in range(20_000):
+        idx = rng.choices(range(len(tasks)), k=len(tasks))
+        sums = {arm: (sum(map(p.__getitem__, idx)), sum(map(u.__getitem__, idx)))
+                for arm, (p, u) in columns.items()}
+        for arm, (n, usd) in sums.items():
+            draws[arm, 'rate'].append(100 * n / len(arms[arm]))
+            draws[arm, 'cost'].append(100 * usd / n)
+            draws[arm, 'gap'].append(100 * (n - sums[PI][0]) / len(arms[arm]))
+            draws[arm, 'saving'].append(100 * (1 - sums[PI][1] / sums[PI][0] * n / usd))
+    ci = {key: interval(values) for key, values in draws.items()}
+    print('\n## Five harnesses on 500 issues · DeepSeek Ultrafast\n')
+    print(f'{len(tasks)} of {len(cells)} issues have a grade for all 15 attempts and are counted here. '
+          f'{len(rows) - sum(len(v) for v in arms.values())} attempts on the other issues are left out. '
+          '≥ marks incomplete usage. Intervals are 95% issue bootstrap intervals.\n')
+    print('| Harness | Passed | Rate | Requests | USD | Cents per solve | Passes vs Bash-only Pi | Saving with Bash-only Pi |')
+    print('|---|---:|---:|---:|---:|---:|---:|---:|')
+    for arm, name in ULTRA.items():
+        rs = arms[arm]
+        mark = '≥' if any(r['usd'] == '' for r in rs) else ''
+        lo, hi = ci[arm, 'rate']
+        a, b = ci[arm, 'cost']
+        gap = '—' if arm == PI else (f"{passes(rs) - passes(arms[PI]):+d} "
+                                     f"({ci[arm, 'gap'][0]:+.1f} to {ci[arm, 'gap'][1]:+.1f} points)")
+        saving = '—' if arm == PI else (f"{100 * (1 - per(arms[PI]) / per(rs)):.1f}% "
+                                        f"({ci[arm, 'saving'][0]:.1f} to {ci[arm, 'saving'][1]:.1f}%)")
+        print(f'| {name} | {passes(rs)}/{len(rs)} | {passes(rs) / len(rs):.1%} ({lo:.1f}–{hi:.1f}%) '
+              f"| {sum(int(r['requests']) for r in rs):,} | {mark}{cost(rs):.2f} "
+              f'| {mark}{per(rs):.2f} ({a:.2f}–{b:.2f}) | {gap} | {saving} |')
+    print('\n### By cohort\n')
+    print('| Cohort | Issues | ' + ' | '.join(ULTRA.values()) + ' |')
+    print('|---|---:|' + '---:|' * len(ULTRA))
+    for cohort in ('archive', 'new'):
+        part = {arm: [r for r in rs if r['cohort'] == cohort] for arm, rs in arms.items()}
+        n = len({r['task'] for r in part[PI]})
+        print(f'| {cohort} | {n} | ' + ' | '.join(
+            f'{passes(part[arm])}/{len(part[arm])} · {per(part[arm]):.2f}¢' for arm in ULTRA) + ' |')
+    solved = [sum(columns[arm][0][i] for arm in ULTRA) for i in range(len(tasks))]
+    repos = {t.rsplit('-', 1)[0] for t in tasks}
+    print(f'\n{sum(n == 15 for n in solved)} issues passed all 15 attempts and {sum(n == 0 for n in solved)} passed none. '
+          f'The issues come from {len(repos)} repositories. '
+          f"{sum(r['status'] == 'timeout' for rs in arms.values() for r in rs)} attempts timed out.")
+
+
 INK, MUTED, TEAL, BLUE = '#102b41', '#44596d', '#007466', '#3a5e9d'
 
 
@@ -183,5 +252,6 @@ if __name__ == '__main__':
         data[row['study']][row['arm']].append(row)
     intervals = bootstrap(data['harnesses'])
     summaries(data, read('leaderboard.csv'), intervals)
+    ultra()
     costs(data['harnesses'], intervals)
     rounds(data['terminal8'])

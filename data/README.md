@@ -1,6 +1,6 @@
 # Data files
 
-Three CSV files hold every number in the [summary](../README.md) and the [result tables](../RESULTS.md). [report.py](../report.py) reads them and nothing else. Study and arm labels are defined in the [glossary](../GLOSSARY.md#arm-names-by-study). Caveats on missing usage, replaced attempts and the grading correction are in [methods](../METHODS.md#local-data).
+Four CSV files hold every number in the [summary](../README.md) and the [result tables](../RESULTS.md). [report.py](../report.py) reads them and nothing else. Study and arm labels are defined in the [glossary](../GLOSSARY.md#arm-names-by-study). Caveats on missing usage, replaced attempts and the grading correction are in [methods](../METHODS.md#local-data).
 
 ## local.csv
 
@@ -38,6 +38,30 @@ One row per attempt in the six-issue host pilot: six tasks, three rounds and thr
 | `passed` | 1 if the attempt passed the grader |
 | `timeout` | 1 if the attempt hit the time limit. A timeout is also a failure. |
 | `missing_cost` | 1 if no price was recorded for the attempt |
+
+## ultra500.csv
+
+One row per attempt in the [500-issue study](../METHODS.md#five-harnesses-on-500-issues): 500 issues, three rounds and five arms, 7,500 rows.
+
+| Column | Meaning |
+|---|---|
+| `task` | SWE-bench instance ID |
+| `cohort` | `archive` if the issue appeared in our earlier studies, `new` otherwise |
+| `round` | Repetition number, 1 to 3 |
+| `arm` | `pi-minimal`, `pi-stock`, `freehand-compact-both`, `dsh` or `openhands` |
+| `status` | `completed`, `timeout` or `ungraded`. A timeout is a failure. An ungraded attempt has a patch and no grade yet. |
+| `passed` | 1 if the attempt passed the grader, 0 if it failed, blank if ungraded |
+| `tests_modified` | 1 if the patch edited tests. Such a patch cannot pass. |
+| `requests` | Model requests in the attempt |
+| `metered` | Requests with recorded token usage |
+| `tools` | Tool calls in the attempt |
+| `input` | Input tokens, including cached ones |
+| `cached` | Input tokens billed at the cached rate |
+| `output` | Output tokens, including reasoning |
+| `usd` | Estimated model spend in US dollars at the Ultrafast rates. Blank when usage is incomplete. |
+| `worker_seconds` | Wall-clock time of the attempt, excluding grading |
+
+`usd` equals `((input - cached) * 0.375 + cached * 0.0075 + output * 1.5) / 1e6` on every completed row.
 
 ## leaderboard.csv
 
