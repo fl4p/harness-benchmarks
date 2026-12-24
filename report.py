@@ -118,7 +118,8 @@ def ultra():
     cells = defaultdict(list)
     for r in rows:
         cells[r['task']].append(r)
-    done = {t for t, rs in cells.items() if all(r['status'] != 'ungraded' for r in rs)}
+    # Paired comparison: every attempt graded and every request metered.
+    done = {t for t, rs in cells.items() if all(r['status'] != 'ungraded' and r['usd'] != '' for r in rs)}
     tasks = sorted(done)
     arms = defaultdict(list)
     for r in rows:
@@ -145,9 +146,9 @@ def ultra():
             draws[arm, 'saving'].append(100 * (1 - sums[PI][1] / sums[PI][0] * n / usd))
     ci = {key: interval(values) for key, values in draws.items()}
     print('\n## Five harnesses on 500 issues · DeepSeek Ultrafast\n')
-    print(f'{len(tasks)} of {len(cells)} issues have a grade for all 15 attempts and are counted here. '
+    print(f'{len(tasks)} of {len(cells)} issues have a grade and complete usage for all 15 attempts and are counted here. '
           f'{len(rows) - sum(len(v) for v in arms.values())} attempts on the other issues are left out. '
-          '≥ marks an arm with an incompletely metered attempt, whose cost counts as zero. '
+          'Grades are the original ones, before the audit described in the write-up. '
           'Intervals are 95% issue bootstrap intervals.\n')
     print('| Harness | Passed | Rate | Requests | USD | Cents per solve | Passes vs Bash-only Pi | Saving with Bash-only Pi |')
     print('|---|---:|---:|---:|---:|---:|---:|---:|')
@@ -180,14 +181,11 @@ def ultra():
               ('archive issues, none from Django', [r for r in everything if r['cohort'] == 'archive'])]
     print('\nPass rate over all five arms by repository group: ' + '; '.join(
         f"{name}, {passes(rs) / len(rs):.1%} on {len({r['task'] for r in rs})} issues" for name, rs in groups) + '.')
-    partial = {r['task'] for r in everything if r['usd'] == ''}
-    rest = {arm: [r for r in rs if r['task'] not in partial] for arm, rs in arms.items()}
-    print(f"\nWithout the {len(partial)} issue with incompletely metered attempts ({', '.join(sorted(partial))}), "
-          'the saving with Bash-only Pi is ' + ', '.join(
-              f"{100 * (1 - per(rest[PI]) / per(rest[arm])):.1f}% against {name}"
-              for arm, name in ULTRA.items() if arm != PI) + '.')
     solved = [sum(columns[arm][0][i] for arm in ULTRA) for i in range(len(tasks))]
     repos = {t.rsplit('-', 1)[0] for t in tasks}
+    graded = [r for r in rows if r['status'] != 'ungraded']
+    print('\nPasses on all graded attempts: ' + '; '.join(
+        f"{name} {passes([r for r in graded if r['arm'] == arm])}/{sum(r['arm'] == arm for r in graded)}" for arm, name in ULTRA.items()) + '.')
     print(f'\n{sum(n == 15 for n in solved)} issues passed all 15 attempts and {sum(n == 0 for n in solved)} passed none. '
           f'The issues come from {len(repos)} repositories. '
           f"{sum(r['status'] == 'timeout' for rs in arms.values() for r in rs)} attempts timed out.")
