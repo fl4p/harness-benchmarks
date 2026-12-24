@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="658" role="img" viewBox="0 0 1160 658"><title>DeepSeek model costs with paired 95% confidence intervals</title>
+<rect x="0" y="0" width="1160" height="658" rx="7" fill="white"/>
+<text x="32" y="38" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#007c74" text-anchor="start" font-weight="700">DEEPSEEK V4.1 FLASH 1214    /    FIREWORKS ULTRAFAST    /    HIGH EFFORT</text>
+<text x="32" y="84" font-family="Helvetica Neue, Arial, sans-serif" font-size="32" fill="#122e41" text-anchor="start" font-weight="700">Both Pi setups cost about 9.3¢ per solve</text>
+<rect x="685" y="15" width="452" height="127" rx="7" fill="#eaf5f3"/>
+<text x="703" y="40" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#007c74" text-anchor="start" font-weight="700">SWE-bench test split  ·  11 Python repositories</text>
+<text x="703" y="65" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="500">Real GitHub issues, graded with regression tests</text>
+<text x="703" y="89" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="start" font-weight="400">229 Django  ·  73 Sphinx  ·  66 SymPy  ·  129 others</text>
+<text x="703" y="117" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#122e41" text-anchor="start" font-weight="600">74 also in Lite, 9 in Verified, 1 in both</text>
+<text x="32" y="120" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#496275" text-anchor="start" font-weight="400">497 matched issues   ·   1,491 attempts per harness   ·   95% confidence intervals</text>
+<text x="32" y="173" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">Harness</text>
+<text x="259" y="173" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">Cost per solve (US cents)</text>
+<text x="696" y="173" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">Difference from stock Pi (US cents)</text>
+<rect x="19" y="198" width="1122" height="57" rx="7" fill="#f3f7fa"/>
+<rect x="19" y="322" width="1122" height="57" rx="7" fill="#f3f7fa"/>
+<rect x="19" y="446" width="1122" height="57" rx="7" fill="#f3f7fa"/>
+<line x1="278.00" x2="278.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="278.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">8</text>
+<line x1="334.00" x2="334.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="334.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">9</text>
+<line x1="390.00" x2="390.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="390.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">10</text>
+<line x1="446.00" x2="446.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="446.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">11</text>
+<line x1="502.00" x2="502.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="502.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">12</text>
+<line x1="706.00" x2="706.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="706.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">−0.5</text>
+<line x1="756.00" x2="756.00" y1="195.00" y2="507.00" stroke="#708292" stroke-width="1.7" stroke-linecap="round"/>
+<text x="756.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">0</text>
+<line x1="806.00" x2="806.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="806.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">0.5</text>
+<line x1="856.00" x2="856.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="856.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">1</text>
+<line x1="906.00" x2="906.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="906.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">1.5</text>
+<line x1="956.00" x2="956.00" y1="195.00" y2="507.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="956.0" y="530" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="middle" font-weight="400">2</text>
+<text x="32" y="232" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="600">Bash-only Pi</text>
+<line x1="289.35" x2="418.66" y1="226.00" y2="226.00" stroke="#007c74" stroke-width="3" stroke-linecap="round"/>
+<line x1="289.35" x2="289.35" y1="220.00" y2="232.00" stroke="#007c74" stroke-width="2" stroke-linecap="round"/>
+<line x1="418.66" x2="418.66" y1="220.00" y2="232.00" stroke="#007c74" stroke-width="2" stroke-linecap="round"/>
+<circle cx="349.57" cy="226" r="7" fill="#007c74" stroke="white" stroke-width="2"/>
+<text x="550" y="225" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">9.28¢</text>
+<text x="550" y="245" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">8.20–10.51</text>
+<line x1="709.27" x2="793.84" y1="226.00" y2="226.00" stroke="#007c74" stroke-width="3" stroke-linecap="round"/>
+<line x1="709.27" x2="709.27" y1="220.00" y2="232.00" stroke="#007c74" stroke-width="2" stroke-linecap="round"/>
+<line x1="793.84" x2="793.84" y1="220.00" y2="232.00" stroke="#007c74" stroke-width="2" stroke-linecap="round"/>
+<circle cx="752.67" cy="226" r="7" fill="#007c74" stroke="white" stroke-width="2"/>
+<text x="979" y="225" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">−0.03¢</text>
+<text x="979" y="245" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">−0.47 to +0.38</text>
+<text x="32" y="294" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="600">Stock Pi</text>
+<line x1="289.26" x2="422.91" y1="288.00" y2="288.00" stroke="#007c74" stroke-width="3" stroke-linecap="round"/>
+<line x1="289.26" x2="289.26" y1="282.00" y2="294.00" stroke="#007c74" stroke-width="2" stroke-linecap="round"/>
+<line x1="422.91" x2="422.91" y1="282.00" y2="294.00" stroke="#007c74" stroke-width="2" stroke-linecap="round"/>
+<circle cx="351.43" cy="288" r="7" fill="#007c74" stroke="white" stroke-width="2"/>
+<text x="550" y="287" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">9.31¢</text>
+<text x="550" y="307" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">8.20–10.59</text>
+<text x="979" y="293" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="start" font-weight="500">Reference</text>
+<text x="32" y="356" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="600">DeepSeek Harness</text>
+<line x1="348.60" x2="496.29" y1="350.00" y2="350.00" stroke="#375eb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="348.60" x2="348.60" y1="344.00" y2="356.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="496.29" x2="496.29" y1="344.00" y2="356.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="417.49" cy="350" r="7" fill="#375eb2" stroke="white" stroke-width="2"/>
+<text x="550" y="349" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">10.49¢</text>
+<text x="550" y="369" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">9.26–11.90</text>
+<line x1="830.97" x2="918.36" y1="350.00" y2="350.00" stroke="#375eb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="830.97" x2="830.97" y1="344.00" y2="356.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="918.36" x2="918.36" y1="344.00" y2="356.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="873.95" cy="350" r="7" fill="#375eb2" stroke="white" stroke-width="2"/>
+<text x="979" y="349" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">+1.18¢</text>
+<text x="979" y="369" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">+0.75 to +1.62</text>
+<text x="32" y="418" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="600">OpenHands SDK</text>
+<line x1="349.57" x2="504.50" y1="412.00" y2="412.00" stroke="#375eb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="349.57" x2="349.57" y1="406.00" y2="418.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="504.50" x2="504.50" y1="406.00" y2="418.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="421.90" cy="412" r="7" fill="#375eb2" stroke="white" stroke-width="2"/>
+<text x="550" y="411" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">10.57¢</text>
+<text x="550" y="431" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">9.28–12.04</text>
+<line x1="839.96" x2="927.76" y1="412.00" y2="412.00" stroke="#375eb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="839.96" x2="839.96" y1="406.00" y2="418.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="927.76" x2="927.76" y1="406.00" y2="418.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="881.84" cy="412" r="7" fill="#375eb2" stroke="white" stroke-width="2"/>
+<text x="979" y="411" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">+1.26¢</text>
+<text x="979" y="431" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">+0.84 to +1.72</text>
+<text x="32" y="480" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="600">FreeHand compact-both</text>
+<line x1="354.27" x2="504.44" y1="474.00" y2="474.00" stroke="#375eb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="354.27" x2="354.27" y1="468.00" y2="480.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="504.44" x2="504.44" y1="468.00" y2="480.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="424.69" cy="474" r="7" fill="#375eb2" stroke="white" stroke-width="2"/>
+<text x="550" y="473" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">10.62¢</text>
+<text x="550" y="493" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">9.36–12.04</text>
+<line x1="843.83" x2="933.81" y1="474.00" y2="474.00" stroke="#375eb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="843.83" x2="843.83" y1="468.00" y2="480.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="933.81" x2="933.81" y1="468.00" y2="480.00" stroke="#375eb2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="886.82" cy="474" r="7" fill="#375eb2" stroke="white" stroke-width="2"/>
+<text x="979" y="473" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#122e41" text-anchor="start" font-weight="700">+1.31¢</text>
+<text x="979" y="493" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">+0.88 to +1.78</text>
+<line x1="32.00" x2="1126.00" y1="553.00" y2="553.00" stroke="#dbe4e9" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="583" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#122e41" text-anchor="start" font-weight="500">Each dot shows model spend per pass, including the cost of failed attempts, or its difference from stock Pi.</text>
+<text x="32" y="610" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#496275" text-anchor="start" font-weight="400">Intervals use 20,000 paired issue resamples. A difference above zero means stock Pi cost less.</text>
+<text x="32" y="636" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#496275" text-anchor="start" font-weight="400">Original grades include 141 test startup failures. Three issues with missing grades or usage are excluded.</text>
+</svg>
