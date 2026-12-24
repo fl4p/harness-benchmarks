@@ -51,14 +51,14 @@ One row per attempt in the [500-issue study](../METHODS.md#five-harnesses-on-500
 | `arm` | `pi-minimal`, `pi-stock`, `freehand-compact-both`, `dsh` or `openhands` |
 | `status` | `completed`, `timeout` or `ungraded`. A timeout is a failure. An ungraded attempt has a patch and no grade yet. |
 | `passed` | 1 if the attempt passed the grader, 0 if it failed, blank if ungraded |
-| `tests_modified` | 1 if the patch edited tests. Such a patch cannot pass. |
+| `tests_modified` | 1 if the patch edited tests. Such a patch cannot pass. Blank if ungraded. |
 | `requests` | Model requests in the attempt |
 | `metered` | Requests with recorded token usage |
-| `tools` | Tool calls in the attempt |
-| `input` | Input tokens, including cached ones |
-| `cached` | Input tokens billed at the cached rate |
-| `output` | Output tokens, including reasoning |
-| `usd` | Estimated model spend in US dollars at the Ultrafast rates. Blank when usage is incomplete. |
+| `tools` | Tool calls in the attempt. Blank on the two ungraded rows and on eight timeouts. |
+| `input` | Input tokens, including cached ones. Blank when usage is incomplete. |
+| `cached` | Input tokens billed at the cached rate. Blank when usage is incomplete. |
+| `output` | Output tokens, including reasoning. Blank when usage is incomplete. |
+| `usd` | Estimated model spend in US dollars at the Ultrafast rates. Blank when `metered` is below `requests`, which holds for five timeouts. |
 | `worker_seconds` | Wall-clock time of the attempt, excluding grading |
 
 `usd` equals `((input - cached) * 0.375 + cached * 0.0075 + output * 1.5) / 1e6` on every completed row.

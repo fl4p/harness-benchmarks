@@ -75,21 +75,25 @@ Costs include scored failures. ≥ marks incomplete usage. See [methods](METHODS
 
 ## Five harnesses on 500 issues · DeepSeek Ultrafast
 
-498 of 500 issues have a grade for all 15 attempts and are counted here. 30 attempts on the other issues are left out. ≥ marks incomplete usage. Intervals are 95% issue bootstrap intervals.
+498 of 500 issues have a grade for all 15 attempts and are counted here. 30 attempts on the other issues are left out. ≥ marks an arm with an incompletely metered attempt, whose cost counts as zero. Intervals are 95% issue bootstrap intervals.
 
 | Harness | Passed | Rate | Requests | USD | Cents per solve | Passes vs Bash-only Pi | Saving with Bash-only Pi |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Pi · Bash only | 833/1494 | 55.8% (51.7–59.8%) | 26,741 | ≥77.50 | ≥9.30 (8.22–10.55) | — | — |
-| Pi · default tools | 822/1494 | 55.0% (50.9–59.0%) | 26,417 | ≥76.87 | ≥9.35 (8.24–10.64) | -11 (-2.4 to +0.9 points) | 0.5% (-4.1 to 4.9%) |
-| DeepSeek Harness | 821/1494 | 55.0% (50.9–59.0%) | 29,018 | ≥86.46 | ≥10.53 (9.31–11.95) | -12 (-2.3 to +0.7 points) | 11.7% (7.9 to 15.2%) |
-| FreeHand | 820/1494 | 54.9% (50.8–59.0%) | 31,440 | 88.09 | 10.74 (9.45–12.21) | -13 (-2.4 to +0.7 points) | 13.4% (9.3 to 17.4%) |
-| OpenHands SDK | 827/1494 | 55.4% (51.3–59.4%) | 31,884 | ≥87.77 | ≥10.61 (9.34–12.10) | -6 (-1.9 to +1.2 points) | 12.3% (8.1 to 16.5%) |
+| Pi · default tools | 822/1494 | 55.0% (50.9–59.0%) | 26,417 | ≥76.87 | ≥9.35 (8.24–10.64) | -11 passes · -0.7 points (-2.4 to +0.9) | 0.5% (-4.1 to 4.9%) |
+| DeepSeek Harness | 821/1494 | 55.0% (50.9–59.0%) | 29,018 | ≥86.46 | ≥10.53 (9.31–11.95) | -12 passes · -0.8 points (-2.3 to +0.7) | 11.7% (7.9 to 15.2%) |
+| FreeHand | 820/1494 | 54.9% (50.8–59.0%) | 31,440 | 88.09 | 10.74 (9.45–12.21) | -13 passes · -0.9 points (-2.4 to +0.7) | 13.4% (9.3 to 17.4%) |
+| OpenHands SDK | 827/1494 | 55.4% (51.3–59.4%) | 31,884 | ≥87.77 | ≥10.61 (9.34–12.10) | -6 passes · -0.4 points (-1.9 to +1.2) | 12.3% (8.1 to 16.5%) |
 
 ### By cohort
 
 | Cohort | Issues | Pi · Bash only | Pi · default tools | DeepSeek Harness | FreeHand | OpenHands SDK |
 |---|---:|---:|---:|---:|---:|---:|
-| archive | 248 | 362/744 · 12.60¢ | 359/744 · 12.46¢ | 363/744 · 13.95¢ | 351/744 · 14.56¢ | 364/744 · 14.22¢ |
+| archive | 248 | 362/744 · ≥12.60¢ | 359/744 · ≥12.46¢ | 363/744 · ≥13.95¢ | 351/744 · 14.56¢ | 364/744 · ≥14.22¢ |
 | new | 250 | 471/750 · 6.77¢ | 463/750 · 6.94¢ | 458/750 · 7.82¢ | 469/750 · 7.88¢ | 463/750 · 7.77¢ |
+
+Pass rate over all five arms by repository group: Django, all in the new cohort, 63.9% on 229 issues; other new issues, 41.3% on 21 issues; archive issues, none from Django, 48.4% on 248 issues.
+
+Without the 1 issue with incompletely metered attempts (sympy__sympy-21271), the saving with Bash-only Pi is 0.4% against Pi · default tools, 11.6% against DeepSeek Harness, 12.6% against FreeHand, 12.2% against OpenHands SDK.
 
 197 issues passed all 15 attempts and 141 passed none. The issues come from 11 repositories. 12 attempts timed out.

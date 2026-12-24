@@ -147,7 +147,8 @@ def ultra():
     print('\n## Five harnesses on 500 issues · DeepSeek Ultrafast\n')
     print(f'{len(tasks)} of {len(cells)} issues have a grade for all 15 attempts and are counted here. '
           f'{len(rows) - sum(len(v) for v in arms.values())} attempts on the other issues are left out. '
-          '≥ marks incomplete usage. Intervals are 95% issue bootstrap intervals.\n')
+          '≥ marks an arm with an incompletely metered attempt, whose cost counts as zero. '
+          'Intervals are 95% issue bootstrap intervals.\n')
     print('| Harness | Passed | Rate | Requests | USD | Cents per solve | Passes vs Bash-only Pi | Saving with Bash-only Pi |')
     print('|---|---:|---:|---:|---:|---:|---:|---:|')
     for arm, name in ULTRA.items():
@@ -155,8 +156,9 @@ def ultra():
         mark = '≥' if any(r['usd'] == '' for r in rs) else ''
         lo, hi = ci[arm, 'rate']
         a, b = ci[arm, 'cost']
-        gap = '—' if arm == PI else (f"{passes(rs) - passes(arms[PI]):+d} "
-                                     f"({ci[arm, 'gap'][0]:+.1f} to {ci[arm, 'gap'][1]:+.1f} points)")
+        gap = '—' if arm == PI else (f"{passes(rs) - passes(arms[PI]):+d} passes · "
+                                     f"{100 * (passes(rs) - passes(arms[PI])) / len(rs):+.1f} points "
+                                     f"({ci[arm, 'gap'][0]:+.1f} to {ci[arm, 'gap'][1]:+.1f})")
         saving = '—' if arm == PI else (f"{100 * (1 - per(arms[PI]) / per(rs)):.1f}% "
                                         f"({ci[arm, 'saving'][0]:.1f} to {ci[arm, 'saving'][1]:.1f}%)")
         print(f'| {name} | {passes(rs)}/{len(rs)} | {passes(rs) / len(rs):.1%} ({lo:.1f}–{hi:.1f}%) '
@@ -169,7 +171,21 @@ def ultra():
         part = {arm: [r for r in rs if r['cohort'] == cohort] for arm, rs in arms.items()}
         n = len({r['task'] for r in part[PI]})
         print(f'| {cohort} | {n} | ' + ' | '.join(
-            f'{passes(part[arm])}/{len(part[arm])} · {per(part[arm]):.2f}¢' for arm in ULTRA) + ' |')
+            f"{passes(part[arm])}/{len(part[arm])} · "
+            f"{'≥' if any(r['usd'] == '' for r in part[arm]) else ''}{per(part[arm]):.2f}¢" for arm in ULTRA) + ' |')
+    django = lambda r: r['task'].startswith('django__')
+    everything = [r for rs in arms.values() for r in rs]
+    groups = [('Django, all in the new cohort', [r for r in everything if django(r)]),
+              ('other new issues', [r for r in everything if not django(r) and r['cohort'] == 'new']),
+              ('archive issues, none from Django', [r for r in everything if r['cohort'] == 'archive'])]
+    print('\nPass rate over all five arms by repository group: ' + '; '.join(
+        f"{name}, {passes(rs) / len(rs):.1%} on {len({r['task'] for r in rs})} issues" for name, rs in groups) + '.')
+    partial = {r['task'] for r in everything if r['usd'] == ''}
+    rest = {arm: [r for r in rs if r['task'] not in partial] for arm, rs in arms.items()}
+    print(f"\nWithout the {len(partial)} issue with incompletely metered attempts ({', '.join(sorted(partial))}), "
+          'the saving with Bash-only Pi is ' + ', '.join(
+              f"{100 * (1 - per(rest[PI]) / per(rest[arm])):.1f}% against {name}"
+              for arm, name in ULTRA.items() if arm != PI) + '.')
     solved = [sum(columns[arm][0][i] for arm in ULTRA) for i in range(len(tasks))]
     repos = {t.rsplit('-', 1)[0] for t in tasks}
     print(f'\n{sum(n == 15 for n in solved)} issues passed all 15 attempts and {sum(n == 0 for n in solved)} passed none. '

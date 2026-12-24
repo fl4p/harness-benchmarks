@@ -10,7 +10,7 @@ In our local FreeHand experiments, asking the agent to check an additional case 
 
 In a four-harness comparison on 36 Python issues, Bash-only Pi, FreeHand and OpenHands each passed 86 of 108 attempts. Pi cost 18.9% less per solve than FreeHand and 25.4% less than OpenHands. FreeHand was cheaper per solve on a separate eight-issue sample.
 
-A larger run on 498 issues repeated the comparison on Fireworks' faster Ultrafast route. All five setups passed between 54.9% and 55.8% of attempts. Bash-only Pi cost 11.7% to 13.4% less per solve than FreeHand, OpenHands and DeepSeek Harness.
+A larger run on 500 issues, 498 of them fully graded so far, repeated the comparison on Fireworks' faster Ultrafast route. All five setups passed between 54.9% and 55.8% of attempts. Bash-only Pi cost about 12% to 13% less per solve than FreeHand, OpenHands and DeepSeek Harness.
 
 ## Experiment overview
 
@@ -21,7 +21,7 @@ We ran paired experiments on the same tasks to compare complete harnesses, then 
 | Experiment | What we compared | Sample | Conclusion |
 |---|---|---|---|
 | [Harness comparison](#harness-comparison) | Pi, FreeHand, DeepSeek Harness and OpenHands SDK under the same model and time budget | 36 SWE-bench Verified issues × 3 rounds × 4 harnesses | Bash-only Pi had the lowest cost per solve (2.07¢) and tied FreeHand and OpenHands at 86/108 passes. |
-| [Five harnesses on 500 issues](#five-harnesses-on-500-issues) | The same four harnesses plus Pi with its default tools, on the Ultrafast route | 498 issues from 11 repositories × 3 rounds × 5 setups | Pass rates were within one point of each other. Bash-only Pi cost 11.7–13.4% less per solve than the three other harnesses. |
+| [Five harnesses on 500 issues](#five-harnesses-on-500-issues) | The same four harnesses plus Pi with its default tools, on the Ultrafast route | 498 issues from 11 repositories × 3 rounds × 5 setups | Pass rates were within one point of each other. Bash-only Pi cost about 12–13% less per solve than the three other harnesses. |
 | [Prompts and tools](#prompts-and-tools) | Swapping system prompts between runtimes, adding file tools and shortening global instructions | 432 prompt trials plus smaller tool and instruction studies | Pi's prompt reduced requests by 12.9% across both runtimes. Extra file tools raised costs on the small Python tasks. |
 | [Reasoning effort](#reasoning-effort) | Low vs high effort with Pi and FreeHand | 60 paired trials in Pi and 306 in FreeHand | Low effort cut cost per solve in both harnesses. Pi tied on passes, while FreeHand solved 9 fewer cases in 306 attempts. |
 | [Verification and review](#verification-and-review) | Extra behavioral checks, evidence for expected behavior and independent patch review | 249 issues for extra checks, then a 37-issue pilot and 36 fresh issues | Extra checks yielded no net gain. Independent review added one fix in 73 cases for 1,378 extra requests. |
@@ -67,12 +67,12 @@ These results are interim. Two of the 7,500 attempts still await a grade, so the
 | FreeHand, compact-both | 820/1,494 | 54.9% (50.8–59.0%) | 31,440 | $88.09 | 10.74¢ | 13.4% (9.3 to 17.4%) |
 | OpenHands SDK | 827/1,494 | 55.4% (51.3–59.4%) | 31,884 | ≥$87.77 | ≥10.61¢ | 12.3% (8.1 to 16.5%) |
 
-≥ marks a setup with a timed-out attempt that has no recorded usage. There are five such attempts.
+≥ marks a setup with an incompletely metered attempt. Five timed-out attempts on one SymPy issue each lack usage for one request, and their whole cost counts as zero. FreeHand's two timeouts on that issue are fully priced, so its saving is slightly overstated. Without that issue the savings are 11.6% against DeepSeek Harness, 12.6% against FreeHand and 12.2% against OpenHands.
 
-- **Pass rates.** No setup passed more often than Bash-only Pi. Each paired interval for the difference includes zero. The widest runs from 2.4 points fewer to 0.9 points more.
-- **Cost.** Bash-only Pi cost less per solve than each of the three other harnesses, and those intervals exclude zero. The saving is smaller than the 17–25% measured on 36 issues.
-- **Pi's file tools.** Pi with its default read, Bash, edit and write tools cost the same per solve as Bash-only Pi and passed 11 fewer attempts, a difference the interval does not separate from zero.
-- **Old and new issues.** The 248 issues from earlier studies were harder, with 47–49% of attempts passing against 61–63% on the 250 new ones. Bash-only Pi or Pi with default tools had the lowest cost per solve in both groups.
+- **Pass rates.** No setup passed more often than Bash-only Pi. Each paired interval for the difference includes zero. The widest runs from about 2.4 points fewer to about 1 point more.
+- **Cost.** Bash-only Pi cost less per solve than each of the three other harnesses, and those intervals exclude zero. The point estimates are smaller than the 17–25% measured on 36 issues, whose intervals were wide.
+- **Pi's file tools.** Pi with its default read, Bash, edit and write tools showed no detectable difference from Bash-only Pi in cost per solve (9.35¢ against 9.30¢) or in passes (11 fewer, with an interval that includes zero).
+- **Repository mix.** The 250 new issues are 229 Django issues and 21 others, and the 248 issues from earlier studies include no Django issue. Pass rates were 63.9% on Django, 41.3% on the other new issues and 48.4% on the earlier ones, so the gap between the two cohorts reflects repositories, not novelty. Bash-only Pi or Pi with default tools had the lowest cost per solve in both cohorts.
 
 Dollar figures are not comparable with the other sections, because the Ultrafast route costs 2.5 times the Standard rates. [Design and limits](METHODS.md#five-harnesses-on-500-issues) · [Intervals and cohorts](RESULTS.md#five-harnesses-on-500-issues--deepseek-ultrafast) · [Per-attempt data](data/ultra500.csv)
 
@@ -167,7 +167,7 @@ This page summarizes a selection of the work. The repository also holds the work
 | [benchmarks/harness/](benchmarks/harness) | Runners, graders, report scripts and their tests, with [reproduction notes](benchmarks/harness/README.md) |
 | [freehand/](freehand/README.md) | Local FreeHand worker settings and patches |
 
-Each study in this summary has a longer write-up.
+Each study in this summary except the interim 500-issue run has a longer write-up.
 
 | Study in this summary | Write-up |
 |---|---|

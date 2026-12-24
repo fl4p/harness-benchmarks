@@ -121,7 +121,7 @@ A `review` row reports the final patch after review. Its requests and cost cover
 | Model request | One call to the model API. A request can return several tool calls. |
 | Tool call | One tool invocation by the model. With Bash-only arms each is one shell command. |
 | Reasoning effort | The `reasoning_effort` value sent with each model request, `low` or `high`. Pi sets it with `--thinking` and FreeHand with `--effort`. |
-| Timeout | An attempt that hit the 900-second wall-clock limit. It counts as a failure and keeps its spend. |
+| Timeout | An attempt that hit the 900-second wall-clock limit. It counts as a failure and keeps its spend, except where usage is incomplete and the cost carries a ≥ mark. |
 | Metered request | A model request with recorded token usage. An unpriced request has none, so the arm's cost is a lower bound and carries a ≥ mark. |
 | Relay | A local proxy on the host. It forwarded model requests to the provider, held the API key and recorded token usage. No provider credential entered a task container. |
 | Regression tests | Designated tests that fail on the unfixed code. A passing patch must make them pass. |
@@ -130,7 +130,7 @@ A `review` row reports the final patch after review. Its requests and cost cover
 
 ### Model and provider
 
-The local studies in the summary and data files used DeepSeek V4.1 Flash 1214 served by Fireworks, model ID `accounts/fireworks/models/deepseek-v4p1-flash-1214`. "Standard" means this regular model route. Fireworks serves the same model through a separate Ultrafast router with a different ID, `accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast`. The 500-issue study used that route, at 2.5 times the Standard token prices. [Methods](METHODS.md#local-data) lists the token prices behind every cost estimate.
+The local studies in the summary and data files used DeepSeek V4.1 Flash 1214 served by Fireworks. All but the 500-issue study used model ID `accounts/fireworks/models/deepseek-v4p1-flash-1214`. "Standard" means this regular model route. Fireworks serves the same model through a separate Ultrafast router with a different ID, `accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast`. The 500-issue study used that route, at 2.5 times the Standard token prices. Methods lists the token prices behind the cost estimates, for the [Standard route](METHODS.md#local-data) and the [Ultrafast route](METHODS.md#five-harnesses-on-500-issues).
 
 ### Benchmarks
 
