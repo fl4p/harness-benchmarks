@@ -162,7 +162,7 @@ This page summarizes a selection of the work. The repository also holds the work
 
 | Path | Contents |
 |---|---|
-| [docs/](docs) | 87 study write-ups named `harness-*.md`, including studies this summary leaves out. The [tuning overview](docs/harness-tuning.md) links 26 of them. |
+| [docs/](docs) | 91 study write-ups named `harness-*.md`, including studies this summary leaves out. The [tuning overview](docs/harness-tuning.md) links 26 of them. |
 | [docs/harness-samples/](docs/harness-samples) | Per-study tables, manifests and plots cited by the write-ups |
 | [benchmarks/harness/](benchmarks/harness) | Runners, graders, report scripts and their tests, with [reproduction notes](benchmarks/harness/README.md) |
 | [freehand/](freehand/README.md) | Local FreeHand worker settings and patches |
