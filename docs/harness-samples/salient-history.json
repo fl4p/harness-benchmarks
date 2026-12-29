@@ -1,0 +1,91 @@
+{
+  "hashes": {
+    "preflight_features.py": "e84747fafcdfbfe494518beb15ef4c6ba3f0681d35baac7fef969f6bec1e1278",
+    "salient_history.py": "eb217e0b5ad96c2060677842b969f8e5f7231b9e28849ba87bfe5d45d4cd929c",
+    "salient_trim.py": "ac1a1fe813770fe25b058f8ac182dd75d89ac06de97f96155dd2c0b51bb88662"
+  },
+  "policies": {
+    "plain-6k-all": {
+      "attempts": 548,
+      "changed": 2394,
+      "changed_inspect": 2236,
+      "changed_run": 123,
+      "changed_unknown": 35,
+      "error_calls": 142,
+      "error_calls_all_kept": 94,
+      "errors_before": 3355,
+      "errors_kept": 1608,
+      "saved": 2280350,
+      "saved_with_replays": 42136838
+    },
+    "plain-6k-run": {
+      "attempts": 91,
+      "changed": 123,
+      "changed_run": 123,
+      "error_calls": 66,
+      "error_calls_all_kept": 37,
+      "errors_before": 2361,
+      "errors_kept": 1216,
+      "saved": 267167,
+      "saved_with_replays": 1736572
+    },
+    "salient-12k-run": {
+      "attempts": 57,
+      "changed": 67,
+      "changed_run": 67,
+      "error_calls": 42,
+      "error_calls_all_kept": 33,
+      "errors_before": 1515,
+      "errors_kept": 822,
+      "saved": 128783,
+      "saved_with_replays": 656351
+    },
+    "salient-6k-all": {
+      "attempts": 548,
+      "changed": 2394,
+      "changed_inspect": 2236,
+      "changed_run": 123,
+      "changed_unknown": 35,
+      "error_calls": 142,
+      "error_calls_all_kept": 121,
+      "errors_before": 3355,
+      "errors_kept": 1712,
+      "saved": 2250181,
+      "saved_with_replays": 41544734
+    },
+    "salient-6k-run": {
+      "attempts": 91,
+      "changed": 123,
+      "changed_run": 123,
+      "error_calls": 66,
+      "error_calls_all_kept": 50,
+      "errors_before": 2361,
+      "errors_kept": 1264,
+      "saved": 266333,
+      "saved_with_replays": 1724412
+    }
+  },
+  "total": {
+    "over_6k_chars_inspect": 7769585,
+    "over_6k_chars_run": 1014152,
+    "over_6k_chars_unknown": 310797,
+    "over_6k_errors_inspect": 323,
+    "over_6k_errors_run": 2361,
+    "over_6k_errors_unknown": 671,
+    "over_6k_inspect": 2236,
+    "over_6k_run": 123,
+    "over_6k_unknown": 35,
+    "tokens": 11390447,
+    "tokens_inspect": 9387397,
+    "tokens_run": 1046407,
+    "tokens_unknown": 956643,
+    "tools": 15858,
+    "tools_inspect": 9905,
+    "tools_run": 2446,
+    "tools_unknown": 3507,
+    "with_replays": 198851782,
+    "with_replays_inspect": 178047534,
+    "with_replays_run": 9681486,
+    "with_replays_unknown": 11122762
+  }
+}

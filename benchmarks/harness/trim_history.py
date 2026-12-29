@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 import sys
 
+import archive
+from archive import open_text
 from boundary_report import digest, read, require
 from limit_history import ARCHIVE, DATA, PANELS
 from output_volume import body_text
@@ -18,7 +20,7 @@ def measure(row, path, encode):
     pending = []
     remaining = int(row["requests"])
     seen = set()
-    with path.open() as fp:
+    with open_text(path) as fp:
         for event in map(json.loads, fp):
             if event["type"] == "model_call":
                 require(not pending, "unfinished call")
@@ -86,7 +88,7 @@ def replay(roots, encode):
                 require(
                     ident not in all_runs
                     and ident == rec["run_id"]
-                    and digest(events) == rec["trace"]["events.jsonl"],
+                    and archive.digest(events) == rec["trace"]["events.jsonl"],
                     "changed run",
                 )
                 all_runs.add(ident)

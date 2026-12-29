@@ -53,6 +53,28 @@ Nine calls contained long enough runs of verbose passing tests. Keeping the firs
 
 These are local `o200k_base` counts on the five historical panels below. They exclude the final Bash footer. They do not predict provider charges or how a worker would respond to a summary. No installed behavior changed. The [counts by panel](harness-samples/trim-history.json) include hashes of the replay and filter.
 
+## Does keeping error lines make a short limit safer?
+
+29 December 2026 · [Replay counts](harness-samples/salient-history.json) · [Filter](../benchmarks/harness/salient_trim.py)
+
+**Not worth a paid run on this workload.** The [candidate filter](../benchmarks/harness/salient_trim.py) keeps whole lines from the head and tail and spends up to 1,500 of its characters on error-like lines from the middle, each with its original line number. It keeps more errors than plain head and tail at the same size. But long output from commands that run something is rare, so even clipping all of it would remove under 1% of the tokens sent to the model.
+
+The replay reuses the 15,858 archived Bash results above and keeps every command sequence fixed. Error-like lines match the [preflight patterns](../benchmarks/harness/preflight_features.py), such as tracebacks, `FAILED`, pytest `E` lines and compiler errors. Each command is classed from its leading words as an inspection (`sed`, `cat`, `grep`, `git show` and similar), a run (tests, scripts, `git apply`) or unknown, such as a heredoc.
+
+| Policy | Results changed | Attempts | Tokens saved | With later requests | All error lines kept |
+|---|---:|---:|---:|---:|---:|
+| Head and tail, 6,000, every command | 2,394 | 548 | 2,280,350 | 42,136,838 (21.2%) | 94 / 142 |
+| With error lines, 6,000, every command | 2,394 | 548 | 2,250,181 | 41,544,734 (20.9%) | 121 / 142 |
+| Head and tail, 6,000, runs only | 123 | 91 | 267,167 | 1,736,572 (0.87%) | 37 / 66 |
+| With error lines, 6,000, runs only | 123 | 91 | 266,333 | 1,724,412 (0.87%) | 50 / 66 |
+| With error lines, 12,000, runs only | 67 | 57 | 128,783 | 656,351 (0.33%) | 33 / 42 |
+
+The last column counts results that contained error-like lines and kept every one of them. At 6,000 characters on run commands, keeping error lines raised this from 37 to 50 of 66 at almost the same size. Some outputs held hundreds of errors, so the budget kept 1,264 of 2,361 error lines overall.
+
+**Long output is mostly source.** Inspections produced 2,236 of the 2,394 results above 6,000 characters and 7.77 million of the 9.09 million characters beyond that limit. They held just 323 error-like lines, so the filter falls back to head and tail there. That is the case the live comparison above found counterproductive, because workers asked for an overlapping range again. Run commands produced 123 results above the limit, in 91 of 656 attempts.
+
+Stock FreeHand clips at 40,000 characters and clipped one result in its 12 live attempts above, so no shorter limit is installed for this filter to improve. It could replace the plain clip inside that limit at no measurable cost. These are `o200k_base` counts on fixed histories. They cannot show whether a worker would rerun a command after seeing the markers.
+
 The [next experiment](harness-repair-locations.md) tried supplying likely source locations before the first Bash call. Stock already named a file from the upstream fix in the first three commands on 44 of 52 high-effort repairs.
 
 ## What could a limit remove?
@@ -108,7 +130,10 @@ uv run --offline --no-project --with tiktoken==0.14.0 python -B \
   benchmarks/harness/limit_history.py "${FOCUS:?}" "${BUNDLE:?}" --tokens
 uv run --offline --no-project --with tiktoken==0.14.0 python -B \
   benchmarks/harness/trim_history.py "$FOCUS" "$BUNDLE"
+uv run --offline --no-project --with tiktoken==0.14.0 python -B \
+  benchmarks/harness/salient_history.py "$FOCUS" "$BUNDLE"
 python3 -B -m unittest discover -s benchmarks/harness -p 'test_trim_diagnostics.py'
+python3 -B -m unittest discover -s benchmarks/harness -p 'test_salient_trim.py'
 BASH
 ```
 
