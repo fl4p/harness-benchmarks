@@ -52,7 +52,7 @@ These are instructions for parent agents. They do not intercept native agent too
 
 ## Local telemetry
 
-See the [worker comparison and production baseline](harness-worker-selection.md) and [review escalation replay](harness-review-escalation.md). Use `report --production` for current task outcomes, linked retry costs and median task durations by initial route across all roles. The initial worker's optional `--worker-kind standalone|localized|multi|other` labels the task for reporting only. Omit it on retries. Unlabeled worker tasks stay unclassified.
+See the [worker comparison and production baseline](harness-worker-selection.md) and [review escalation replay](harness-review-escalation.md). Use `report --production` for current task outcomes, linked retry costs and median task durations by initial route across all roles. The initial worker's optional `--worker-kind standalone|localized|multi|other` labels the task for reporting and offline `delegate recommend` advice. Omit it on retries. Unlabeled worker tasks stay unclassified.
 
 The launcher appends start, finish and assessment events to `~/.local/state/delegate/runs.jsonl` with file mode 0600 and a write lock. It records timestamps, a random run ID, the parent harness, route, tool and web counts, web time, duration, metering, completed compaction counts (`compactions`, aggregated in `delegate report`), and model usage. It omits prompts, answers, commands, URLs, credentials and repository paths. A dry run records nothing. For post-run analysis, each non-dry-run launch also archives its raw JSON event stream (`events.jsonl`), `meta.json`, `child-stderr.txt` (when non-empty), and—for FreeHand—`transcript.json`, `prompt.md`, `task.md`, `session.json`, and `trace/{requests,blobs}.jsonl` under `~/.local/state/delegate/transcripts/<run_id>/` (mode 0700/0600, opt-out via `DELEGATE_NO_TRANSCRIPTS=1`, fail-safe so archive errors never fail a run). Both stay on the Mac. When a launch finishes, `scripts/transcript_store.py` compresses that run's `events.jsonl`, `transcript.json`, `child-stderr.txt` and trace files with zstd level 3 and stores them with a `.zst` suffix. Resume reads the compressed history directly. At most once an hour a finishing launch also compresses older plain runs and, while the archive exceeds 10 GB on disk, deletes the oldest runs whose `meta.json` records `"benchmark": false`. Benchmark runs and runs without readable metadata are never deleted automatically, so they can hold the archive above the cap. The launcher then prints a warning on that pass. Runs touched within the last hour are never compressed or deleted by this pass. A deleted run can no longer be resumed. The scripts in `benchmarks/harness/` read either form through `archive.py`. Study scripts whose source hash is pinned by a published record still read plain files. For those, and for other tools, run `python3 skills/delegate/scripts/transcript_store.py restore RUN_ID...` or `restore --from RECORD.json` for every archived run named in a study record. Both recreate the files byte for byte. The next hourly pass compresses them again. `transcript_store.py sweep [--cap-gb N] [--min-age SECONDS]` runs the pass by hand. Use the ID in the launcher's final stderr JSON after independent verification.
 
@@ -93,7 +93,7 @@ The shared launcher records the selection method and byte count of the labeled `
 
 These are launch labels supplied by the parent. Task text, `--context` and files read via Bash can carry other information. Parents may choose more memory on harder tasks. Production comparisons are observational.
 
-Link a revision to the most recent attempt at the same assignment. Use the existing working tree or supply the previous patch. Linking records accounting information only. Each client starts fresh.
+Link a revision to the most recent attempt at the same assignment. Use the existing working tree or supply the previous patch. The `--retry-of` flag links costs while starting fresh. For a completed FreeHand worker, `--resume` also restores the saved conversation on the same route and worktree. See [worker continuity](../skills/delegate/references/options.md#worker-continuity) and [selective review](../skills/delegate/references/options.md#selective-review).
 
 ```bash
 ~/.local/bin/delegate outcome "$run_id" failed
@@ -424,7 +424,7 @@ After the usual memory shortlist, this example uses low initial effort and expli
 
 ```bash
 ~/.local/bin/delegate worker --parent codex --web offline --memory-mode hybrid \
-  --task "$brief" --python "$venv/bin/python" --repair-check tests/test_parser.py \
+  --task "$brief_file" --python "$venv/bin/python" --repair-check tests/test_parser.py \
   --effort low --repair-effort high
 ```
 
